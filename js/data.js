@@ -104,12 +104,9 @@ window.PRODUCTS = [
   },
   {
     id: "series-cap", cat: "accessories", name: "Series Cap", type: "accessory", group: "Black Series", price: 999,
-    colour: "Black", swatch: "#111111", sizes: ONE, tag: "Embroidered",
-    images: [
-      { label: "On head", src: "img/bs-cap.webp", pos: "50% 20%" },
-      { label: "With hoodie", src: "img/bs-portrait-1.webp", pos: "50% 20%" }
-    ],
-    blurb: "Black six-panel cap with the shell mark embroidered in Terac Blue on the front.",
+    colour: "Black", swatch: "#1b1f33", sizes: ONE, tag: "Black Series",
+    images: [{ label: "Front", src: "img/acc-cap-black.webp" }],
+    blurb: "Black six-panel cap with the shell mark embroidered in Terac Blue on the front, and a matching blue under-seam.",
     facts: ["One size, adjustable", "Embroidered mark"]
   },
 
@@ -142,7 +139,7 @@ window.PRODUCTS = [
     facts: ["Natural canvas", "Stitched handles", "Printed front"]
   },
   {
-    id: "hardcover-notebook", cat: "stickers", name: "Hardcover Notebook", type: "accessory", group: "Accessories", price: 699,
+    id: "hardcover-notebook", cat: "accessories", name: "Hardcover Notebook", type: "accessory", group: "Accessories", price: 699,
     colour: "Cream", swatch: "#efe6da", sizes: ONE, tag: "Elastic closure",
     images: [
       { label: "Arc cover", src: "img/notebook-arc.webp" },
@@ -189,14 +186,97 @@ window.PRODUCTS = [
     blurb: "A sheet of die-cut stickers: the mark, the lockup, the tagline and a dot grid.",
     facts: ["Die-cut stickers", "One sheet"]
   },
+  {
+    id: "big-sticker-sheet", cat: "stickers", name: "Big Sticker Sheet", type: "accessory", group: "Accessories", price: 399,
+    colour: "Multi", swatch: "linear-gradient(135deg,#0a06f7 50%,#f7f6f2 50%)", sizes: ONE, tag: "19 stickers",
+    images: [{ label: "Sheet", src: "img/stk-sheet-full.webp" }],
+    blurb: "Every sticker in one sheet: the lockup, the shell mark, Get paid for your expertise, Design Hackathon chips, status pills and a few arrows.",
+    facts: ["19 die-cut stickers", "Matte vinyl", "One sheet"]
+  },
+  {
+    id: "mark-sticker", cat: "stickers", name: "Shell Mark Sticker", type: "accessory", group: "Accessories", price: 99,
+    colour: "Blue", swatch: "#0a06f7", sizes: ONE, tag: "Die-cut",
+    images: [{ label: "Sticker", src: "img/stk-mark.webp" }],
+    blurb: "A round Terac Blue sticker with the shell mark in white. Laptop-lid size.",
+    facts: ["Round die-cut", "Matte vinyl", "7 cm"]
+  },
+  {
+    id: "paid-sticker", cat: "stickers", name: "Get Paid Sticker", type: "accessory", group: "Accessories", price: 129,
+    colour: "White", swatch: "#ffffff", sizes: ONE, tag: "Die-cut",
+    images: [{ label: "Sticker", src: "img/stk-paid.webp" }],
+    blurb: "The tagline as a sticker: Get paid for your expertise, cut to the letter shapes with a white border.",
+    facts: ["Contour cut", "Matte vinyl", "10 cm wide"]
+  },
+  {
+    id: "logo-sticker", cat: "stickers", name: "Lockup Sticker", type: "accessory", group: "Accessories", price: 99,
+    colour: "White", swatch: "#ffffff", sizes: ONE, tag: "Die-cut",
+    images: [{ label: "Sticker", src: "img/stk-logo.webp" }],
+    blurb: "The Terac Studios lockup, blue mark and black type, cut out with a white border.",
+    facts: ["Contour cut", "Matte vinyl", "9 cm wide"]
+  },
+  {
+    id: "hackathon-sticker", cat: "stickers", name: "Design Hackathon Sticker", type: "accessory", group: "Accessories", price: 99,
+    colour: "Blue", swatch: "#0a06f7", sizes: ONE, tag: "Die-cut",
+    images: [{ label: "Sticker", src: "img/stk-hackathon.webp" }],
+    blurb: "A Terac Blue pill that says Design Hackathon. For the people who were there.",
+    facts: ["Pill shape", "Matte vinyl", "8 cm wide"]
+  },
+  {
+    id: "travel-cup", cat: "accessories", name: "Travel Cup", type: "accessory", group: "Accessories", price: 699,
+    colour: "White", swatch: "#ffffff", sizes: ONE, tag: "Lidded",
+    images: [{ label: "Front", src: "img/acc-cup.webp" }],
+    blurb: "A white double-wall travel cup with a black push lid, the Terac Studios lockup and fine blue arcs around the base.",
+    facts: ["Double wall", "Push lid", "350 ml"]
+  },
+  {
+    id: "tech-organizer", cat: "accessories", name: "Tech Organizer", type: "accessory", group: "Black Series", price: 1199,
+    colour: "Black", swatch: "#111111", sizes: ONE, tag: "Black Series",
+    images: [{ label: "Front", src: "img/acc-organizer.webp", pos: "50% 50%" }],
+    blurb: "A black zip pouch for cables, chargers and a mouse. Blue zip, blue arcs in the corner and the lockup on the front.",
+    facts: ["Blue zip", "Side carry loop", "Padded"]
+  },
+  {
+    id: "black-sleeve", cat: "accessories", name: "Black Laptop Sleeve", type: "accessory", group: "Black Series", price: 1399,
+    colour: "Black", swatch: "#111111", sizes: ONE, tag: "Black Series",
+    images: [
+      { label: "Front", src: "img/acc-sleeve-black.webp" },
+      { label: "With laptop", src: "img/acc-sleeve-black-2.webp" }
+    ],
+    blurb: "A padded black sleeve with a blue pull strap, a dot grid and blue arcs. Fits a 14-inch laptop.",
+    facts: ["Padded", "Blue zip pull", "Fits 14 inch"]
+  },
+  {
+    id: "sling-bag", cat: "accessories", name: "Sling Bag", type: "accessory", group: "Black Series", price: 1899,
+    colour: "Black", swatch: "#111111", sizes: ONE, tag: "Black Series",
+    images: [{ label: "Front", src: "img/acc-sling.webp", pos: "50% 45%" }],
+    blurb: "A black sling with a Terac Blue strap and zip, a front buckle pocket and the lockup at the top.",
+    facts: ["Blue adjustable strap", "Buckle front pocket", "Water-resistant"]
+  },
+  {
+    id: "silk-scarf", cat: "accessories", name: "Silk Scarf", type: "accessory", group: "Accessories", price: 1299,
+    colour: "Black and cream", swatch: "linear-gradient(135deg,#111 50%,#efe6da 50%)", sizes: ONE, tag: "Printed silk",
+    images: [
+      { label: "Folded", src: "img/acc-scarf.webp" },
+      { label: "Knotted", src: "img/acc-scarf-2.webp" }
+    ],
+    blurb: "A square silk scarf in black and cream with fine blue contour lines, a Terac Blue edge and the shell mark in one corner.",
+    facts: ["Silk twill", "Blue rolled edge", "70 x 70 cm"]
+  },
+  {
+    id: "keychain", cat: "accessories", name: "Orbit Keychain", type: "accessory", group: "Accessories", price: 349,
+    colour: "Black and blue", swatch: "#0a06f7", sizes: ONE, tag: "Metal",
+    images: [{ label: "Front", src: "img/acc-keychain.webp" }],
+    blurb: "A black metal keyring with a round charm, a blue enamel tag, a star and a tag engraved with the shell mark.",
+    facts: ["Metal and enamel", "Four charms"]
+  },
 
   /* ---------- Dresses ---------- */
   {
     id: "wave-mini-dress", cat: "dresses", name: "Wave Mini Dress", type: "dress", group: "Black Series", price: 2699,
     colour: "Black", swatch: "#111111", sizes: ["XS", "S", "M", "L", "XL"], tag: "Black Series",
     images: [
-      { label: "Front", src: "img/dress-short-front.webp", pos: "50% 40%" },
-      { label: "Back", src: "img/dress-short-back.webp", pos: "50% 40%" }
+      { label: "Front", src: "img/dress-short-front.webp" },
+      { label: "Back", src: "img/dress-short-back.webp" }
     ],
     blurb: "A black skater dress with short sleeves. The Terac Studios lockup at the chest, the shell mark under a keyhole button at the back, and fine blue wave lines across the skirt.",
     facts: ["Fitted waist, flared skirt", "Back keyhole button", "Embroidered chest lockup", "Wave line print"]
@@ -205,8 +285,8 @@ window.PRODUCTS = [
     id: "arc-maxi-dress", cat: "dresses", name: "Arc Maxi Dress", type: "dress", group: "Black Series", price: 3299,
     colour: "Black", swatch: "#111111", sizes: ["XS", "S", "M", "L", "XL"], tag: "Black Series",
     images: [
-      { label: "Front", src: "img/dress-long-front.webp", pos: "50% 62%" },
-      { label: "Back", src: "img/dress-long-back.webp", pos: "50% 62%" }
+      { label: "Front", src: "img/dress-long-front.webp" },
+      { label: "Back", src: "img/dress-long-back.webp" }
     ],
     blurb: "A floor-length black dress with a notch neck, three-quarter puff sleeves and a tie belt. Blue arcs run down the skirt, and the shell mark sits between the shoulders.",
     facts: ["Full-length skirt", "Tie belt", "Puff sleeves", "Embroidered back mark"]
@@ -215,8 +295,8 @@ window.PRODUCTS = [
     id: "panel-shirt-dress", cat: "dresses", name: "Panel Shirt Dress", type: "dress", group: "Black Series", price: 3199,
     colour: "Black", swatch: "#111111", sizes: ["XS", "S", "M", "L", "XL"], tag: "Black Series",
     images: [
-      { label: "Front", src: "img/dress-shirt-front.webp", pos: "50% 62%" },
-      { label: "Back", src: "img/dress-shirt-back.webp", pos: "50% 62%" }
+      { label: "Front", src: "img/dress-shirt-front.webp" },
+      { label: "Back", src: "img/dress-shirt-back.webp" }
     ],
     blurb: "A long black shirt dress with a button front and a bow at the back. Two blue lines sweep down to a solid Terac Blue panel at the hem.",
     facts: ["Button front", "Back tie bow", "Chest lockup and back mark", "Solid blue hem panel"]
@@ -225,7 +305,8 @@ window.PRODUCTS = [
     id: "shirt-dress", cat: "dresses", name: "Cream Shirt Dress", type: "dress", group: "Core", price: 2899,
     colour: "Cream", swatch: "#efe6da", sizes: ["XS", "S", "M", "L", "XL"], tag: "Concept piece",
     images: [
-      { label: "Back", src: "img/dress-back.webp", pos: "50% 30%" },
+      { label: "Front", src: "img/dress-cream-shirt-front.webp" },
+      { label: "Back", src: "img/dress-back.webp" },
       { label: "Belt and print", src: "img/dress-belt.webp" }
     ],
     blurb: "A cream shirt dress with a tie belt. A small shell mark sits between the shoulders, and fine blue lines run down to a solid blue panel at the hem.",
@@ -234,17 +315,32 @@ window.PRODUCTS = [
   {
     id: "tee-dress", cat: "dresses", name: "Cream Tee Dress", type: "dress", group: "Core", price: 2499,
     colour: "Cream", swatch: "#efe6da", sizes: ["XS", "S", "M", "L", "XL"], tag: "Concept piece",
-    images: [{ label: "Back", src: "img/dress-back-2.webp", pos: "50% 30%" }],
+    images: [
+      { label: "Front", src: "img/dress-cream-tee-front.webp" },
+      { label: "Back", src: "img/dress-back-2.webp" }
+    ],
     blurb: "A fitted cream tee dress with puff sleeves, the shell mark at the back of the neck and a blue quarter circle at the hem.",
     facts: ["Puff sleeves", "Back neck mark", "Blue hem print"]
+  },
+  {
+    id: "cream-long-dress", cat: "dresses", name: "Cream Long Shirt Dress", type: "dress", group: "Core", price: 3099,
+    colour: "Cream", swatch: "#efe6da", sizes: ["XS", "S", "M", "L", "XL"], tag: "Concept piece",
+    images: [{ label: "Front", src: "img/dress-cream-long-front.webp" }],
+    blurb: "A long cream shirt dress with rolled sleeves and a tie belt. The lockup at the chest, blue arcs down the skirt and a solid blue panel at the hem.",
+    facts: ["Rolled sleeves", "Tie belt", "Embroidered chest lockup", "Blue hem panel"]
   }
 ];
 
 /* Shop sections, in the order they appear on the home page */
 window.CATS = [
   { id: "tees", name: "T-shirts", line: "Oversized cotton tees in cream, black and white.", img: "img/arc-tee.webp", pos: "50% 45%" },
-  { id: "hoodies", name: "Hoodies", line: "Heavy fleece hoodies and a crew, embroidered and printed.", img: "img/studio-model.webp", pos: "50% 30%" },
-  { id: "dresses", name: "Dresses", line: "Three black dresses printed in Terac Blue, and two cream concept pieces.", img: "img/dress-long-front.webp", pos: "50% 22%" },
-  { id: "stickers", name: "Stickers", line: "Die-cut stickers and a notebook to put them on.", img: "img/stickers.webp", pos: "50% 50%" },
-  { id: "accessories", name: "Accessories", line: "Caps, bags, a bottle and a lanyard.", img: "img/cap-five.webp", pos: "60% 50%" }
+  { id: "hoodies", name: "Hoodies", line: "Heavy fleece hoodies and a crew, embroidered and printed.", img: "img/studio-model.webp", pos: "50% 30%",
+    order: ["studio-hoodie", "series-hoodie", "arc-hoodie", "blue-hoodie", "wave-hoodie", "series-crew"] },
+  { id: "dresses", name: "Dresses", line: "Black dresses and cream concept pieces, each with a line of Terac Blue.", img: "img/dress-long-front.webp", pos: "50% 22%",
+    order: ["wave-mini-dress", "shirt-dress", "arc-maxi-dress", "tee-dress", "panel-shirt-dress", "cream-long-dress"] },
+  { id: "stickers", name: "Stickers", line: "Die-cut stickers one at a time, or the whole sheet.", img: "img/stickers.webp", pos: "50% 50%",
+    order: ["big-sticker-sheet", "mark-sticker", "paid-sticker", "sticker-sheet", "logo-sticker", "hackathon-sticker"] },
+  { id: "accessories", name: "Accessories", line: "Caps, bags, a scarf, a cup, a notebook and things for your keys.", img: "img/cap-five.webp", pos: "60% 50%",
+    order: ["series-cap", "laptop-bag", "silk-scarf", "travel-cup", "five-panel-cap", "tech-organizer", "canvas-tote", "water-bottle", "sling-bag",
+            "black-sleeve", "blue-brim-cap", "laptop-sleeve", "keychain", "hardcover-notebook", "lanyard-badge"] }
 ];

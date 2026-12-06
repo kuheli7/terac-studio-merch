@@ -61,7 +61,12 @@
   /* ---------- sections (categories) ---------- */
   var CATS = window.CATS;
   var catById = function (id) { return CATS.filter(function (c) { return c.id === id; })[0]; };
-  var inCat = function (id) { return PRODUCTS.filter(function (p) { return p.cat === id; }); };
+  /* products in a section, in the section's own order when it has one (so first rows mix colour and type) */
+  var inCat = function (id) {
+    var list = PRODUCTS.filter(function (p) { return p.cat === id; }), c = catById(id), o = (c && c.order) || [];
+    var rank = function (p) { var i = o.indexOf(p.id); return i < 0 ? 999 : i; };
+    return list.slice().sort(function (x, y) { return rank(x) - rank(y); });
+  };
   function renderCats() {
     $("#cats").innerHTML = CATS.map(function (c, i) {
       var n = inCat(c.id).length;
