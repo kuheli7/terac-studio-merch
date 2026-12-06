@@ -103,6 +103,20 @@ window.PRODUCTS = [
     facts: ["Relaxed fit", "Ribbed cuffs and hem", "Sleeve print"]
   },
   {
+    id: "contour-hoodie", cat: "hoodies", name: "Contour Hoodie", type: "hoodie", group: "Core", price: 3299,
+    colour: "Black", swatch: "#111111", sizes: SIZES, tag: "Front print",
+    images: [{ label: "On body", src: "img/hoodie-contour.webp" }],
+    blurb: "A black oversized hoodie with the lockup at the chest and fine blue contour lines flowing across the pocket, finished with a blue woven hem tag.",
+    facts: ["Oversized fit", "Kangaroo pocket", "Contour line print", "Blue woven hem tag"]
+  },
+  {
+    id: "arc-crew", cat: "hoodies", name: "Arc Crew", type: "crew", group: "Core", price: 2599,
+    colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Front print",
+    images: [{ label: "On body", src: "img/crew-arc.webp" }],
+    blurb: "A relaxed cream crewneck with the lockup at the chest, one fine blue arc and a solid Terac Blue quarter circle at the hem.",
+    facts: ["Relaxed fit", "Ribbed cuffs and hem", "Embroidered chest lockup"]
+  },
+  {
     id: "series-cap", cat: "accessories", name: "Series Cap", type: "accessory", group: "Black Series", price: 999,
     colour: "Black", swatch: "#1b1f33", sizes: ONE, tag: "Black Series",
     images: [{ label: "Front", src: "img/acc-cap-black.webp" }],
@@ -325,7 +339,10 @@ window.PRODUCTS = [
   {
     id: "cream-long-dress", cat: "dresses", name: "Cream Long Shirt Dress", type: "dress", group: "Core", price: 3099,
     colour: "Cream", swatch: "#efe6da", sizes: ["XS", "S", "M", "L", "XL"], tag: "Concept piece",
-    images: [{ label: "Front", src: "img/dress-cream-long-front.webp" }],
+    images: [
+      { label: "Front", src: "img/dress-cream-long-front.webp" },
+      { label: "Back", src: "img/dress-cream-long-back.webp" }
+    ],
     blurb: "A long cream shirt dress with rolled sleeves and a tie belt. The lockup at the chest, blue arcs down the skirt and a solid blue panel at the hem.",
     facts: ["Rolled sleeves", "Tie belt", "Embroidered chest lockup", "Blue hem panel"]
   }
@@ -334,8 +351,8 @@ window.PRODUCTS = [
 /* Shop sections, in the order they appear on the home page */
 window.CATS = [
   { id: "tees", name: "T-shirts", line: "Oversized cotton tees in cream, black and white.", img: "img/arc-tee.webp", pos: "50% 45%" },
-  { id: "hoodies", name: "Hoodies", line: "Heavy fleece hoodies and a crew, embroidered and printed.", img: "img/studio-model.webp", pos: "50% 30%",
-    order: ["studio-hoodie", "series-hoodie", "arc-hoodie", "blue-hoodie", "wave-hoodie", "series-crew"] },
+  { id: "hoodies", name: "Hoodies", line: "Heavy fleece hoodies and two crews, embroidered and printed.", img: "img/studio-model.webp", pos: "50% 30%",
+    order: ["studio-hoodie", "series-hoodie", "arc-hoodie", "contour-hoodie", "blue-hoodie", "arc-crew", "wave-hoodie", "series-crew"] },
   { id: "dresses", name: "Dresses", line: "Black dresses and cream concept pieces, each with a line of Terac Blue.", img: "img/dress-long-front.webp", pos: "50% 22%",
     order: ["wave-mini-dress", "shirt-dress", "arc-maxi-dress", "tee-dress", "panel-shirt-dress", "cream-long-dress"] },
   { id: "stickers", name: "Stickers", line: "Die-cut stickers one at a time, or the whole sheet.", img: "img/stickers.webp", pos: "50% 50%",
