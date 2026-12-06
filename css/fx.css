@@ -224,3 +224,12 @@
   .filter { padding: 7px 13px; font-size: 14px; }
   .hot span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; padding: 0; }
 }
+
+/* hover zoom for products with one photo (mouse only; zooms toward the cursor) */
+@media (hover: hover) and (pointer: fine) {
+  .card--single .card__media img { transform-origin: var(--zx, 50%) var(--zy, 50%); transition: transform .7s var(--ease); }
+  .card--single:hover .card__media img:first-of-type { transform: scale(1.25); }
+  .gallery__main--zoom { cursor: zoom-in; }
+  .gallery__main--zoom img.is-on { transform-origin: var(--zx, 50%) var(--zy, 50%); transition: transform .45s var(--ease), opacity .4s; }
+  .gallery__main--zoom:hover img.is-on { transform: scale(1.9); }
+}

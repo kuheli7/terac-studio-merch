@@ -83,9 +83,21 @@
     var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
     m.style.setProperty("--rx", (-y * 7).toFixed(2) + "deg");
     m.style.setProperty("--ry", (x * 9).toFixed(2) + "deg");
+    m.style.setProperty("--zx", ((x + .5) * 100).toFixed(1) + "%");
+    m.style.setProperty("--zy", ((y + .5) * 100).toFixed(1) + "%");
     tilted = m;
   });
   document.addEventListener("pointerleave", resetTilt);
+
+  /* ---------- hover zoom on single-photo product pages: zooms toward the cursor ---------- */
+  document.addEventListener("pointermove", function (e) {
+    if (!fine.matches) return;
+    var g = e.target.closest && e.target.closest(".gallery__main--zoom");
+    if (!g) return;
+    var r = g.getBoundingClientRect();
+    g.style.setProperty("--zx", ((e.clientX - r.left) / r.width * 100).toFixed(1) + "%");
+    g.style.setProperty("--zy", ((e.clientY - r.top) / r.height * 100).toFixed(1) + "%");
+  });
 
   /* ---------- hotspots ---------- */
   var SPOTS = [
