@@ -51,10 +51,10 @@
   ];
 
   var RULES = [
-    ["One mark", "The shell mark is the only symbol. Never smaller than 1.8 cm; clear space around it equals half its width."],
-    ["One line of blue", "Terac Blue #0A06F7 appears once per piece, as an arc, a panel or a tag. Never as an all-over pattern."],
-    ["Three placements", "Left chest for the lockup, back neck for the mark, right hem for the blue moment. Every piece uses at least two."],
-    ["Two grounds", "Cream for the Core line, ink black for the Black Series. On every piece: about 60% ground, 30% blue, 10% ink."]
+    ["Wear quiet, carry loud", "Clothes stay quiet: the lockup at the left chest, the mark at the back neck, one line of Terac Blue at the hem. Totes and stickers carry the volume: big type and big blocks of blue."],
+    ["One mark, everywhere", "The shell mark is on every piece and is never redrawn. At least 1.8 cm, with clear space of half its width. On the illustrated stickers it gets a face but keeps its shape."],
+    ["Two grounds", "Cream for the Core line, ink black for the Black Series. The brand kit's 60% cream, 30% blue, 10% ink is the balance across the whole drop, not on each piece."],
+    ["Three volumes", "Quiet for what you wear every day. Loud for what you carry, so the brand reads across a room. Playful for stickers, because people choose them to show off."]
   ];
 
   var COLOURS = [
@@ -94,7 +94,7 @@
       '<section class="notes__block" id="notes-specs"><h2>Spec sheets</h2><p class="notes__lead">Dashed blue boxes are print or embroidery placements. Sizes are artwork sizes. Garment measurements are set on the first fit sample.</p><div class="specs">' + specs + '</div></section>' +
 
       '<section class="notes__block" id="notes-process"><h2>Process</h2><ol class="steps">' +
-      '<li><b>Brief to system.</b> Started from the Terac brand kit: Terac Blue, cream, ink and the shell mark. Set the four rules above before making any piece, so the range would read as one brand.</li>' +
+      '<li><b>Brief to system.</b> Started from the Terac brand kit: Terac Blue, cream, ink and the shell mark. Set rules for the clothes first: one mark, one line of blue. When the totes and sticker sheets came in much bolder, I kept them and widened the rules into three volumes instead of cutting the strongest pieces.</li>' +
       '<li><b>Generate, then edit hard.</b> Concept renders were made with AI image tools from written briefs. Many came back with the name misspelled as "Terrac" or with the wrong mark, so every product photo here was corrected by hand to the real Terac Studios lockup and shell mark.</li>' +
       '<li><b>Cut what did not fit.</b> Left out the mechanical keyboards and the acrylic sculpture: desk objects, not merch people wear or carry. Skipped the navy lanyard because the misspelled text on its strap could not be corrected cleanly. Dropped a pixelated filter on the film and cut repeated sections from the home page.</li>' +
       '<li><b>Sell it, not just show it.</b> Built the drop as a working shop: five sections, product pages, cart and an order request, so the range can be judged the way a customer meets it.</li>' +

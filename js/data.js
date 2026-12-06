@@ -170,7 +170,7 @@ window.PRODUCTS = [
   },
   {
     id: "tote-iterate", cat: "accessories", name: "Create Build Iterate Tote", type: "accessory", group: "Tote Series", price: 899,
-    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Tote Series",
+    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Loud line",
     images: [{ label: "Front", src: "img/tote-iterate.webp" }],
     who: "designers who want their process on their shoulder.",
     blurb: "Create, build, iterate in tall condensed type, with Terac Blue arcs, a blue handle and the lockup at the top corner.",
@@ -178,7 +178,7 @@ window.PRODUCTS = [
   },
   {
     id: "tote-cobalt", cat: "accessories", name: "Cobalt Type Tote", type: "accessory", group: "Tote Series", price: 899,
-    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Tote Series",
+    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Loud line",
     images: [{ label: "Front", src: "img/tote-cobalt.webp" }],
     who: "the boldest bag in the room: the name, huge, running up the side.",
     blurb: "TERAC set on a slant in giant cobalt letters, with Design, Build, Launch stacked beside it and a black quarter circle at the corner.",
@@ -186,7 +186,7 @@ window.PRODUCTS = [
   },
   {
     id: "tote-wave", cat: "accessories", name: "Wave Tote", type: "accessory", group: "Tote Series", price: 799,
-    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Tote Series",
+    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Loud line",
     images: [{ label: "Front", src: "img/tote-wave.webp" }],
     who: "everyday carry; the blue wave hides scuffs at the base.",
     blurb: "TERAC STUDIO in black over a sweeping Terac Blue wave with fine white contour lines and Design, Build, Create at the hem.",
@@ -194,7 +194,7 @@ window.PRODUCTS = [
   },
   {
     id: "tote-orbit", cat: "accessories", name: "Orbit Tote", type: "accessory", group: "Tote Series", price: 799,
-    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Tote Series",
+    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Loud line",
     images: [{ label: "Front", src: "img/tote-orbit.webp" }],
     who: "the walk to the venue, with a notebook and a laptop inside.",
     blurb: "TERAC with a blue underline, an orbit line with a single dot, and stacked blue arcs meeting a black corner.",
@@ -202,7 +202,7 @@ window.PRODUCTS = [
   },
   {
     id: "tote-block", cat: "accessories", name: "Studio Block Tote", type: "accessory", group: "Tote Series", price: 799,
-    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Tote Series",
+    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Loud line",
     images: [{ label: "Front", src: "img/tote-block.webp" }],
     who: "people who like the shapes more than the words.",
     blurb: "TERAC STUDIO beside a solid blue quarter circle, two stacked half moons and a big arc running off the edge.",
@@ -210,7 +210,7 @@ window.PRODUCTS = [
   },
   {
     id: "tote-arc-stack", cat: "accessories", name: "Arc Stack Tote", type: "accessory", group: "Tote Series", price: 799,
-    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Tote Series",
+    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Loud line",
     images: [{ label: "Front", src: "img/tote-arc-stack.webp" }],
     who: "a tote that matches the sticker sheet piece for piece.",
     blurb: "TERAC STUDIO with half-moon stack, a blue quarter dome and nested arcs, plus a small woven mark tag on the side seam.",
@@ -461,13 +461,13 @@ window.PRODUCTS = [
 
 /* Shop sections, in the order they appear on the home page */
 window.CATS = [
-  { id: "tees", name: "T-shirts", line: "Oversized cotton tees in cream, black and white.", img: "img/arc-tee.webp", pos: "50% 45%" },
-  { id: "hoodies", name: "Hoodies", line: "Heavy fleece hoodies and two crews, embroidered and printed.", img: "img/studio-model.webp", pos: "50% 30%",
+  { id: "tees", name: "T-shirts", line: "Wear quiet. Oversized cotton tees in cream, black and white.", img: "img/arc-tee.webp", pos: "50% 45%" },
+  { id: "hoodies", name: "Hoodies", line: "Wear quiet. Heavy fleece hoodies and two crews, embroidered and printed.", img: "img/studio-model.webp", pos: "50% 30%",
     order: ["studio-hoodie", "series-hoodie", "arc-hoodie", "contour-hoodie", "blue-hoodie", "arc-crew", "wave-hoodie", "series-crew"] },
-  { id: "dresses", name: "Dresses", line: "Black dresses and cream concept pieces, each with a line of Terac Blue.", img: "img/dress-long-front.webp", pos: "50% 22%",
+  { id: "dresses", name: "Dresses", line: "Wear quiet. Black dresses and cream concept pieces, each with one line of Terac Blue.", img: "img/dress-long-front.webp", pos: "50% 22%",
     order: ["wave-mini-dress", "shirt-dress", "arc-maxi-dress", "tee-dress", "panel-shirt-dress", "cream-long-dress"] },
-  { id: "stickers", name: "Stickers", line: "Die-cut stickers one at a time, or the whole sheet.", img: "img/stickers.webp", pos: "50% 50%",
+  { id: "stickers", name: "Stickers", line: "Playful. Die-cut stickers one at a time, or a whole sheet.", img: "img/stickers.webp", pos: "50% 50%",
     order: ["official-sticker-sheet", "mark-sticker", "illustration-sticker-sheet", "big-sticker-sheet", "paid-sticker", "geometric-sticker-sheet", "sticker-sheet", "logo-sticker", "hackathon-sticker"] },
-  { id: "accessories", name: "Accessories", line: "Caps, bags, a scarf, a cup, a notebook and things for your keys.", img: "img/cap-five.webp", pos: "60% 50%",
+  { id: "accessories", name: "Accessories", line: "Carry loud. Six graphic totes, caps, bags, a scarf, a cup and things for your keys.", img: "img/cap-five.webp", pos: "60% 50%",
     order: ["series-cap", "tote-iterate", "silk-scarf", "travel-cup", "tote-cobalt", "tech-organizer", "five-panel-cap", "tote-wave", "laptop-bag", "water-bottle", "tote-orbit", "sling-bag", "black-sleeve", "tote-block", "blue-brim-cap", "laptop-sleeve", "tote-arc-stack", "keychain", "canvas-tote", "hardcover-notebook", "lanyard-badge"] }
 ];

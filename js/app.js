@@ -117,7 +117,7 @@
     var cat = catById(p.cat);
     return '<div class="page"><a class="back" href="#/c/' + p.cat + '">← ' + esc(cat.name) + '</a>' +
       '<div class="pdp" id="pdp"><div class="gallery"><div class="gallery__main' + (p.images.length === 1 ? ' gallery__main--zoom' : '') + (p.cat === 'stickers' ? ' gallery__main--sticker' : '') + '">' + imgs + '</div>' + tabs + '</div>' +
-      '<div class="pdp__info"><p class="label">' + TYPE_LABEL[p.type] + (p.group === "Black Series" || p.group === "Tote Series" ? ' <span class="sep">/</span> ' + p.group : '') + ' <span class="sep">/</span> Drop 001</p>' +
+      '<div class="pdp__info"><p class="label">' + TYPE_LABEL[p.type] + (p.group === "Black Series" || p.group === "Tote Series" ? ' <span class="sep">/</span> ' + p.group + (p.group === "Tote Series" ? ' <span class="sep">/</span> Loud line' : '') : '') + ' <span class="sep">/</span> Drop 001</p>' +
       '<h1 class="pdp__title">' + esc(p.name) + '</h1><p class="pdp__price">' + fmt(p.price) + '</p>' +
       '<p class="pdp__blurb">' + esc(p.blurb) + '</p>' +
       (p.who ? '<p class="pdp__who"><span>Made for</span> ' + esc(p.who) + '</p>' : '') +
