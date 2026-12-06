@@ -279,6 +279,22 @@ window.PRODUCTS = [
     facts: ["19 die-cut stickers", "Matte vinyl", "One sheet"]
   },
   {
+    id: "official-sticker-sheet", cat: "stickers", name: "Official Sticker Sheet", type: "accessory", group: "Accessories", price: 349,
+    colour: "Multi", swatch: "linear-gradient(135deg,#0a06f7 50%,#f7f6f2 50%)", sizes: ONE, tag: "Sheet 01",
+    images: [{ label: "Sheet", src: "img/stk-official.webp" }, { label: "Close-up", src: "img/stk-official-close.webp" }],
+    who: "people whose laptop already says too much: Too many tabs, In review, Ship it.",
+    blurb: "Sheet 01: work-life jokes in Terac Blue line art. Too many tabs, This meeting could've been a form, Powered by chai, Orbital chaos, Paid studies only, Get paid for your expertise, and the shell mark in sunglasses.",
+    facts: ["18 die-cut stickers", "Matte vinyl, white border", "Sheet 01 of 02"]
+  },
+  {
+    id: "illustration-sticker-sheet", cat: "stickers", name: "Illustration Sticker Sheet", type: "accessory", group: "Accessories", price: 349,
+    colour: "Multi", swatch: "linear-gradient(135deg,#0a06f7 50%,#f7f6f2 50%)", sizes: ONE, tag: "Sheet 02",
+    images: [{ label: "Sheet", src: "img/stk-illustration.webp" }, { label: "Close-up", src: "img/stk-illustration-close.webp" }],
+    who: "researchers and designers: Research goblin, Ask better questions, Verified expert.",
+    blurb: "Sheet 02, the illustration edition: the shell mark as a little character. Research goblin, Cafe mode, Deep work club, Trust the process, Bug? feature., Form first and No more generic swag.",
+    facts: ["18 die-cut stickers", "Matte vinyl, white border", "Sheet 02 of 02"]
+  },
+  {
     id: "geometric-sticker-sheet", cat: "stickers", name: "Geometric Sticker Sheet", type: "accessory", group: "Accessories", price: 349,
     colour: "Multi", swatch: "linear-gradient(135deg,#0a06f7 50%,#f7f6f2 50%)", sizes: ONE, tag: "20 stickers",
     images: [{ label: "Sheet", src: "img/stk-geometric.webp" }],
@@ -451,7 +467,7 @@ window.CATS = [
   { id: "dresses", name: "Dresses", line: "Black dresses and cream concept pieces, each with a line of Terac Blue.", img: "img/dress-long-front.webp", pos: "50% 22%",
     order: ["wave-mini-dress", "shirt-dress", "arc-maxi-dress", "tee-dress", "panel-shirt-dress", "cream-long-dress"] },
   { id: "stickers", name: "Stickers", line: "Die-cut stickers one at a time, or the whole sheet.", img: "img/stickers.webp", pos: "50% 50%",
-    order: ["big-sticker-sheet", "mark-sticker", "geometric-sticker-sheet", "paid-sticker", "sticker-sheet", "logo-sticker", "hackathon-sticker"] },
+    order: ["official-sticker-sheet", "mark-sticker", "illustration-sticker-sheet", "big-sticker-sheet", "paid-sticker", "geometric-sticker-sheet", "sticker-sheet", "logo-sticker", "hackathon-sticker"] },
   { id: "accessories", name: "Accessories", line: "Caps, bags, a scarf, a cup, a notebook and things for your keys.", img: "img/cap-five.webp", pos: "60% 50%",
     order: ["series-cap", "tote-iterate", "silk-scarf", "travel-cup", "tote-cobalt", "tech-organizer", "five-panel-cap", "tote-wave", "laptop-bag", "water-bottle", "tote-orbit", "sling-bag", "black-sleeve", "tote-block", "blue-brim-cap", "laptop-sleeve", "tote-arc-stack", "keychain", "canvas-tote", "hardcover-notebook", "lanyard-badge"] }
 ];
