@@ -52,7 +52,7 @@
   }
   function cardHTML(p) {
     var second = p.images[1] ? imgTag(p.images[1], "", ' loading="lazy"') : "";
-    return '<a class="card reveal' + (p.images.length === 1 ? ' card--single' : '') + '" href="#/p/' + p.id + '" data-route="/p/' + p.id + '">' +
+    return '<a class="card reveal' + (p.images.length === 1 ? ' card--single' : '') + (p.cat === 'stickers' ? ' card--sticker' : '') + '" href="#/p/' + p.id + '" data-route="/p/' + p.id + '">' +
       '<div class="card__media"><span class="card__tag">' + esc(p.tag) + '</span>' +
       imgTag(p.images[0], p.name + ", " + p.images[0].label.toLowerCase() + " view", ' loading="lazy" width="1100" height="1100"') + second + '</div>' +
       '<div class="card__info"><span class="card__name">' + esc(p.name) + '</span><span class="card__price">' + fmt(p.price) + '</span></div></a>';
@@ -116,7 +116,7 @@
     var others = same.concat(rest).slice(0, 3).map(cardHTML).join("");
     var cat = catById(p.cat);
     return '<div class="page"><a class="back" href="#/c/' + p.cat + '">← ' + esc(cat.name) + '</a>' +
-      '<div class="pdp" id="pdp"><div class="gallery"><div class="gallery__main' + (p.images.length === 1 ? ' gallery__main--zoom' : '') + '">' + imgs + '</div>' + tabs + '</div>' +
+      '<div class="pdp" id="pdp"><div class="gallery"><div class="gallery__main' + (p.images.length === 1 ? ' gallery__main--zoom' : '') + (p.cat === 'stickers' ? ' gallery__main--sticker' : '') + '">' + imgs + '</div>' + tabs + '</div>' +
       '<div class="pdp__info"><p class="label">' + TYPE_LABEL[p.type] + (p.group === "Black Series" ? ' <span class="sep">/</span> Black Series' : '') + ' <span class="sep">/</span> Drop 001</p>' +
       '<h1 class="pdp__title">' + esc(p.name) + '</h1><p class="pdp__price">' + fmt(p.price) + '</p>' +
       '<p class="pdp__blurb">' + esc(p.blurb) + '</p>' +
