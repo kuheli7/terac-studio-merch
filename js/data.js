@@ -169,6 +169,54 @@ window.PRODUCTS = [
     facts: ["Natural canvas", "Stitched handles", "Printed front"]
   },
   {
+    id: "tote-iterate", cat: "accessories", name: "Create Build Iterate Tote", type: "accessory", group: "Tote Series", price: 899,
+    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Tote Series",
+    images: [{ label: "Front", src: "img/tote-iterate.webp" }],
+    who: "designers who want their process on their shoulder.",
+    blurb: "Create, build, iterate in tall condensed type, with Terac Blue arcs, a blue handle and the lockup at the top corner.",
+    facts: ["Natural canvas, 12 oz", "One blue handle", "Two-colour screen print"]
+  },
+  {
+    id: "tote-cobalt", cat: "accessories", name: "Cobalt Type Tote", type: "accessory", group: "Tote Series", price: 899,
+    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Tote Series",
+    images: [{ label: "Front", src: "img/tote-cobalt.webp" }],
+    who: "the boldest bag in the room: the name, huge, running up the side.",
+    blurb: "TERAC set on a slant in giant cobalt letters, with Design, Build, Launch stacked beside it and a black quarter circle at the corner.",
+    facts: ["Natural canvas, 12 oz", "Gusseted base", "Two-colour screen print"]
+  },
+  {
+    id: "tote-wave", cat: "accessories", name: "Wave Tote", type: "accessory", group: "Tote Series", price: 799,
+    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Tote Series",
+    images: [{ label: "Front", src: "img/tote-wave.webp" }],
+    who: "everyday carry; the blue wave hides scuffs at the base.",
+    blurb: "TERAC STUDIO in black over a sweeping Terac Blue wave with fine white contour lines and Design, Build, Create at the hem.",
+    facts: ["Natural canvas, 12 oz", "Flat base", "Two-colour screen print"]
+  },
+  {
+    id: "tote-orbit", cat: "accessories", name: "Orbit Tote", type: "accessory", group: "Tote Series", price: 799,
+    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Tote Series",
+    images: [{ label: "Front", src: "img/tote-orbit.webp" }],
+    who: "the walk to the venue, with a notebook and a laptop inside.",
+    blurb: "TERAC with a blue underline, an orbit line with a single dot, and stacked blue arcs meeting a black corner.",
+    facts: ["Natural canvas, 12 oz", "Flat base", "Two-colour screen print"]
+  },
+  {
+    id: "tote-block", cat: "accessories", name: "Studio Block Tote", type: "accessory", group: "Tote Series", price: 799,
+    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Tote Series",
+    images: [{ label: "Front", src: "img/tote-block.webp" }],
+    who: "people who like the shapes more than the words.",
+    blurb: "TERAC STUDIO beside a solid blue quarter circle, two stacked half moons and a big arc running off the edge.",
+    facts: ["Natural canvas, 12 oz", "Flat base", "Two-colour screen print"]
+  },
+  {
+    id: "tote-arc-stack", cat: "accessories", name: "Arc Stack Tote", type: "accessory", group: "Tote Series", price: 799,
+    colour: "Natural and Terac Blue", swatch: "linear-gradient(135deg,#0a06f7 50%,#efe6da 50%)", sizes: ONE, tag: "Tote Series",
+    images: [{ label: "Front", src: "img/tote-arc-stack.webp" }],
+    who: "a tote that matches the sticker sheet piece for piece.",
+    blurb: "TERAC STUDIO with half-moon stack, a blue quarter dome and nested arcs, plus a small woven mark tag on the side seam.",
+    facts: ["Natural canvas, 12 oz", "Woven side tag", "Two-colour screen print"]
+  },
+  {
     id: "hardcover-notebook", cat: "accessories", name: "Hardcover Notebook", type: "accessory", group: "Accessories", price: 699,
     colour: "Cream", swatch: "#efe6da", sizes: ONE, tag: "Elastic closure",
     images: [
@@ -229,6 +277,14 @@ window.PRODUCTS = [
     who: "laptop lids and water bottles at every event: the cheapest way to spread the brand.",
     blurb: "Every sticker in one sheet: the lockup, the shell mark, Get paid for your expertise, Design Hackathon chips, status pills and a few arrows.",
     facts: ["19 die-cut stickers", "Matte vinyl", "One sheet"]
+  },
+  {
+    id: "geometric-sticker-sheet", cat: "stickers", name: "Geometric Sticker Sheet", type: "accessory", group: "Accessories", price: 349,
+    colour: "Multi", swatch: "linear-gradient(135deg,#0a06f7 50%,#f7f6f2 50%)", sizes: ONE, tag: "20 stickers",
+    images: [{ label: "Sheet", src: "img/stk-geometric.webp" }],
+    who: "anyone with a Tote Series bag: the same shapes, small enough for a laptop.",
+    blurb: "Twenty die-cut stickers from the tote graphics: half moons, arcs, a clover, a globe, pills and wordmarks in Terac Blue, black and cream.",
+    facts: ["20 die-cut stickers", "Matte vinyl", "Matches the Tote Series"]
   },
   {
     id: "mark-sticker", cat: "stickers", name: "Shell Mark Sticker", type: "accessory", group: "Accessories", price: 99,
@@ -395,8 +451,7 @@ window.CATS = [
   { id: "dresses", name: "Dresses", line: "Black dresses and cream concept pieces, each with a line of Terac Blue.", img: "img/dress-long-front.webp", pos: "50% 22%",
     order: ["wave-mini-dress", "shirt-dress", "arc-maxi-dress", "tee-dress", "panel-shirt-dress", "cream-long-dress"] },
   { id: "stickers", name: "Stickers", line: "Die-cut stickers one at a time, or the whole sheet.", img: "img/stickers.webp", pos: "50% 50%",
-    order: ["big-sticker-sheet", "mark-sticker", "paid-sticker", "sticker-sheet", "logo-sticker", "hackathon-sticker"] },
+    order: ["big-sticker-sheet", "mark-sticker", "geometric-sticker-sheet", "paid-sticker", "sticker-sheet", "logo-sticker", "hackathon-sticker"] },
   { id: "accessories", name: "Accessories", line: "Caps, bags, a scarf, a cup, a notebook and things for your keys.", img: "img/cap-five.webp", pos: "60% 50%",
-    order: ["series-cap", "laptop-bag", "silk-scarf", "travel-cup", "five-panel-cap", "tech-organizer", "canvas-tote", "water-bottle", "sling-bag",
-            "black-sleeve", "blue-brim-cap", "laptop-sleeve", "keychain", "hardcover-notebook", "lanyard-badge"] }
+    order: ["series-cap", "tote-iterate", "silk-scarf", "travel-cup", "tote-cobalt", "tech-organizer", "five-panel-cap", "tote-wave", "laptop-bag", "water-bottle", "tote-orbit", "sling-bag", "black-sleeve", "tote-block", "blue-brim-cap", "laptop-sleeve", "tote-arc-stack", "keychain", "canvas-tote", "hardcover-notebook", "lanyard-badge"] }
 ];
