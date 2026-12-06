@@ -318,4 +318,16 @@
   window.TeracReveal = observeReveals;
   /* ---------- init ---------- */
   renderCartCount(); renderCats(); observeReveals(); route();
+
+  /* phone menu */
+  (function () {
+    var btn = document.getElementById("menuBtn"), bar = document.querySelector(".pill-nav"), nav = document.getElementById("mainNav");
+    if (!btn) return;
+    function set(open) { bar.classList.toggle("nav-open", open); btn.setAttribute("aria-expanded", open); btn.textContent = open ? "Close" : "Menu"; }
+    btn.addEventListener("click", function () { set(!bar.classList.contains("nav-open")); });
+    nav.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && bar.classList.contains("nav-open")) { set(false); btn.focus(); } });
+    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) set(false); });
+    window.addEventListener("hashchange", function () { set(false); });
+  })();
 })();

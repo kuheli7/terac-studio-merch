@@ -9,12 +9,12 @@
   <meta property="og:title" content="Terac Studio Merchandise: Drop 001">
   <meta property="og:description" content="Wear your expertise. Apparel and everyday carry in Terac Blue, cream and ink.">
   <meta property="og:image" content="img/studio-model.webp">
-  <link rel="icon" type="image/png" href="img/mark.png?v=30">
+  <link rel="icon" type="image/png" href="img/mark.png?v=32">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800;900&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=30">
-  <link rel="stylesheet" href="css/fx.css?v=30">
+  <link rel="stylesheet" href="css/style.css?v=32">
+  <link rel="stylesheet" href="css/fx.css?v=32">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -22,18 +22,22 @@
 
   <header class="pill-nav" id="top">
     <a class="brand" href="#/" data-route="/" aria-label="Terac Studios, home">
-      <img src="img/logo.png?v=30" alt="Terac Studios" width="1332" height="486">
+      <img src="img/logo.png?v=32" alt="Terac Studios" width="1332" height="486">
     </a>
-    <nav class="nav" aria-label="Main">
+    <nav class="nav" id="mainNav" aria-label="Main">
       <a href="#/c/tees">T-shirts</a>
       <a href="#/c/hoodies">Hoodies</a>
       <a href="#/c/dresses">Dresses</a>
       <a href="#/c/stickers">Stickers</a>
       <a href="#/c/accessories">Accessories</a>
+      <a class="nav__extra" href="#/notes">Design notes</a>
     </nav>
+    <div class="pill-nav__end">
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
     <button class="cart-btn" id="cartBtn" aria-haspopup="dialog" aria-controls="drawer">
       <span>Cart</span><span class="cart-count" id="cartCount" aria-live="polite">0</span>
     </button>
+    </div>
   </header>
 
   <main id="main">
@@ -118,7 +122,7 @@
   <footer class="footer">
     <div class="footer__top">
       <div>
-        <img class="footer__logo" src="img/logo.png?v=30" alt="Terac Studios" width="1332" height="486" loading="lazy">
+        <img class="footer__logo" src="img/logo.png?v=32" alt="Terac Studios" width="1332" height="486" loading="lazy">
         <p class="footer__line">Design <span class="sep">/</span> Product <span class="sep">/</span> Experience</p>
         <p class="footer__kit">Colours and type from the Terac Brand Kit: Terac Blue #0A06F7, cream, ink. Sofia Sans Extra Condensed, Geist, Geist Mono.</p>
       </div>
@@ -151,9 +155,9 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/data.js?v=30"></script>
-  <script src="js/notes.js?v=30"></script>
-  <script src="js/app.js?v=30"></script>
-  <script src="js/fx.js?v=30"></script>
+  <script src="js/data.js?v=32"></script>
+  <script src="js/notes.js?v=32"></script>
+  <script src="js/app.js?v=32"></script>
+  <script src="js/fx.js?v=32"></script>
 </body>
 </html>
