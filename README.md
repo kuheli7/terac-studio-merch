@@ -1,6 +1,6 @@
 # Terac Studio Merchandise: Drop 001
 
-Hackathon build for the Apparel Track. A campaign-style shop with 22 pieces in five sections, including a Black Series line.
+Hackathon build for the Apparel Track. A campaign-style shop with 25 pieces in five sections, including a Black Series line.
 
 **Flow:** product grid, product page (views, size, quantity), cart drawer, order request, confirmation.
 
@@ -31,5 +31,5 @@ GitHub Pages, branch `main`, root folder. Paths are relative and routes use `#/`
 ## History
 
 - **Submitted at the event (6 Dec 2026):** tag `hackathon-submission` (commit `ce401b6`): grid, product pages, cart, order request, on the Terac brand kit.
-- **Added on 7 Dec 2026:** the campaign layout above, the film, the five sections, the Black Series pieces and the dresses. On the Black Series photos the parallelogram mark was replaced with the Terac shell mark.
+- **Added on 7 Dec 2026:** the campaign layout above, the film, the five sections, the Black Series pieces and the dresses. On the Black Series and black dress photos, wrong or misspelled logos were replaced with the real Terac Studios mark and lockup.
 - The first commit is an earlier "Terrac Studio" version of the store.

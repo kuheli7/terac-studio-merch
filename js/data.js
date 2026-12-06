@@ -190,9 +190,39 @@ window.PRODUCTS = [
     facts: ["Die-cut stickers", "One sheet"]
   },
 
-  /* ---------- Dresses (concept pieces) ---------- */
+  /* ---------- Dresses ---------- */
   {
-    id: "shirt-dress", cat: "dresses", name: "Shirt Dress", type: "dress", group: "Core", price: 2899,
+    id: "wave-mini-dress", cat: "dresses", name: "Wave Mini Dress", type: "dress", group: "Black Series", price: 2699,
+    colour: "Black", swatch: "#111111", sizes: ["XS", "S", "M", "L", "XL"], tag: "Black Series",
+    images: [
+      { label: "Front", src: "img/dress-short-front.webp", pos: "50% 40%" },
+      { label: "Back", src: "img/dress-short-back.webp", pos: "50% 40%" }
+    ],
+    blurb: "A black skater dress with short sleeves. The Terac Studios lockup at the chest, the shell mark under a keyhole button at the back, and fine blue wave lines across the skirt.",
+    facts: ["Fitted waist, flared skirt", "Back keyhole button", "Embroidered chest lockup", "Wave line print"]
+  },
+  {
+    id: "arc-maxi-dress", cat: "dresses", name: "Arc Maxi Dress", type: "dress", group: "Black Series", price: 3299,
+    colour: "Black", swatch: "#111111", sizes: ["XS", "S", "M", "L", "XL"], tag: "Black Series",
+    images: [
+      { label: "Front", src: "img/dress-long-front.webp", pos: "50% 62%" },
+      { label: "Back", src: "img/dress-long-back.webp", pos: "50% 62%" }
+    ],
+    blurb: "A floor-length black dress with a notch neck, three-quarter puff sleeves and a tie belt. Blue arcs run down the skirt, and the shell mark sits between the shoulders.",
+    facts: ["Full-length skirt", "Tie belt", "Puff sleeves", "Embroidered back mark"]
+  },
+  {
+    id: "panel-shirt-dress", cat: "dresses", name: "Panel Shirt Dress", type: "dress", group: "Black Series", price: 3199,
+    colour: "Black", swatch: "#111111", sizes: ["XS", "S", "M", "L", "XL"], tag: "Black Series",
+    images: [
+      { label: "Front", src: "img/dress-shirt-front.webp", pos: "50% 62%" },
+      { label: "Back", src: "img/dress-shirt-back.webp", pos: "50% 62%" }
+    ],
+    blurb: "A long black shirt dress with a button front and a bow at the back. Two blue lines sweep down to a solid Terac Blue panel at the hem.",
+    facts: ["Button front", "Back tie bow", "Chest lockup and back mark", "Solid blue hem panel"]
+  },
+  {
+    id: "shirt-dress", cat: "dresses", name: "Cream Shirt Dress", type: "dress", group: "Core", price: 2899,
     colour: "Cream", swatch: "#efe6da", sizes: ["XS", "S", "M", "L", "XL"], tag: "Concept piece",
     images: [
       { label: "Back", src: "img/dress-back.webp", pos: "50% 30%" },
@@ -202,7 +232,7 @@ window.PRODUCTS = [
     facts: ["Relaxed fit", "Tie belt", "Embroidered back mark", "Line print to the hem"]
   },
   {
-    id: "tee-dress", cat: "dresses", name: "Tee Dress", type: "dress", group: "Core", price: 2499,
+    id: "tee-dress", cat: "dresses", name: "Cream Tee Dress", type: "dress", group: "Core", price: 2499,
     colour: "Cream", swatch: "#efe6da", sizes: ["XS", "S", "M", "L", "XL"], tag: "Concept piece",
     images: [{ label: "Back", src: "img/dress-back-2.webp", pos: "50% 30%" }],
     blurb: "A fitted cream tee dress with puff sleeves, the shell mark at the back of the neck and a blue quarter circle at the hem.",
@@ -214,7 +244,7 @@ window.PRODUCTS = [
 window.CATS = [
   { id: "tees", name: "T-shirts", line: "Oversized cotton tees in cream, black and white.", img: "img/arc-tee.webp", pos: "50% 45%" },
   { id: "hoodies", name: "Hoodies", line: "Heavy fleece hoodies and a crew, embroidered and printed.", img: "img/studio-model.webp", pos: "50% 30%" },
-  { id: "dresses", name: "Dresses", line: "Two concept pieces in cream with a line of Terac Blue.", img: "img/dress-back.webp", pos: "50% 25%" },
+  { id: "dresses", name: "Dresses", line: "Three black dresses printed in Terac Blue, and two cream concept pieces.", img: "img/dress-long-front.webp", pos: "50% 22%" },
   { id: "stickers", name: "Stickers", line: "Die-cut stickers and a notebook to put them on.", img: "img/stickers.webp", pos: "50% 50%" },
   { id: "accessories", name: "Accessories", line: "Caps, bags, a bottle and a lanyard.", img: "img/cap-five.webp", pos: "60% 50%" }
 ];
