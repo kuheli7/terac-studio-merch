@@ -79,7 +79,7 @@ window.PRODUCTS = [
       { label: "Full look", src: "img/bs-hoodie-full.webp", pos: "50% 30%" },
       { label: "Sleeve", src: "img/bs-portrait-2.webp", pos: "30% 60%" }
     ],
-    blurb: "Black oversized hoodie. The parallelogram mark and Terac Studio in white at the chest, a line-drawn frame and one block of Terac Blue across the front, Research / Build / Experiment down the sleeve.",
+    blurb: "Black oversized hoodie. The blue shell mark and Terac Studio in white at the chest, a line-drawn frame and one block of Terac Blue across the front, Research / Build / Experiment down the sleeve.",
     facts: ["Oversized fit", "Kangaroo pocket", "Sleeve print", "Metal-tipped drawcords"]
   },
   {
@@ -109,7 +109,7 @@ window.PRODUCTS = [
       { label: "On head", src: "img/bs-cap.webp", pos: "50% 20%" },
       { label: "With hoodie", src: "img/bs-portrait-1.webp", pos: "50% 20%" }
     ],
-    blurb: "Black six-panel cap with the parallelogram mark embroidered in Terac Blue on the front.",
+    blurb: "Black six-panel cap with the shell mark embroidered in Terac Blue on the front.",
     facts: ["One size, adjustable", "Embroidered mark"]
   },
 

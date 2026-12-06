@@ -1,6 +1,6 @@
 # Terac Studio Merchandise: Drop 001
 
-Hackathon build for the Apparel Track. A campaign-style shop with 21 pieces: a Core line, a Black Series and 9 accessories.
+Hackathon build for the Apparel Track. A campaign-style shop with 22 pieces in five sections, including a Black Series line.
 
 **Flow:** product grid, product page (views, size, quantity), cart drawer, order request, confirmation.
 
@@ -13,10 +13,9 @@ Hackathon build for the Apparel Track. A campaign-style shop with 21 pieces: a C
 ## What's on the page
 
 - A film hero: a pixelated Terac Blue duotone loop whose frame grows to full screen as you scroll.
-- A shop grid with Core / Black Series / Accessories filters and a 3D tilt on cards.
+- Five shop sections (T-shirts, Hoodies, Dresses, Stickers, Accessories). Click one to see everything in it.
 - "Look closer": hotspots on the Studio Hoodie look swap in close-ups of the embroidery, labels and tags.
-- The Black Series as a sticky horizontal reel (native swipe on phones).
-- A lookbook mosaic with clip reveals and scroll-linked zoom.
+- Cards tilt under the mouse. Single-photo products zoom toward the cursor.
 - A pause-motion button. All motion also stops under `prefers-reduced-motion`.
 
 ## Run
@@ -32,5 +31,5 @@ GitHub Pages, branch `main`, root folder. Paths are relative and routes use `#/`
 ## History
 
 - **Submitted at the event (6 Dec 2026):** tag `hackathon-submission` (commit `ce401b6`): grid, product pages, cart, order request, on the Terac brand kit.
-- **Added after the event (7 Dec 2026):** the campaign layout above, the Black Series, the film and the new lookbook. Not part of the judged submission.
+- **Added on 7 Dec 2026:** the campaign layout above, the film, the five sections, the Black Series pieces and the dresses. On the Black Series photos the parallelogram mark was replaced with the Terac shell mark.
 - The first commit is an earlier "Terrac Studio" version of the store.
