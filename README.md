@@ -12,7 +12,7 @@ Hackathon build for the Apparel Track. A campaign-style shop with 37 pieces in f
 
 ## What's on the page
 
-- A film hero: a pixelated Terac Blue duotone loop whose frame grows to full screen as you scroll.
+- A film hero: a 9-second campaign film whose frame grows to full screen as you scroll. Chips over it light up for each scene (T-shirts, Hoodies, Dresses, Accessories) and open that section.
 - Five shop sections (T-shirts, Hoodies, Dresses, Stickers, Accessories). Click one to see everything in it.
 - "Look closer": hotspots on the Studio Hoodie look swap in close-ups of the embroidery, labels and tags.
 - Cards tilt under the mouse. Single-photo products zoom toward the cursor.

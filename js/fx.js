@@ -30,6 +30,19 @@
   }
   document.addEventListener("visibilitychange", playVideo);
 
+  /* scene chips + live timecode follow the film */
+  var chaps = $$(".film__chap"), recT = $(".film__rec b");
+  function syncChaps() {
+    var t = video.currentTime || 0;
+    chaps.forEach(function (c) {
+      var a = Number(c.dataset.from), b = Number(c.dataset.to), on = t >= a && t < b;
+      c.classList.toggle("is-on", on);
+      c.style.setProperty("--cp", on ? ((t - a) / (b - a)).toFixed(3) : "0");
+    });
+    if (recT) recT.textContent = "00:0" + Math.min(9, Math.floor(t));
+  }
+  if (video) { video.addEventListener("timeupdate", syncChaps); video.addEventListener("seeked", syncChaps); }
+
   /* ---------- scroll loop ---------- */
   var ticking = false;
   function update() {
