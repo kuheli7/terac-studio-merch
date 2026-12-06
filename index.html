@@ -13,8 +13,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800;900&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=8">
-  <link rel="stylesheet" href="css/fx.css?v=8">
+  <link rel="stylesheet" href="css/style.css?v=10">
+  <link rel="stylesheet" href="css/fx.css?v=10">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -25,10 +25,11 @@
       <img src="img/logo.png" alt="Terac Studios" width="1332" height="486">
     </a>
     <nav class="nav" aria-label="Main">
-      <a href="#/" data-route="/" data-scroll="shop">Shop</a>
-      <a href="#/" data-route="/" data-scroll="series">Black Series</a>
-      <a href="#/" data-route="/" data-scroll="details">Details</a>
-      <a href="#/" data-route="/" data-scroll="lookbook">Lookbook</a>
+      <a href="#/c/tees">T-shirts</a>
+      <a href="#/c/hoodies">Hoodies</a>
+      <a href="#/c/dresses">Dresses</a>
+      <a href="#/c/stickers">Stickers</a>
+      <a href="#/c/accessories">Accessories</a>
     </nav>
     <button class="cart-btn" id="cartBtn" aria-haspopup="dialog" aria-controls="drawer">
       <span>Cart</span><span class="cart-count" id="cartCount" aria-live="polite">0</span>
@@ -64,35 +65,23 @@
         </div>
       </section>
 
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee__track">
-          <span>Design</span><span>Product</span><span>Experience</span><span>Drop 001</span><span>Research</span><span>Build</span><span>Experiment</span><span>Terac Blue</span>
-          <span>Design</span><span>Product</span><span>Experience</span><span>Drop 001</span><span>Research</span><span>Build</span><span>Experiment</span><span>Terac Blue</span>
-        </div>
-      </div>
-
-      <!-- 02 Shop -->
+      <!-- 02 Shop by section -->
       <section class="section" id="shop">
         <div class="section__head reveal">
           <div>
-            <p class="label"><i class="dot"></i>02 <span class="sep">/</span> Drop 001</p>
-            <h2>Twenty-one pieces.<br>One line of blue.</h2>
+            <p class="label"><i class="dot"></i>Drop 001 <span class="sep">/</span> Shop</p>
+            <h2>Pick a section.</h2>
           </div>
-          <div class="filters" role="group" aria-label="Filter products">
-            <button class="filter is-on" data-filter="all" aria-pressed="true">All</button>
-            <button class="filter" data-filter="Core" aria-pressed="false">Core</button>
-            <button class="filter" data-filter="Black Series" aria-pressed="false">Black Series</button>
-            <button class="filter" data-filter="Accessories" aria-pressed="false">Accessories</button>
-          </div>
+          <p class="section__note">Five sections, one line of Terac Blue. Tap one to see everything in it.</p>
         </div>
-        <div class="grid" id="grid"></div>
+        <div class="cats" id="cats"></div>
       </section>
 
       <!-- 03 Look closer: hotspots -->
       <section class="section section--blue" id="details">
         <div class="spot">
           <div class="spot__intro reveal">
-            <p class="label label--light"><i class="dot dot--white"></i>03 <span class="sep">/</span> Look closer</p>
+            <p class="label label--light"><i class="dot dot--white"></i>Look closer</p>
             <h2>Made to be looked at closely.</h2>
             <p>Tap a dot on the Studio Hoodie look. Every mark is embroidered, woven or printed, and the blue only shows where it counts.</p>
           </div>
@@ -114,75 +103,6 @@
         </div>
       </section>
 
-      <!-- 04 Black Series: sticky horizontal reel -->
-      <section class="series" id="series" aria-label="Black Series">
-        <div class="series__stage">
-          <div class="series__track">
-            <div class="series__intro">
-              <p class="label label--light"><i class="dot"></i>04 <span class="sep">/</span> Black Series</p>
-              <h2>Research.<br>Build.<br><span class="blue">Experiment.</span></h2>
-              <p>A second line in black and white. A line-drawn frame, one block of Terac Blue, and three words down the sleeve.</p>
-              <a class="btn btn--blue" href="#/" data-route="/" data-scroll="shop" data-pick="Black Series">Shop Black Series <span class="arrow" aria-hidden="true">→</span></a>
-            </div>
-            <figure class="series__card"><img src="img/bs-portrait-1.webp" alt="Model in the black Series Hoodie and Series Cap" width="1188" height="1300" loading="lazy"><figcaption>Series Hoodie <span class="sep">/</span> Series Cap</figcaption></figure>
-            <figure class="series__card series__card--tall"><img src="img/bs-hoodie-full.webp" alt="Full look: black Series Hoodie with black cargo trousers and white trainers" width="867" height="1300" loading="lazy"><figcaption>Full look <span class="sep">/</span> hoodie and cargo</figcaption></figure>
-            <figure class="series__card"><img src="img/bs-portrait-2.webp" alt="Close-up of the Series Hoodie with Research, Build, Experiment printed on the sleeve" width="1188" height="1300" loading="lazy"><figcaption>Sleeve print</figcaption></figure>
-            <figure class="series__card series__card--tall"><img src="img/bs-tee-full.webp" alt="Full look: white Series Tee with white cargo trousers" width="867" height="1300" loading="lazy"><figcaption>Series Tee <span class="sep">/</span> white</figcaption></figure>
-            <figure class="series__card series__card--tall"><img src="img/bs-crew-full.webp" alt="Full look: black Series Crew sweatshirt, cap and cargo trousers" width="867" height="1300" loading="lazy"><figcaption>Series Crew</figcaption></figure>
-            <figure class="series__card"><img src="img/bs-portrait-3.webp" alt="Model in the Series Hoodie and cap with the mark and wordmark on the front" width="1188" height="1300" loading="lazy"><figcaption>Cap <span class="sep">/</span> embroidered front</figcaption></figure>
-          </div>
-          <div class="series__bar" aria-hidden="true"><i></i></div>
-        </div>
-      </section>
-
-      <!-- 05 Lookbook mosaic -->
-      <section class="section" id="lookbook">
-        <div class="section__head reveal">
-          <div>
-            <p class="label"><i class="dot"></i>05 <span class="sep">/</span> Lookbook</p>
-            <h2>On the street,<br>at the desk.</h2>
-          </div>
-          <p class="section__note">Concept renders of the wider range, including pieces that are not in this drop yet.</p>
-        </div>
-        <div class="mosaic">
-          <figure class="m m--a m--shop reveal clip zoom"><img src="img/blue-scene.webp" alt="Studio desk scene: a Terac Blue wordmark hoodie, cream cap, notebook, mug and laptop sticker" width="1070" height="890" loading="lazy"><figcaption>Blue wordmark hoodie</figcaption><a class="m__link" href="#/p/blue-hoodie" data-route="/p/blue-hoodie" aria-label="Shop the Blue Wordmark Hoodie"><span>Shop <span aria-hidden="true">→</span></span></a></figure>
-          <figure class="m m--b m--shop reveal clip zoom"><img src="img/ess-scene.webp" alt="Model at a desk in the Wordmark Tee with a canvas tote" width="705" height="800" loading="lazy"><figcaption>Wordmark Tee</figcaption><a class="m__link" href="#/p/wordmark-tee" data-route="/p/wordmark-tee" aria-label="Shop the Wordmark Tee"><span>Shop <span aria-hidden="true">→</span></span></a></figure>
-          <figure class="m m--c reveal clip zoom"><img src="img/dress-back.webp" alt="Back view of a cream shirt dress with a small blue shell mark between the shoulders" width="343" height="512" loading="lazy"><figcaption>Shirt dress <span class="sep">/</span> concept</figcaption></figure>
-          <figure class="m m--d reveal clip zoom"><img src="img/cap-man.webp" alt="Cream cap with the embroidered shell mark" width="359" height="280" loading="lazy"><figcaption>Shell cap</figcaption></figure>
-          <figure class="m m--e reveal clip zoom"><img src="img/dress-belt.webp" alt="Tie belt and fine blue line print on the shirt dress" width="447" height="327" loading="lazy"><figcaption>Line print</figcaption></figure>
-          <figure class="m m--f m--shop reveal clip zoom"><img src="img/blue-print.webp" alt="White embroidered TERAC wordmark on Terac Blue fleece" width="283" height="175" loading="lazy"><figcaption>Embroidery</figcaption><a class="m__link" href="#/p/blue-hoodie" data-route="/p/blue-hoodie" aria-label="Shop the Blue Wordmark Hoodie"><span>Shop <span aria-hidden="true">→</span></span></a></figure>
-          <figure class="m m--g reveal clip zoom"><img src="img/dress-back-2.webp" alt="Back of a cream tee dress with the shell mark and a blue quarter circle at the hem" width="335" height="491" loading="lazy"><figcaption>Tee dress <span class="sep">/</span> concept</figcaption></figure>
-          <figure class="m m--h reveal clip zoom"><img src="img/black-tag.webp" alt="Blue woven shell tag on a black cuff" width="290" height="226" loading="lazy"><figcaption>Woven tag</figcaption></figure>
-          <figure class="m m--i reveal clip zoom"><img src="img/coll-fabric.webp" alt="Close-up of cream cotton with a solid Terac Blue print" width="396" height="269" loading="lazy"><figcaption>Cotton and ink</figcaption></figure>
-          <figure class="m m--j reveal clip zoom"><img src="img/blue-notebook.webp" alt="Cream notebook cover with the shell mark, TERAC and a blue elastic band" width="283" height="173" loading="lazy"><figcaption>Notebook</figcaption></figure>
-        </div>
-      </section>
-
-      <!-- 06 Brand kit -->
-      <section class="section section--kit" id="kit">
-        <div class="kit reveal">
-          <div>
-            <p class="label"><i class="dot"></i>06 <span class="sep">/</span> Brand kit</p>
-            <h2>Built on the Terac kit.</h2>
-            <p class="kit__lead">Every colour and typeface on this site comes from the Terac Brand Kit. Cream does most of the work, Terac Blue carries the identity, ink holds it together.</p>
-          </div>
-          <div class="kit__panels">
-            <div class="swatches">
-              <div class="sw" style="--c:#0A06F7;--t:#fff"><span>Terac Blue</span><code>#0A06F7</code></div>
-              <div class="sw" style="--c:#F7F6F2;--t:#111"><span>Cream</span><code>#F7F6F2</code></div>
-              <div class="sw" style="--c:#111111;--t:#fff"><span>Ink</span><code>#111111</code></div>
-              <div class="sw" style="--c:#FFFFFF;--t:#111"><span>White</span><code>#FFFFFF</code></div>
-            </div>
-            <div class="ratio" aria-label="Colour usage guide: 60 percent cream, 30 percent blue, 10 percent ink"><i style="flex:60"></i><i style="flex:30"></i><i style="flex:10"></i></div>
-            <p class="ratio__cap"><span>60% cream</span><span>30% blue</span><span>10% ink</span></p>
-            <div class="types">
-              <div><p class="label">Display</p><p class="t-display">Sofia Sans Extra Condensed</p></div>
-              <div><p class="label">Text</p><p class="t-text">Geist</p></div>
-              <div><p class="label">Mono</p><p class="t-mono">Geist Mono</p></div>
-            </div>
-          </div>
-        </div>
-      </section>
     </div>
 
     <!-- DYNAMIC VIEWS: product, checkout, confirmed -->
@@ -194,13 +114,14 @@
       <div>
         <img class="footer__logo" src="img/logo.png" alt="Terac Studios" width="1332" height="486" loading="lazy">
         <p class="footer__line">Design <span class="sep">/</span> Product <span class="sep">/</span> Experience</p>
+        <p class="footer__kit">Colours and type from the Terac Brand Kit: Terac Blue #0A06F7, cream, ink. Sofia Sans Extra Condensed, Geist, Geist Mono.</p>
       </div>
       <nav class="footer__nav" aria-label="Footer">
-        <a href="#/" data-route="/" data-scroll="shop">Shop</a>
-        <a href="#/" data-route="/" data-scroll="series">Black Series</a>
-        <a href="#/" data-route="/" data-scroll="details">Details</a>
-        <a href="#/" data-route="/" data-scroll="lookbook">Lookbook</a>
-        <a href="#/" data-route="/" data-scroll="kit">Brand kit</a>
+        <a href="#/c/tees">T-shirts</a>
+        <a href="#/c/hoodies">Hoodies</a>
+        <a href="#/c/dresses">Dresses</a>
+        <a href="#/c/stickers">Stickers</a>
+        <a href="#/c/accessories">Accessories</a>
       </nav>
     </div>
     <p class="footer__word" aria-hidden="true">Terac</p>
@@ -223,8 +144,8 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/data.js?v=8"></script>
-  <script src="js/app.js?v=8"></script>
-  <script src="js/fx.js?v=8"></script>
+  <script src="js/data.js?v=10"></script>
+  <script src="js/app.js?v=10"></script>
+  <script src="js/fx.js?v=10"></script>
 </body>
 </html>

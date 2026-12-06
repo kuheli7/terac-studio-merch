@@ -5,7 +5,7 @@ window.ONE = ["One size"];
 window.PRODUCTS = [
   /* ---------- Core ---------- */
   {
-    id: "studio-hoodie", name: "Studio Hoodie", type: "hoodie", group: "Core", price: 3499,
+    id: "studio-hoodie", cat: "hoodies", name: "Studio Hoodie", type: "hoodie", group: "Core", price: 3499,
     colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Campaign piece",
     images: [
       { label: "On body", src: "img/studio-model.webp", pos: "50% 28%" },
@@ -17,7 +17,7 @@ window.PRODUCTS = [
     facts: ["Oversized fit", "Embroidered chest mark", "Woven neck label", "Blue cuff tag"]
   },
   {
-    id: "arc-hoodie", name: "Arc Hoodie", type: "hoodie", group: "Core", price: 3299,
+    id: "arc-hoodie", cat: "hoodies", name: "Arc Hoodie", type: "hoodie", group: "Core", price: 3299,
     colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Sleeve print",
     images: [
       { label: "Front", src: "img/arc-hoodie.webp" },
@@ -27,14 +27,14 @@ window.PRODUCTS = [
     facts: ["Oversized fit", "Kangaroo pocket", "Blue woven hem tag", "Embroidered chest mark"]
   },
   {
-    id: "wave-hoodie", name: "Wave Hoodie", type: "hoodie", group: "Core", price: 2999,
+    id: "wave-hoodie", cat: "hoodies", name: "Wave Hoodie", type: "hoodie", group: "Core", price: 2999,
     colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Front print",
     images: [{ label: "Front", src: "img/wave-hoodie.webp" }],
     blurb: "The lighter-touch hoodie. A small chest mark and a single blue arc that bends through the pocket, with a blue hem tag.",
     facts: ["Oversized fit", "Kangaroo pocket", "Blue woven hem tag", "Black-tipped drawcords"]
   },
   {
-    id: "arc-tee", name: "Arc Tee", type: "tee", group: "Core", price: 1599,
+    id: "arc-tee", cat: "tees", name: "Arc Tee", type: "tee", group: "Core", price: 1599,
     colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Front print",
     images: [
       { label: "Front", src: "img/arc-tee.webp" },
@@ -44,14 +44,14 @@ window.PRODUCTS = [
     facts: ["Oversized fit", "Premium cotton", "Woven neck label", "Blue sleeve tag"]
   },
   {
-    id: "orbit-tee", name: "Orbit Tee", type: "tee", group: "Core", price: 1499,
+    id: "orbit-tee", cat: "tees", name: "Orbit Tee", type: "tee", group: "Core", price: 1499,
     colour: "Black", swatch: "#111111", sizes: SIZES, tag: "Front print",
     images: [{ label: "Front", src: "img/orbit-tee.webp" }],
     blurb: "Black tee with a dense field of blue contour lines rising from the hem. White chest mark, blue lining at the neck, blue sleeve tag.",
     facts: ["Oversized fit", "Premium cotton", "Blue neck lining", "Blue sleeve tag"]
   },
   {
-    id: "blue-hoodie", name: "Blue Wordmark Hoodie", type: "hoodie", group: "Core", price: 3299,
+    id: "blue-hoodie", cat: "hoodies", name: "Blue Wordmark Hoodie", type: "hoodie", group: "Core", price: 3299,
     colour: "Terac Blue", swatch: "#0a06f7", sizes: SIZES, tag: "Embroidered",
     images: [
       { label: "On body", src: "img/blue-scene.webp", pos: "57% 45%" },
@@ -63,7 +63,7 @@ window.PRODUCTS = [
     facts: ["Embroidered wordmark", "Blue drawcords, metal aglets", "Woven hem tag", "Oversized fit"]
   },
   {
-    id: "wordmark-tee", name: "Wordmark Tee", type: "tee", group: "Core", price: 1399,
+    id: "wordmark-tee", cat: "tees", name: "Wordmark Tee", type: "tee", group: "Core", price: 1399,
     colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Front print",
     images: [{ label: "On body", src: "img/ess-scene.webp", pos: "50% 35%" }],
     blurb: "Oversized cream tee with TERAC printed small on the chest, a blue dash beside it and a blue shell tag on the sleeve.",
@@ -72,7 +72,7 @@ window.PRODUCTS = [
 
   /* ---------- Black Series ---------- */
   {
-    id: "series-hoodie", name: "Series Hoodie", type: "hoodie", group: "Black Series", price: 3499,
+    id: "series-hoodie", cat: "hoodies", name: "Series Hoodie", type: "hoodie", group: "Black Series", price: 3499,
     colour: "Black", swatch: "#111111", sizes: SIZES, tag: "Black Series",
     images: [
       { label: "On body", src: "img/bs-hoodie.webp" },
@@ -83,7 +83,7 @@ window.PRODUCTS = [
     facts: ["Oversized fit", "Kangaroo pocket", "Sleeve print", "Metal-tipped drawcords"]
   },
   {
-    id: "series-tee", name: "Series Tee", type: "tee", group: "Black Series", price: 1699,
+    id: "series-tee", cat: "tees", name: "Series Tee", type: "tee", group: "Black Series", price: 1699,
     colour: "White", swatch: "#ffffff", sizes: SIZES, tag: "Black Series",
     images: [
       { label: "On body", src: "img/bs-tee.webp" },
@@ -93,7 +93,7 @@ window.PRODUCTS = [
     facts: ["Boxy fit", "Heavyweight cotton", "Sleeve print"]
   },
   {
-    id: "series-crew", name: "Series Crew", type: "crew", group: "Black Series", price: 2799,
+    id: "series-crew", cat: "hoodies", name: "Series Crew", type: "crew", group: "Black Series", price: 2799,
     colour: "Washed black", swatch: "#2a2a2c", sizes: SIZES, tag: "Black Series",
     images: [
       { label: "On body", src: "img/bs-crew.webp" },
@@ -103,17 +103,7 @@ window.PRODUCTS = [
     facts: ["Relaxed fit", "Ribbed cuffs and hem", "Sleeve print"]
   },
   {
-    id: "cargo-pants", name: "Cargo Pants", type: "pants", group: "Black Series", price: 2999,
-    colour: "Black", swatch: "#111111", sizes: SIZES, tag: "Black Series",
-    images: [
-      { label: "On body", src: "img/bs-cargo.webp" },
-      { label: "Full look", src: "img/bs-hoodie-full.webp", pos: "50% 75%" }
-    ],
-    blurb: "Relaxed black cargo trousers with deep flap pockets and a small blue parallelogram mark on the side pocket.",
-    facts: ["Relaxed straight leg", "Flap cargo pockets", "Blue pocket mark"]
-  },
-  {
-    id: "series-cap", name: "Series Cap", type: "accessory", group: "Black Series", price: 999,
+    id: "series-cap", cat: "accessories", name: "Series Cap", type: "accessory", group: "Black Series", price: 999,
     colour: "Black", swatch: "#111111", sizes: ONE, tag: "Embroidered",
     images: [
       { label: "On head", src: "img/bs-cap.webp", pos: "50% 20%" },
@@ -125,7 +115,7 @@ window.PRODUCTS = [
 
   /* ---------- Accessories ---------- */
   {
-    id: "five-panel-cap", name: "Five-Panel Cap", type: "accessory", group: "Accessories", price: 899,
+    id: "five-panel-cap", cat: "accessories", name: "Five-Panel Cap", type: "accessory", group: "Accessories", price: 899,
     colour: "Cream", swatch: "#efe6da", sizes: ONE, tag: "Embroidered",
     images: [
       { label: "Side", src: "img/cap-five.webp", pos: "60% 50%" },
@@ -135,14 +125,14 @@ window.PRODUCTS = [
     facts: ["One size, adjustable strap", "Embroidered mark", "Metal strap clip", "Blue woven label"]
   },
   {
-    id: "blue-brim-cap", name: "Blue-Brim Cap", type: "accessory", group: "Accessories", price: 899,
+    id: "blue-brim-cap", cat: "accessories", name: "Blue-Brim Cap", type: "accessory", group: "Accessories", price: 899,
     colour: "Cream", swatch: "#efe6da", sizes: ONE, tag: "Embroidered",
     images: [{ label: "Side", src: "img/cap-blue.webp", pos: "45% 50%" }],
     blurb: "Six-panel cream cap with a blue under-brim and a small blue tag at the side. Embroidered mark and wordmark on the front.",
     facts: ["One size, adjustable", "Embroidered mark", "Blue under-brim", "Blue side tag"]
   },
   {
-    id: "canvas-tote", name: "Canvas Tote", type: "accessory", group: "Accessories", price: 599,
+    id: "canvas-tote", cat: "accessories", name: "Canvas Tote", type: "accessory", group: "Accessories", price: 599,
     colour: "Natural", swatch: "#e8dfcf", sizes: ONE, tag: "Printed",
     images: [
       { label: "Front", src: "img/tote.webp" },
@@ -152,7 +142,7 @@ window.PRODUCTS = [
     facts: ["Natural canvas", "Stitched handles", "Printed front"]
   },
   {
-    id: "hardcover-notebook", name: "Hardcover Notebook", type: "accessory", group: "Accessories", price: 699,
+    id: "hardcover-notebook", cat: "stickers", name: "Hardcover Notebook", type: "accessory", group: "Accessories", price: 699,
     colour: "Cream", swatch: "#efe6da", sizes: ONE, tag: "Elastic closure",
     images: [
       { label: "Arc cover", src: "img/notebook-arc.webp" },
@@ -162,21 +152,21 @@ window.PRODUCTS = [
     facts: ["Hardcover", "Blue elastic closure", "Ribbon marker", "Printed cover"]
   },
   {
-    id: "laptop-sleeve", name: "Laptop Sleeve", type: "accessory", group: "Accessories", price: 1299,
+    id: "laptop-sleeve", cat: "accessories", name: "Laptop Sleeve", type: "accessory", group: "Accessories", price: 1299,
     colour: "Cream", swatch: "#efe6da", sizes: ONE, tag: "Zip sleeve",
     images: [{ label: "Front", src: "img/sleeve.webp" }],
     blurb: "Soft cream zip sleeve with the Terac Studios lockup, a dot grid and the blue orbit print in the corner.",
     facts: ["Zip closure", "Black zip pull", "Printed front"]
   },
   {
-    id: "laptop-bag", name: "Laptop Bag", type: "accessory", group: "Accessories", price: 2199,
+    id: "laptop-bag", cat: "accessories", name: "Laptop Bag", type: "accessory", group: "Accessories", price: 2199,
     colour: "Cream", swatch: "#efe6da", sizes: ONE, tag: "Shoulder strap",
     images: [{ label: "Front", src: "img/bag.webp" }],
     blurb: "Cream canvas laptop bag with a blue-wrapped carry handle, a removable shoulder strap and the orbit print.",
     facts: ["Blue carry handle", "Shoulder strap", "Double zip", "Printed front"]
   },
   {
-    id: "water-bottle", name: "Water Bottle", type: "accessory", group: "Accessories", price: 999,
+    id: "water-bottle", cat: "accessories", name: "Water Bottle", type: "accessory", group: "Accessories", price: 999,
     colour: "Cream", swatch: "#efe6da", sizes: ONE, tag: "Steel lid",
     images: [
       { label: "Front", src: "img/bottle.webp" },
@@ -186,17 +176,45 @@ window.PRODUCTS = [
     facts: ["Steel lid with loop", "Printed body"]
   },
   {
-    id: "lanyard-badge", name: "Lanyard + Badge", type: "accessory", group: "Accessories", price: 399,
+    id: "lanyard-badge", cat: "accessories", name: "Lanyard + Badge", type: "accessory", group: "Accessories", price: 399,
     colour: "Blue", swatch: "#0a06f7", sizes: ONE, tag: "Studios 01",
     images: [{ label: "Front", src: "img/lanyard.webp" }],
     blurb: "Terac Blue woven lanyard with the lockup repeated down both straps, a metal clip and a printed badge card.",
     facts: ["Woven lanyard", "Metal swivel clip", "Printed badge card"]
   },
   {
-    id: "sticker-sheet", name: "Sticker Sheet", type: "accessory", group: "Accessories", price: 249,
+    id: "sticker-sheet", cat: "stickers", name: "Sticker Sheet", type: "accessory", group: "Accessories", price: 249,
     colour: "Multi", swatch: "linear-gradient(135deg,#0a06f7 50%,#f7f6f2 50%)", sizes: ONE, tag: "Die-cut",
     images: [{ label: "Sheet", src: "img/stickers.webp" }],
     blurb: "A sheet of die-cut stickers: the mark, the lockup, the tagline and a dot grid.",
     facts: ["Die-cut stickers", "One sheet"]
+  },
+
+  /* ---------- Dresses (concept pieces) ---------- */
+  {
+    id: "shirt-dress", cat: "dresses", name: "Shirt Dress", type: "dress", group: "Core", price: 2899,
+    colour: "Cream", swatch: "#efe6da", sizes: ["XS", "S", "M", "L", "XL"], tag: "Concept piece",
+    images: [
+      { label: "Back", src: "img/dress-back.webp", pos: "50% 30%" },
+      { label: "Belt and print", src: "img/dress-belt.webp" }
+    ],
+    blurb: "A cream shirt dress with a tie belt. A small shell mark sits between the shoulders, and fine blue lines run down to a solid blue panel at the hem.",
+    facts: ["Relaxed fit", "Tie belt", "Embroidered back mark", "Line print to the hem"]
+  },
+  {
+    id: "tee-dress", cat: "dresses", name: "Tee Dress", type: "dress", group: "Core", price: 2499,
+    colour: "Cream", swatch: "#efe6da", sizes: ["XS", "S", "M", "L", "XL"], tag: "Concept piece",
+    images: [{ label: "Back", src: "img/dress-back-2.webp", pos: "50% 30%" }],
+    blurb: "A fitted cream tee dress with puff sleeves, the shell mark at the back of the neck and a blue quarter circle at the hem.",
+    facts: ["Puff sleeves", "Back neck mark", "Blue hem print"]
   }
+];
+
+/* Shop sections, in the order they appear on the home page */
+window.CATS = [
+  { id: "tees", name: "T-shirts", line: "Oversized cotton tees in cream, black and white.", img: "img/arc-tee.webp", pos: "50% 45%" },
+  { id: "hoodies", name: "Hoodies", line: "Heavy fleece hoodies and a crew, embroidered and printed.", img: "img/studio-model.webp", pos: "50% 30%" },
+  { id: "dresses", name: "Dresses", line: "Two concept pieces in cream with a line of Terac Blue.", img: "img/dress-back.webp", pos: "50% 25%" },
+  { id: "stickers", name: "Stickers", line: "Die-cut stickers and a notebook to put them on.", img: "img/stickers.webp", pos: "50% 50%" },
+  { id: "accessories", name: "Accessories", line: "Caps, bags, a bottle and a lanyard.", img: "img/cap-five.webp", pos: "60% 50%" }
 ];

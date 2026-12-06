@@ -58,24 +58,19 @@
       '<div class="card__info"><span class="card__name">' + esc(p.name) + '</span><span class="card__price">' + fmt(p.price) + '</span></div></a>';
   }
 
-  var filter = "all";
-  function renderGrid() {
-    var list = PRODUCTS.filter(function (p) { return filter === "all" || p.group === filter; });
-    var html = "", last = "";
-    list.forEach(function (p) {
-      if (filter === "all" && p.group !== last) { html += '<p class="group-label">' + esc(p.group) + '</p>'; last = p.group; }
-      html += cardHTML(p);
-    });
-    $("#grid").innerHTML = html;
-    observeReveals($("#grid"));
+  /* ---------- sections (categories) ---------- */
+  var CATS = window.CATS;
+  var catById = function (id) { return CATS.filter(function (c) { return c.id === id; })[0]; };
+  var inCat = function (id) { return PRODUCTS.filter(function (p) { return p.cat === id; }); };
+  function renderCats() {
+    $("#cats").innerHTML = CATS.map(function (c, i) {
+      var n = inCat(c.id).length;
+      return '<a class="cat reveal" href="#/c/' + c.id + '" style="--d:' + i + '">' +
+        '<div class="cat__media"><img src="' + c.img + '" alt="" loading="lazy" style="object-position:' + c.pos + '"></div>' +
+        '<div class="cat__info"><span class="cat__num">0' + (i + 1) + '</span><span class="cat__name">' + esc(c.name) + '</span>' +
+        '<span class="cat__count">' + n + (n === 1 ? ' piece' : ' pieces') + '</span><span class="cat__arrow" aria-hidden="true">→</span></div></a>';
+    }).join("");
   }
-  $$(".filter").forEach(function (b) {
-    b.addEventListener("click", function () {
-      filter = b.dataset.filter;
-      $$(".filter").forEach(function (x) { var on = x === b; x.classList.toggle("is-on", on); x.setAttribute("aria-pressed", on); });
-      renderGrid();
-    });
-  });
 
   /* ---------- reveal on scroll ---------- */
   var io = "IntersectionObserver" in window ? new IntersectionObserver(function (es) {
@@ -89,7 +84,19 @@
   var home = $("#view-home"), dyn = $("#view-dyn");
   function show(name) { home.hidden = name !== "home"; dyn.hidden = name === "home"; }
 
-  var TYPE_LABEL = { tee: "T-shirt", hoodie: "Hoodie", crew: "Sweatshirt", pants: "Trousers", accessory: "Accessory" };
+  var TYPE_LABEL = { tee: "T-shirt", hoodie: "Hoodie", crew: "Sweatshirt", dress: "Dress", accessory: "Accessory" };
+
+  function categoryView(c) {
+    var list = inCat(c.id);
+    var chips = CATS.map(function (x) {
+      return '<a class="chip-link' + (x.id === c.id ? ' is-on' : '') + '" href="#/c/' + x.id + '"' + (x.id === c.id ? ' aria-current="page"' : '') + '>' + esc(x.name) + '</a>';
+    }).join("");
+    return '<div class="page"><a class="back" href="#/" data-route="/" data-scroll="shop">← All sections</a>' +
+      '<header class="cat-head"><p class="label"><i class="dot"></i>Drop 001 <span class="sep">/</span> ' + esc(c.name) + '</p>' +
+      '<h1>' + esc(c.name) + '</h1><p class="cat-head__line">' + esc(c.line) + ' <span class="cat-head__n">' + list.length + (list.length === 1 ? ' piece' : ' pieces') + '</span></p>' +
+      '<nav class="chips" aria-label="Sections">' + chips + '</nav></header>' +
+      '<div class="grid">' + list.map(cardHTML).join("") + '</div></div>';
+  }
   function productView(p) {
     var imgs = p.images.map(function (im, i) {
       return imgTag(im, p.name + ", " + im.label.toLowerCase() + " view", ' class="' + (i === 0 ? "is-on" : "") + '" width="1100" height="1100" ' + (i === 0 ? 'fetchpriority="high"' : ""));
@@ -99,12 +106,13 @@
     }).join("") + '</div>' : '<div class="gallery__tabs"><span class="label">Shown: ' + esc(p.images[0].label.toLowerCase()) + '</span></div>';
     var one = p.sizes.length === 1;
     var sizes = p.sizes.map(function (s) { return '<button class="size" role="radio" aria-checked="' + one + '" data-size="' + esc(s) + '">' + esc(s) + '</button>'; }).join("");
-    var same = PRODUCTS.filter(function (x) { return x.id !== p.id && x.group === p.group; });
-    var rest = PRODUCTS.filter(function (x) { return x.id !== p.id && x.group !== p.group; });
+    var same = PRODUCTS.filter(function (x) { return x.id !== p.id && x.cat === p.cat; });
+    var rest = PRODUCTS.filter(function (x) { return x.id !== p.id && x.cat !== p.cat; });
     var others = same.concat(rest).slice(0, 3).map(cardHTML).join("");
-    return '<div class="page"><a class="back" href="#/" data-route="/" data-scroll="shop">← All products</a>' +
+    var cat = catById(p.cat);
+    return '<div class="page"><a class="back" href="#/c/' + p.cat + '">← ' + esc(cat.name) + '</a>' +
       '<div class="pdp" id="pdp"><div class="gallery"><div class="gallery__main' + (p.images.length === 1 ? ' gallery__main--zoom' : '') + '">' + imgs + '</div>' + tabs + '</div>' +
-      '<div class="pdp__info"><p class="label">' + TYPE_LABEL[p.type] + ' <span class="sep">/</span> ' + esc(p.group) + '</p>' +
+      '<div class="pdp__info"><p class="label">' + TYPE_LABEL[p.type] + (p.group === "Black Series" ? ' <span class="sep">/</span> Black Series' : '') + ' <span class="sep">/</span> Drop 001</p>' +
       '<h1 class="pdp__title">' + esc(p.name) + '</h1><p class="pdp__price">' + fmt(p.price) + '</p>' +
       '<p class="pdp__blurb">' + esc(p.blurb) + '</p>' +
       '<p class="pdp__colour"><span class="swatch" style="--sw:' + p.swatch + '" aria-hidden="true"></span>Colour: ' + esc(p.colour) + '</p>' +
@@ -213,7 +221,10 @@
   function route() {
     var h = location.hash.replace(/^#/, "") || "/", m;
     closeDrawer(true);
-    if ((m = h.match(/^\/p\/([\w-]+)$/)) && byId(m[1])) {
+    if ((m = h.match(/^\/c\/([\w-]+)$/)) && catById(m[1])) {
+      var c = catById(m[1]); dyn.innerHTML = categoryView(c); show("dyn"); observeReveals(dyn);
+      document.title = c.name + " | Terac Studio";
+    } else if ((m = h.match(/^\/p\/([\w-]+)$/)) && byId(m[1])) {
       var p = byId(m[1]); dyn.innerHTML = productView(p); show("dyn"); bindProduct(p); observeReveals(dyn);
       document.title = p.name + " | Terac Studio";
     } else if (h === "/checkout") {
@@ -234,7 +245,6 @@
   document.addEventListener("click", function (e) {
     var a = e.target.closest("a[data-route]"); if (!a) return;
     var target = a.dataset.scroll;
-    if (a.dataset.pick) { var fb = $('.filter[data-filter="' + a.dataset.pick + '"]'); if (fb) fb.click(); }
     if (target) {
       e.preventDefault();
       if (!home.hidden) { document.getElementById(target).scrollIntoView({ behavior: "smooth" }); closeDrawer(true); }
@@ -293,5 +303,5 @@
 
   window.TeracReveal = observeReveals;
   /* ---------- init ---------- */
-  renderCartCount(); renderGrid(); observeReveals(); route();
+  renderCartCount(); renderCats(); observeReveals(); route();
 })();
