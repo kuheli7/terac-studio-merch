@@ -13,6 +13,7 @@ window.PRODUCTS = [
       { label: "Neck label", src: "img/studio-label.webp" },
       { label: "Cuff", src: "img/studio-cuff.webp" }
     ],
+    who: "the designer who lives in one good hoodie from the first sketch to the late review.",
     blurb: "The campaign hoodie. Shell mark and Terac Studios lockup embroidered on the chest, fine blue arcs sweeping down to the pocket, a woven neck label and a blue tag at the cuff.",
     facts: ["Oversized fit", "Embroidered chest mark", "Woven neck label", "Blue cuff tag"]
   },
@@ -40,6 +41,7 @@ window.PRODUCTS = [
       { label: "Front", src: "img/arc-tee.webp" },
       { label: "Detail", src: "img/tee-detail.webp", pos: "55% 50%" }
     ],
+    who: "everyday wear under a blazer or on its own at a crit.",
     blurb: "Oversized cream tee with the mark and Design / Product / Experience across the chest, fine blue arcs and a solid quarter-circle at the hem.",
     facts: ["Oversized fit", "Premium cotton", "Woven neck label", "Blue sleeve tag"]
   },
@@ -79,6 +81,7 @@ window.PRODUCTS = [
       { label: "Full look", src: "img/bs-hoodie-full.webp", pos: "50% 30%" },
       { label: "Sleeve", src: "img/bs-portrait-2.webp", pos: "30% 60%" }
     ],
+    who: "builders who want the brand quiet at the chest and loud on the back of the room.",
     blurb: "Black oversized hoodie. The blue shell mark and Terac Studio in white at the chest, a line-drawn frame and one block of Terac Blue across the front, Research / Build / Experiment down the sleeve.",
     facts: ["Oversized fit", "Kangaroo pocket", "Sleeve print", "Metal-tipped drawcords"]
   },
@@ -89,6 +92,7 @@ window.PRODUCTS = [
       { label: "On body", src: "img/bs-tee.webp" },
       { label: "Full look", src: "img/bs-tee-full.webp", pos: "50% 30%" }
     ],
+    who: "summer events: the frame print reads from across a hall.",
     blurb: "The same frame print on a white heavyweight tee: black lines, one blue block at the hem and the three words on the sleeve.",
     facts: ["Boxy fit", "Heavyweight cotton", "Sleeve print"]
   },
@@ -106,6 +110,7 @@ window.PRODUCTS = [
     id: "contour-hoodie", cat: "hoodies", name: "Contour Hoodie", type: "hoodie", group: "Core", price: 3299,
     colour: "Black", swatch: "#111111", sizes: SIZES, tag: "Front print",
     images: [{ label: "On body", src: "img/hoodie-contour.webp" }],
+    who: "cold studio mornings; the contour lines nod to maps and sketches.",
     blurb: "A black oversized hoodie with the lockup at the chest and fine blue contour lines flowing across the pocket, finished with a blue woven hem tag.",
     facts: ["Oversized fit", "Kangaroo pocket", "Contour line print", "Blue woven hem tag"]
   },
@@ -120,6 +125,7 @@ window.PRODUCTS = [
     id: "series-cap", cat: "accessories", name: "Series Cap", type: "accessory", group: "Black Series", price: 999,
     colour: "Black", swatch: "#1b1f33", sizes: ONE, tag: "Black Series",
     images: [{ label: "Front", src: "img/acc-cap-black.webp" }],
+    who: "the whole team: one size, one mark, works with every piece.",
     blurb: "Black six-panel cap with the shell mark embroidered in Terac Blue on the front, and a matching blue under-seam.",
     facts: ["One size, adjustable", "Embroidered mark"]
   },
@@ -173,6 +179,7 @@ window.PRODUCTS = [
     id: "laptop-bag", cat: "accessories", name: "Laptop Bag", type: "accessory", group: "Accessories", price: 2199,
     colour: "Cream", swatch: "#efe6da", sizes: ONE, tag: "Shoulder strap",
     images: [{ label: "Front", src: "img/bag.webp" }],
+    who: "carrying a laptop to meetings without looking like a backpack.",
     blurb: "Cream canvas laptop bag with a blue-wrapped carry handle, a removable shoulder strap and the orbit print.",
     facts: ["Blue carry handle", "Shoulder strap", "Double zip", "Printed front"]
   },
@@ -204,6 +211,7 @@ window.PRODUCTS = [
     id: "big-sticker-sheet", cat: "stickers", name: "Big Sticker Sheet", type: "accessory", group: "Accessories", price: 399,
     colour: "Multi", swatch: "linear-gradient(135deg,#0a06f7 50%,#f7f6f2 50%)", sizes: ONE, tag: "19 stickers",
     images: [{ label: "Sheet", src: "img/stk-sheet-full.webp" }],
+    who: "laptop lids and water bottles at every event: the cheapest way to spread the brand.",
     blurb: "Every sticker in one sheet: the lockup, the shell mark, Get paid for your expertise, Design Hackathon chips, status pills and a few arrows.",
     facts: ["19 die-cut stickers", "Matte vinyl", "One sheet"]
   },
@@ -239,6 +247,7 @@ window.PRODUCTS = [
     id: "travel-cup", cat: "accessories", name: "Travel Cup", type: "accessory", group: "Accessories", price: 699,
     colour: "White", swatch: "#ffffff", sizes: ONE, tag: "Lidded",
     images: [{ label: "Front", src: "img/acc-cup.webp" }],
+    who: "the coffee run between sessions.",
     blurb: "A white double-wall travel cup with a black push lid, the Terac Studios lockup and fine blue arcs around the base.",
     facts: ["Double wall", "Push lid", "350 ml"]
   },
@@ -246,6 +255,7 @@ window.PRODUCTS = [
     id: "tech-organizer", cat: "accessories", name: "Tech Organizer", type: "accessory", group: "Black Series", price: 1199,
     colour: "Black", swatch: "#111111", sizes: ONE, tag: "Black Series",
     images: [{ label: "Front", src: "img/acc-organizer.webp", pos: "50% 50%" }],
+    who: "chargers, cables and a mouse in one zip, for working from anywhere.",
     blurb: "A black zip pouch for cables, chargers and a mouse. Blue zip, blue arcs in the corner and the lockup on the front.",
     facts: ["Blue zip", "Side carry loop", "Padded"]
   },
@@ -292,6 +302,7 @@ window.PRODUCTS = [
       { label: "Front", src: "img/dress-short-front.webp" },
       { label: "Back", src: "img/dress-short-back.webp" }
     ],
+    who: "demo days and talks, smart enough for a stage and easy to move in.",
     blurb: "A black skater dress with short sleeves. The Terac Studios lockup at the chest, the shell mark under a keyhole button at the back, and fine blue wave lines across the skirt.",
     facts: ["Fitted waist, flared skirt", "Back keyhole button", "Embroidered chest lockup", "Wave line print"]
   },
@@ -302,6 +313,7 @@ window.PRODUCTS = [
       { label: "Front", src: "img/dress-long-front.webp" },
       { label: "Back", src: "img/dress-long-back.webp" }
     ],
+    who: "evening events where the merch should feel like an outfit, not a uniform.",
     blurb: "A floor-length black dress with a notch neck, three-quarter puff sleeves and a tie belt. Blue arcs run down the skirt, and the shell mark sits between the shoulders.",
     facts: ["Full-length skirt", "Tie belt", "Puff sleeves", "Embroidered back mark"]
   },
@@ -312,6 +324,7 @@ window.PRODUCTS = [
       { label: "Front", src: "img/dress-shirt-front.webp" },
       { label: "Back", src: "img/dress-shirt-back.webp" }
     ],
+    who: "office days: a shirt dress with one bold block of Terac Blue at the hem.",
     blurb: "A long black shirt dress with a button front and a bow at the back. Two blue lines sweep down to a solid Terac Blue panel at the hem.",
     facts: ["Button front", "Back tie bow", "Chest lockup and back mark", "Solid blue hem panel"]
   },
@@ -323,6 +336,7 @@ window.PRODUCTS = [
       { label: "Back", src: "img/dress-back.webp" },
       { label: "Belt and print", src: "img/dress-belt.webp" }
     ],
+    who: "warm days in the studio; the same blue panel as the black dress, on cream.",
     blurb: "A cream shirt dress with a tie belt. A small shell mark sits between the shoulders, and fine blue lines run down to a solid blue panel at the hem.",
     facts: ["Relaxed fit", "Tie belt", "Embroidered back mark", "Line print to the hem"]
   },

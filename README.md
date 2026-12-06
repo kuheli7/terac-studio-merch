@@ -16,6 +16,7 @@ Hackathon build for the Apparel Track. A campaign-style shop with 39 pieces in f
 - Five shop sections (T-shirts, Hoodies, Dresses, Stickers, Accessories). Click one to see everything in it.
 - "Look closer": hotspots on the Studio Hoodie look swap in close-ups of the embroidery, labels and tags.
 - Cards tilt under the mouse. Single-photo products zoom toward the cursor.
+- A Design notes page: the four design rules, colour and type, spec sheets with front and back flats for four hero pieces, and the process.
 - A pause-motion button. All motion also stops under `prefers-reduced-motion`.
 
 ## Run

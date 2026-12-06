@@ -120,6 +120,7 @@
       '<div class="pdp__info"><p class="label">' + TYPE_LABEL[p.type] + (p.group === "Black Series" ? ' <span class="sep">/</span> Black Series' : '') + ' <span class="sep">/</span> Drop 001</p>' +
       '<h1 class="pdp__title">' + esc(p.name) + '</h1><p class="pdp__price">' + fmt(p.price) + '</p>' +
       '<p class="pdp__blurb">' + esc(p.blurb) + '</p>' +
+      (p.who ? '<p class="pdp__who"><span>Made for</span> ' + esc(p.who) + '</p>' : '') +
       '<p class="pdp__colour"><span class="swatch" style="--sw:' + p.swatch + '" aria-hidden="true"></span>Colour: ' + esc(p.colour) + '</p>' +
       '<div class="field-label"><span id="sizeLbl">Size</span><span class="err" role="alert">Pick a size first</span></div>' +
       '<div class="sizes" role="radiogroup" aria-labelledby="sizeLbl">' + sizes + '</div>' +
@@ -232,6 +233,8 @@
     } else if ((m = h.match(/^\/p\/([\w-]+)$/)) && byId(m[1])) {
       var p = byId(m[1]); dyn.innerHTML = productView(p); show("dyn"); bindProduct(p); observeReveals(dyn);
       document.title = p.name + " | Terac Studio";
+    } else if (h === "/notes" && window.TeracNotes) {
+      dyn.innerHTML = window.TeracNotes(); show("dyn"); observeReveals(dyn); document.title = "Design notes | Terac Studio";
     } else if (h === "/checkout") {
       dyn.innerHTML = checkoutView(); show("dyn"); bindCheckout(); document.title = "Order request | Terac Studio";
     } else if (h === "/confirmed") {
@@ -248,6 +251,8 @@
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   window.addEventListener("hashchange", route);
   document.addEventListener("click", function (e) {
+    var j = e.target.closest("a[data-jump]");
+    if (j) { e.preventDefault(); var el = document.getElementById(j.dataset.jump); if (el) el.scrollIntoView({ behavior: "smooth" }); return; }
     var a = e.target.closest("a[data-route]"); if (!a) return;
     var target = a.dataset.scroll;
     if (target) {
