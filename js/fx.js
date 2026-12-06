@@ -122,6 +122,84 @@
   $$(".hot").forEach(function (b) { b.addEventListener("click", function () { pickSpot(Number(b.dataset.hot)); }); });
   if (spotImg) spotImg.alt = SPOTS[0].t + ", close-up";
 
+  /* ---------- lookbook: tiles cycle through photos; the Shop link follows the photo ---------- */
+  var LOOKS = {
+    a: [["blue-scene", "blue-hoodie", "Blue wordmark hoodie", "Desk scene in the Terac Blue wordmark hoodie"],
+        ["studio-model", "studio-hoodie", "Studio Hoodie", "Model in the cream Studio Hoodie with a canvas tote", "50% 30%"],
+        ["bs-portrait-1", "series-hoodie", "Series Hoodie", "Model in the black Series Hoodie and cap", "50% 30%"]],
+    b: [["ess-scene", "wordmark-tee", "Wordmark Tee", "Model at a desk in the Wordmark Tee"],
+        ["arc-hoodie", "arc-hoodie", "Arc Hoodie", "Cream Arc Hoodie with blue arcs across the pocket"],
+        ["bs-hoodie", "series-hoodie", "Series Hoodie", "Black Series Hoodie with the line-drawn frame print"]],
+    c: [["dress-back", "", "Shirt dress / concept", "Back of a cream shirt dress with a small shell mark"],
+        ["bs-tee-full", "series-tee", "Series Tee", "White Series Tee with white cargo trousers", "50% 25%"]],
+    d: [["cap-man", "", "Shell cap / concept", "Cream cap with the embroidered shell mark"],
+        ["bs-cap", "series-cap", "Series Cap", "Black Series Cap with the blue mark", "50% 20%"],
+        ["cap-five", "five-panel-cap", "Five-Panel Cap", "Cream five-panel cap with the Terac Studios lockup"]],
+    e: [["dress-belt", "", "Line print / concept", "Tie belt and fine blue line print on a shirt dress"],
+        ["tote", "canvas-tote", "Canvas Tote", "Natural canvas tote with a large blue orbit print"],
+        ["studio-cuff", "studio-hoodie", "Studio Hoodie cuff", "Blue woven tag on the Studio Hoodie cuff"]],
+    f: [["blue-print", "blue-hoodie", "Embroidery", "White embroidered TERAC wordmark on Terac Blue fleece"],
+        ["studio-emb", "studio-hoodie", "Embroidered mark", "Blue embroidered shell mark on cream fleece"]],
+    g: [["dress-back-2", "", "Tee dress / concept", "Back of a cream tee dress with a blue quarter circle at the hem"],
+        ["bs-crew-full", "series-crew", "Series Crew", "Black Series Crew sweatshirt with cargo trousers", "50% 25%"]],
+    h: [["black-tag", "", "Woven tag", "Blue woven shell tag on a black cuff"],
+        ["bottle", "water-bottle", "Water Bottle", "Cream bottle with a steel lid and blue orbit line"],
+        ["bs-cargo", "cargo-pants", "Cargo Pants", "Black cargo trousers with a blue pocket mark", "50% 30%"]]
+  };
+  var NAMES = {};
+  (window.PRODUCTS || []).forEach(function (p) { NAMES[p.id] = p.name; });
+  var tiles = [], lookSeen = false;
+  Object.keys(LOOKS).forEach(function (k) {
+    var fig = $(".mosaic .m--" + k); if (!fig) return;
+    var link = $(".m__link", fig);
+    if (!link) {
+      link = document.createElement("a"); link.className = "m__link";
+      link.innerHTML = '<span>Shop <span aria-hidden="true">→</span></span>';
+      fig.appendChild(link);
+    }
+    var t = { fig: fig, pool: LOOKS[k], i: 0, link: link };
+    setSlide(t, 0, false);
+    tiles.push(t);
+  });
+  function setSlide(t, i, animate) {
+    var s = t.pool[i], fig = t.fig, old = $("img:last-of-type", fig);
+    if (animate) {
+      var im = new Image();
+      im.alt = s[3]; im.width = 800; im.height = 800; im.className = "m__next";
+      if (s[4]) im.style.objectPosition = s[4];
+      im.onload = function () {
+        fig.insertBefore(im, $("figcaption", fig));
+        requestAnimationFrame(function () { requestAnimationFrame(function () { im.classList.add("on"); }); });
+        setTimeout(function () { $$("img", fig).forEach(function (x) { if (x !== im) x.remove(); }); }, 1300);
+      };
+      im.src = "img/" + s[0] + ".webp";
+    } else if (old) { old.alt = s[3]; old.style.objectPosition = s[4] || ""; }
+    $("figcaption", fig).innerHTML = s[2].replace(" / ", ' <span class="sep">/</span> ');
+    fig.classList.toggle("m--shop", !!s[1]);
+    if (s[1]) {
+      t.link.href = "#/p/" + s[1]; t.link.dataset.route = "/p/" + s[1];
+      t.link.setAttribute("aria-label", "Shop the " + (NAMES[s[1]] || s[2]));
+      t.link.removeAttribute("tabindex"); t.link.hidden = false;
+    } else { t.link.hidden = true; t.link.removeAttribute("href"); }
+    t.i = i;
+  }
+  var lookbook = $("#lookbook");
+  if (lookbook && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) { lookSeen = es[0].isIntersecting; }, { threshold: .15 }).observe(lookbook);
+  }
+  /* one tile changes at a time, in turn, so the page breathes instead of flickering */
+  var turn = 0;
+  setInterval(function () {
+    if (still || !lookSeen || document.hidden || !tiles.length) return;
+    for (var n = 0; n < tiles.length; n++) {
+      var t = tiles[(turn + n) % tiles.length];
+      if (t.fig.matches(":hover") || t.fig.contains(document.activeElement)) continue;
+      setSlide(t, (t.i + 1) % t.pool.length, true);
+      turn = (turn + n + 1) % tiles.length;
+      break;
+    }
+  }, 2200);
+
   /* ---------- pause motion ---------- */
   function applyStill() {
     root.classList.toggle("still", still);
