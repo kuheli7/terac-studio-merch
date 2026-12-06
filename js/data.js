@@ -469,5 +469,5 @@ window.CATS = [
   { id: "stickers", name: "Stickers", line: "Playful. Die-cut stickers one at a time, or a whole sheet.", img: "img/stickers.webp", pos: "50% 50%",
     order: ["official-sticker-sheet", "logo-sticker", "illustration-sticker-sheet", "mark-sticker", "big-sticker-sheet", "paid-sticker", "geometric-sticker-sheet", "hackathon-sticker", "sticker-sheet"] },
   { id: "accessories", name: "Accessories", line: "Carry loud. Six graphic totes, caps, bags, a scarf, a cup and things for your keys.", img: "img/cap-five.webp", pos: "60% 50%",
-    order: ["series-cap", "tote-iterate", "silk-scarf", "travel-cup", "tote-cobalt", "tech-organizer", "five-panel-cap", "tote-wave", "laptop-bag", "water-bottle", "tote-orbit", "sling-bag", "black-sleeve", "tote-block", "blue-brim-cap", "laptop-sleeve", "tote-arc-stack", "keychain", "canvas-tote", "hardcover-notebook", "lanyard-badge"] }
+    order: ["series-cap", "tote-iterate", "silk-scarf", "travel-cup", "tote-cobalt", "tech-organizer", "five-panel-cap", "tote-wave", "laptop-bag", "water-bottle", "tote-orbit", "sling-bag", "black-sleeve", "tote-block", "blue-brim-cap", "laptop-sleeve", "canvas-tote", "keychain", "tote-arc-stack", "hardcover-notebook", "lanyard-badge"] }
 ];
