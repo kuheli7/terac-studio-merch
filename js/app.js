@@ -127,6 +127,8 @@
       '<div class="buy"><div class="qty" aria-label="Quantity"><button aria-label="Decrease quantity" data-q="-1">−</button><output id="qtyOut">1</output><button aria-label="Increase quantity" data-q="1">+</button></div>' +
       '<button class="btn btn--blue" id="addBtn">Add to cart <span class="arrow" aria-hidden="true">→</span></button></div>' +
       '<ul class="facts">' + p.facts.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + '</ul>' +
+      (window.TeracSizeGuide && window.TeracSizeGuide(p.type) ? '<details class="size-guide"><summary>Size guide <span>flat, in cm</span></summary>' + window.TeracSizeGuide(p.type) + '<p>Between sizes? Take the larger one for the oversized fit.</p></details>' : '') +
+      (window.TeracSpecIds && window.TeracSpecIds.indexOf(p.id) > -1 ? '<a class="pdp__spec" href="#/notes" data-spec="spec-' + p.id + '">See the spec sheet: flats, placements, fabric →</a>' : '') +
       '<p class="pdp__note">Concept store: you place an order request, nothing is charged.</p></div></div>' +
       '<section class="more"><p class="label">More from Drop 001</p><h2>Keep looking.</h2><div class="grid">' + others + '</div></section></div>';
   }
@@ -223,7 +225,7 @@
   }
 
   /* ---------- router ---------- */
-  var pendingScroll = null;
+  var pendingScroll = null, pendingSpec = null;
   function route() {
     var h = location.hash.replace(/^#/, "") || "/", m;
     closeDrawer(true);
@@ -235,6 +237,7 @@
       document.title = p.name + " | Terac Studio";
     } else if (h === "/notes" && window.TeracNotes) {
       dyn.innerHTML = window.TeracNotes(); show("dyn"); observeReveals(dyn); document.title = "Design notes | Terac Studio";
+      if (pendingSpec) { var sp = document.getElementById(pendingSpec); pendingSpec = null; if (sp) { setTimeout(function () { sp.scrollIntoView({ behavior: "smooth" }); }, 60); return; } }
     } else if (h === "/checkout") {
       dyn.innerHTML = checkoutView(); show("dyn"); bindCheckout(); document.title = "Order request | Terac Studio";
     } else if (h === "/confirmed") {
@@ -251,6 +254,8 @@
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   window.addEventListener("hashchange", route);
   document.addEventListener("click", function (e) {
+    var sl = e.target.closest("a[data-spec]");
+    if (sl) { pendingSpec = sl.dataset.spec; return; }
     var j = e.target.closest("a[data-jump]");
     if (j) { e.preventDefault(); var el = document.getElementById(j.dataset.jump); if (el) el.scrollIntoView({ behavior: "smooth" }); return; }
     var a = e.target.closest("a[data-route]"); if (!a) return;

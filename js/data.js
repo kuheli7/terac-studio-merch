@@ -24,6 +24,7 @@ window.PRODUCTS = [
       { label: "Front", src: "img/arc-hoodie.webp" },
       { label: "Detail", src: "img/hoodie-detail.webp", pos: "72% 50%" }
     ],
+    who: "anyone who wants the blue on the sleeve, where people see it when you point at a screen.",
     blurb: "Oversized cream hoodie. Concentric blue arcs sweep across the pocket, Design / Product / Experience runs down the sleeve, and a woven blue tag sits at the hem.",
     facts: ["Oversized fit", "Kangaroo pocket", "Blue woven hem tag", "Embroidered chest mark"]
   },
@@ -31,6 +32,7 @@ window.PRODUCTS = [
     id: "wave-hoodie", cat: "hoodies", name: "Wave Hoodie", type: "hoodie", group: "Core", price: 2999,
     colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Front print",
     images: [{ label: "Front", src: "img/wave-hoodie.webp" }],
+    who: "weekend wear: a soft front print that works outside the office.",
     blurb: "The lighter-touch hoodie. A small chest mark and a single blue arc that bends through the pocket, with a blue hem tag.",
     facts: ["Oversized fit", "Kangaroo pocket", "Blue woven hem tag", "Black-tipped drawcords"]
   },
@@ -49,6 +51,7 @@ window.PRODUCTS = [
     id: "orbit-tee", cat: "tees", name: "Orbit Tee", type: "tee", group: "Core", price: 1499,
     colour: "Black", swatch: "#111111", sizes: SIZES, tag: "Front print",
     images: [{ label: "Front", src: "img/orbit-tee.webp" }],
+    who: "anyone who wants the black base with a single blue orbit.",
     blurb: "Black tee with a dense field of blue contour lines rising from the hem. White chest mark, blue lining at the neck, blue sleeve tag.",
     facts: ["Oversized fit", "Premium cotton", "Blue neck lining", "Blue sleeve tag"]
   },
@@ -61,6 +64,7 @@ window.PRODUCTS = [
       { label: "Drawcord", src: "img/blue-aglet.webp" },
       { label: "Hem tag", src: "img/blue-label.webp" }
     ],
+    who: "the loudest piece in the drop, for the people running the event.",
     blurb: "A full Terac Blue hoodie. The wordmark is embroidered in white across the chest, with matching blue drawcords, metal aglets and a woven shell tag at the hem.",
     facts: ["Embroidered wordmark", "Blue drawcords, metal aglets", "Woven hem tag", "Oversized fit"]
   },
@@ -68,6 +72,7 @@ window.PRODUCTS = [
     id: "wordmark-tee", cat: "tees", name: "Wordmark Tee", type: "tee", group: "Core", price: 1399,
     colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Front print",
     images: [{ label: "On body", src: "img/ess-scene.webp", pos: "50% 35%" }],
+    who: "first-time fans: the simplest way to wear the name.",
     blurb: "Oversized cream tee with TERAC printed small on the chest, a blue dash beside it and a blue shell tag on the sleeve.",
     facts: ["Oversized fit", "Chest print", "Blue sleeve tag"]
   },
@@ -103,6 +108,7 @@ window.PRODUCTS = [
       { label: "On body", src: "img/bs-crew.webp" },
       { label: "Full look", src: "img/bs-crew-full.webp", pos: "50% 30%" }
     ],
+    who: "layering over a shirt when a hoodie feels too casual.",
     blurb: "A washed black crewneck sweatshirt with the frame print, a blue mark at the chest and ribbed cuffs and hem.",
     facts: ["Relaxed fit", "Ribbed cuffs and hem", "Sleeve print"]
   },
@@ -118,6 +124,7 @@ window.PRODUCTS = [
     id: "arc-crew", cat: "hoodies", name: "Arc Crew", type: "crew", group: "Core", price: 2599,
     colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Front print",
     images: [{ label: "On body", src: "img/crew-arc.webp" }],
+    who: "cream days: a crew neck that pairs with the Arc Tee and the tote.",
     blurb: "A relaxed cream crewneck with the lockup at the chest, one fine blue arc and a solid Terac Blue quarter circle at the hem.",
     facts: ["Relaxed fit", "Ribbed cuffs and hem", "Embroidered chest lockup"]
   },
@@ -138,6 +145,7 @@ window.PRODUCTS = [
       { label: "Side", src: "img/cap-five.webp", pos: "60% 50%" },
       { label: "Detail", src: "img/cap-five-detail.webp", pos: "60% 50%" }
     ],
+    who: "sunny walks to the venue; low profile, cream, one small mark.",
     blurb: "Cream five-panel cap with the embroidered Terac Studios lockup, perforated side panel and a blue woven label.",
     facts: ["One size, adjustable strap", "Embroidered mark", "Metal strap clip", "Blue woven label"]
   },
@@ -145,6 +153,7 @@ window.PRODUCTS = [
     id: "blue-brim-cap", cat: "accessories", name: "Blue-Brim Cap", type: "accessory", group: "Accessories", price: 899,
     colour: "Cream", swatch: "#efe6da", sizes: ONE, tag: "Embroidered",
     images: [{ label: "Side", src: "img/cap-blue.webp", pos: "45% 50%" }],
+    who: "anyone who wants one flash of Terac Blue at the edge of an outfit.",
     blurb: "Six-panel cream cap with a blue under-brim and a small blue tag at the side. Embroidered mark and wordmark on the front.",
     facts: ["One size, adjustable", "Embroidered mark", "Blue under-brim", "Blue side tag"]
   },
@@ -155,6 +164,7 @@ window.PRODUCTS = [
       { label: "Front", src: "img/tote.webp" },
       { label: "Alt print", src: "img/tote-orbital.webp" }
     ],
+    who: "carrying a laptop, a notebook and lunch in one bag.",
     blurb: "Heavy natural canvas tote. Design. Build. Experience. above a large blue orbit print.",
     facts: ["Natural canvas", "Stitched handles", "Printed front"]
   },
@@ -165,6 +175,7 @@ window.PRODUCTS = [
       { label: "Arc cover", src: "img/notebook-arc.webp" },
       { label: "Tagline cover", src: "img/notebook-tagline.webp" }
     ],
+    who: "sketching ideas in a crit or a workshop.",
     blurb: "Cream hardcover notebook with a blue elastic band and ribbon marker. Two covers: the arc print, or the tagline, Get paid for your expertise.",
     facts: ["Hardcover", "Blue elastic closure", "Ribbon marker", "Printed cover"]
   },
@@ -172,6 +183,7 @@ window.PRODUCTS = [
     id: "laptop-sleeve", cat: "accessories", name: "Laptop Sleeve", type: "accessory", group: "Accessories", price: 1299,
     colour: "Cream", swatch: "#efe6da", sizes: ONE, tag: "Zip sleeve",
     images: [{ label: "Front", src: "img/sleeve.webp" }],
+    who: "slipping a laptop into any bag without scratches.",
     blurb: "Soft cream zip sleeve with the Terac Studios lockup, a dot grid and the blue orbit print in the corner.",
     facts: ["Zip closure", "Black zip pull", "Printed front"]
   },
@@ -190,6 +202,7 @@ window.PRODUCTS = [
       { label: "Front", src: "img/bottle.webp" },
       { label: "Alt", src: "img/bottle-2.webp" }
     ],
+    who: "long build days; steel keeps water cold for hours.",
     blurb: "Cream bottle with a steel lid and carry loop. Mark, wordmark and a blue orbit line wrapped around the body.",
     facts: ["Steel lid with loop", "Printed body"]
   },
@@ -197,6 +210,7 @@ window.PRODUCTS = [
     id: "lanyard-badge", cat: "accessories", name: "Lanyard + Badge", type: "accessory", group: "Accessories", price: 399,
     colour: "Blue", swatch: "#0a06f7", sizes: ONE, tag: "Studios 01",
     images: [{ label: "Front", src: "img/lanyard.webp" }],
+    who: "event days: your name and the mark at chest height.",
     blurb: "Terac Blue woven lanyard with the lockup repeated down both straps, a metal clip and a printed badge card.",
     facts: ["Woven lanyard", "Metal swivel clip", "Printed badge card"]
   },
@@ -204,6 +218,7 @@ window.PRODUCTS = [
     id: "sticker-sheet", cat: "stickers", name: "Sticker Sheet", type: "accessory", group: "Accessories", price: 249,
     colour: "Multi", swatch: "linear-gradient(135deg,#0a06f7 50%,#f7f6f2 50%)", sizes: ONE, tag: "Die-cut",
     images: [{ label: "Sheet", src: "img/stickers.webp" }],
+    who: "a first laptop sticker set, one of each mark.",
     blurb: "A sheet of die-cut stickers: the mark, the lockup, the tagline and a dot grid.",
     facts: ["Die-cut stickers", "One sheet"]
   },
@@ -219,6 +234,7 @@ window.PRODUCTS = [
     id: "mark-sticker", cat: "stickers", name: "Shell Mark Sticker", type: "accessory", group: "Accessories", price: 99,
     colour: "Blue", swatch: "#0a06f7", sizes: ONE, tag: "Die-cut",
     images: [{ label: "Sticker", src: "img/stk-mark.webp" }],
+    who: "anywhere one small mark fits: a phone case, a bottle, a notebook.",
     blurb: "A round Terac Blue sticker with the shell mark in white. Laptop-lid size.",
     facts: ["Round die-cut", "Matte vinyl", "7 cm"]
   },
@@ -226,6 +242,7 @@ window.PRODUCTS = [
     id: "paid-sticker", cat: "stickers", name: "Get Paid Sticker", type: "accessory", group: "Accessories", price: 129,
     colour: "White", swatch: "#ffffff", sizes: ONE, tag: "Die-cut",
     images: [{ label: "Sticker", src: "img/stk-paid.webp" }],
+    who: "people who get paid for their expertise, and want to say it.",
     blurb: "The tagline as a sticker: Get paid for your expertise, cut to the letter shapes with a white border.",
     facts: ["Contour cut", "Matte vinyl", "10 cm wide"]
   },
@@ -233,6 +250,7 @@ window.PRODUCTS = [
     id: "logo-sticker", cat: "stickers", name: "Lockup Sticker", type: "accessory", group: "Accessories", price: 99,
     colour: "White", swatch: "#ffffff", sizes: ONE, tag: "Die-cut",
     images: [{ label: "Sticker", src: "img/stk-logo.webp" }],
+    who: "the full lockup on a laptop lid.",
     blurb: "The Terac Studios lockup, blue mark and black type, cut out with a white border.",
     facts: ["Contour cut", "Matte vinyl", "9 cm wide"]
   },
@@ -240,6 +258,7 @@ window.PRODUCTS = [
     id: "hackathon-sticker", cat: "stickers", name: "Design Hackathon Sticker", type: "accessory", group: "Accessories", price: 99,
     colour: "Blue", swatch: "#0a06f7", sizes: ONE, tag: "Die-cut",
     images: [{ label: "Sticker", src: "img/stk-hackathon.webp" }],
+    who: "remembering Studios 01.",
     blurb: "A Terac Blue pill that says Design Hackathon. For the people who were there.",
     facts: ["Pill shape", "Matte vinyl", "8 cm wide"]
   },
@@ -266,6 +285,7 @@ window.PRODUCTS = [
       { label: "Front", src: "img/acc-sleeve-black.webp" },
       { label: "With laptop", src: "img/acc-sleeve-black-2.webp" }
     ],
+    who: "Black Series fans who want the sleeve to match the bag.",
     blurb: "A padded black sleeve with a blue pull strap, a dot grid and blue arcs. Fits a 14-inch laptop.",
     facts: ["Padded", "Blue zip pull", "Fits 14 inch"]
   },
@@ -273,6 +293,7 @@ window.PRODUCTS = [
     id: "sling-bag", cat: "accessories", name: "Sling Bag", type: "accessory", group: "Black Series", price: 1899,
     colour: "Black", swatch: "#111111", sizes: ONE, tag: "Black Series",
     images: [{ label: "Front", src: "img/acc-sling.webp", pos: "50% 45%" }],
+    who: "phone, keys and cards on the move, hands free.",
     blurb: "A black sling with a Terac Blue strap and zip, a front buckle pocket and the lockup at the top.",
     facts: ["Blue adjustable strap", "Buckle front pocket", "Water-resistant"]
   },
@@ -283,6 +304,7 @@ window.PRODUCTS = [
       { label: "Folded", src: "img/acc-scarf.webp" },
       { label: "Knotted", src: "img/acc-scarf-2.webp" }
     ],
+    who: "a dressier way to wear the arcs, at the neck or on a bag strap.",
     blurb: "A square silk scarf in black and cream with fine blue contour lines, a Terac Blue edge and the shell mark in one corner.",
     facts: ["Silk twill", "Blue rolled edge", "70 x 70 cm"]
   },
@@ -290,6 +312,7 @@ window.PRODUCTS = [
     id: "keychain", cat: "accessories", name: "Orbit Keychain", type: "accessory", group: "Accessories", price: 349,
     colour: "Black and blue", swatch: "#0a06f7", sizes: ONE, tag: "Metal",
     images: [{ label: "Front", src: "img/acc-keychain.webp" }],
+    who: "keys and a small daily reminder of the brand.",
     blurb: "A black metal keyring with a round charm, a blue enamel tag, a star and a tag engraved with the shell mark.",
     facts: ["Metal and enamel", "Four charms"]
   },
@@ -347,6 +370,7 @@ window.PRODUCTS = [
       { label: "Front", src: "img/dress-cream-tee-front.webp" },
       { label: "Back", src: "img/dress-back-2.webp" }
     ],
+    who: "easy summer days: a tee-shaped dress with a matching tote.",
     blurb: "A fitted cream tee dress with puff sleeves, the shell mark at the back of the neck and a blue quarter circle at the hem.",
     facts: ["Puff sleeves", "Back neck mark", "Blue hem print"]
   },
@@ -357,6 +381,7 @@ window.PRODUCTS = [
       { label: "Front", src: "img/dress-cream-long-front.webp" },
       { label: "Back", src: "img/dress-cream-long-back.webp" }
     ],
+    who: "talks and dinners where a long cream shirt dress feels just right.",
     blurb: "A long cream shirt dress with rolled sleeves and a tie belt. The lockup at the chest, blue arcs down the skirt and a solid blue panel at the hem.",
     facts: ["Rolled sleeves", "Tie belt", "Embroidered chest lockup", "Blue hem panel"]
   }

@@ -63,6 +63,22 @@
     ["Cream", "#F7F6F2", "Natural / ecru base fabric", CREAM]
   ];
 
+  /* concept size guide: flat measurements in cm, per garment type */
+  var SIZE_GUIDE = {
+    tee: { name: "Tees", cols: ["Chest width", "Body length", "Sleeve"], rows: { S: [54, 70, 22], M: [57, 72, 23], L: [60, 74, 24], XL: [63, 76, 25], XXL: [66, 78, 26] } },
+    hoodie: { name: "Hoodies and crews", cols: ["Chest width", "Body length", "Sleeve"], rows: { S: [60, 68, 58], M: [63, 70, 60], L: [66, 72, 62], XL: [69, 74, 63], XXL: [72, 76, 64] } },
+    dress: { name: "Dresses", cols: ["Bust", "Waist", "Hip"], rows: { XS: [82, 66, 90], S: [86, 70, 94], M: [90, 74, 98], L: [96, 80, 104], XL: [102, 86, 110] } }
+  };
+  SIZE_GUIDE.crew = SIZE_GUIDE.hoodie;
+  function sizeTable(key, caption) {
+    var g = SIZE_GUIDE[key];
+    return '<table class="size-table">' + (caption ? '<caption>' + g.name + '</caption>' : '') + '<thead><tr><th>Size</th>' + g.cols.map(function (c) { return '<th>' + c + '</th>'; }).join("") + '</tr></thead><tbody>' +
+      Object.keys(g.rows).map(function (s) { return '<tr><th>' + s + '</th>' + g.rows[s].map(function (v) { return '<td>' + v + '</td>'; }).join("") + '</tr>'; }).join("") + '</tbody></table>';
+  }
+  window.TeracSizeGuide = function (type) { return SIZE_GUIDE[type] ? sizeTable(type, false) : ""; };
+  window.TeracSizeTables = function () { return ["tee", "hoodie", "dress"].map(function (k) { return sizeTable(k, true); }).join(""); };
+  window.TeracSpecIds = PIECES.map(function (p) { return p.id; });
+
   window.TeracNotes = function () {
     var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
     var rules = RULES.map(function (r, i) {
@@ -82,18 +98,20 @@
       '<a class="back" href="#/" data-route="/">← Home</a>' +
       '<header class="cat-head"><p class="label"><i class="dot"></i>Drop 001 <span class="sep">/</span> Design notes</p><h1>Design notes</h1>' +
       '<p class="cat-head__line">The rules every piece follows, spec sheets for four hero pieces, and how the drop came together.</p>' +
-      '<nav class="chips" aria-label="On this page"><a class="chip-link" href="#/notes" data-jump="notes-system">The system</a><a class="chip-link" href="#/notes" data-jump="notes-specs">Spec sheets</a><a class="chip-link" href="#/notes" data-jump="notes-process">Process</a></nav></header>' +
+      '<button class="btn btn--ink notes__print" type="button" onclick="window.print()">Print spec sheets <span class="arrow" aria-hidden="true">→</span></button>' +
+      '<nav class="chips" aria-label="On this page"><a class="chip-link" href="#/notes" data-jump="notes-system">The system</a><a class="chip-link" href="#/notes" data-jump="notes-specs">Spec sheets</a><a class="chip-link" href="#/notes" data-jump="notes-sizes">Size guide</a><a class="chip-link" href="#/notes" data-jump="notes-process">Process</a></nav></header>' +
 
       '<section class="notes__block" id="notes-system"><h2>The system</h2><ol class="rules">' + rules + '</ol>' +
       '<h3 class="notes__sub">Colour</h3><ul class="swatch-list">' + colours + '</ul>' +
       '<h3 class="notes__sub">Type</h3><p class="notes__type"><span class="t-display">Sofia Sans Extra Condensed</span> for headlines, <span class="t-text">Geist</span> for text, <span class="t-mono">Geist Mono</span> for labels and tags.</p></section>' +
 
       '<section class="notes__block" id="notes-specs"><h2>Spec sheets</h2><p class="notes__lead">Dashed blue boxes are print or embroidery placements. Sizes are for a size M.</p><div class="specs">' + specs + '</div></section>' +
+      '<section class="notes__block" id="notes-sizes"><h2>Size guide</h2><p class="notes__lead">Concept measurements, laid flat, in centimetres.</p><div class="size-tables">' + window.TeracSizeTables() + '</div></section>' +
 
       '<section class="notes__block" id="notes-process"><h2>Process</h2><ol class="steps">' +
       '<li><b>Brief to system.</b> Started from the Terac brand kit: Terac Blue, cream, ink and the shell mark. Set the four rules above before making any piece, so the range would read as one brand.</li>' +
       '<li><b>Generate, then edit hard.</b> Concept renders were made with AI image tools from written briefs. Many came back with the name misspelled as "Terrac" or with the wrong mark, so every product photo here was corrected by hand to the real Terac Studios lockup and shell mark.</li>' +
-      '<li><b>Cut what did not fit.</b> Dropped a mechanical keyboard, an acrylic sculpture and cargo trousers: they broke the one-line-of-blue rule or were not merch people would wear or carry every day. Dropped a pixelated film treatment in favour of the clean campaign film.</li>' +
+      '<li><b>Cut what did not fit.</b> Left out the mechanical keyboards and the acrylic sculpture: desk objects, not merch people wear or carry. Skipped the navy lanyard because the misspelled text on its strap could not be corrected cleanly. Dropped a pixelated filter on the film and cut repeated sections from the home page.</li>' +
       '<li><b>Sell it, not just show it.</b> Built the drop as a working shop: five sections, product pages, cart and an order request, so the range can be judged the way a customer meets it.</li>' +
       '</ol><p class="notes__ai">Product photos and the film are AI-generated concept renders. The design system, selection, art direction and corrections are the designer\'s own. The film still shows the old misspelled name in places.</p></section>' +
       '</div>';
