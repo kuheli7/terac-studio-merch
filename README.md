@@ -1,13 +1,14 @@
-# Terrac Studio Merchandise: Drop 01
+# Terac Studio Merchandise: Drop 001
 
-Hackathon concept for the Apparel Track. A small shop for five oversized ivory pieces (2 hoodies, 3 tees).
+Hackathon build for the Apparel Track. A small shop with 4 apparel pieces (2 hoodies, 2 tees) and 9 accessories.
 
-**Flow:** product grid, product page (front/back view, size, quantity), cart drawer, order request, confirmation.
+**Flow:** product grid, product page (views, size, quantity), cart drawer, order request, confirmation.
 
 - Plain HTML, CSS and JavaScript. No build step, no backend.
 - The cart and the last order are kept in `localStorage`.
 - Checkout is an **order request only**. No card fields, nothing is charged. Prices are concept prices.
-- Product photos are the supplied ChatGPT renders, converted to WebP. The logo is cut from the hoodie back print.
+- Colours and typefaces come from the Terac Brand Kit: Terac Blue `#0A06F7`, cream `#F7F6F2`, ink `#111111`; Sofia Sans Extra Condensed, Geist, Geist Mono.
+- Product photos are concept renders (AI-generated mockups), converted to WebP. The logo is cut from the brand kit sheet.
 
 ## Run
 
@@ -15,12 +16,10 @@ Hackathon concept for the Apparel Track. A small shop for five oversized ivory p
 
 Open http://localhost:8731. Opening `index.html` directly also works.
 
-## Deploy (GitHub Pages)
+## Deploy
 
-Push this folder to a repo, then Settings > Pages > Deploy from branch `main`, folder `/ (root)`.
-All paths are relative and routes use `#/`, so it works under a repo sub-path.
+GitHub Pages, branch `main`, root folder. Paths are relative and routes use `#/`.
 
-## Brand
+## History
 
-Terrac Studio, shell logo. Blue is sampled from the garment prints (`#2b26dc`), ink `#0b1220`, paper `#f5f1ec`.
-Fonts: Inter Tight and JetBrains Mono.
+The first commit is an earlier "Terrac Studio" version of the store. The current version follows the Terac brand kit.

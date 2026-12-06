@@ -1,8 +1,8 @@
-/* Terrac Studio store: hash router, cart (localStorage), order request. No payment, no backend. */
+/* Terac Studio store: hash router, cart (localStorage), order request. No payment, no backend. */
 (function () {
   "use strict";
-  var PRODUCTS = window.PRODUCTS, SIZES = window.SIZES;
-  var CART_KEY = "terrac-cart-v1", ORDER_KEY = "terrac-last-order-v1";
+  var PRODUCTS = window.PRODUCTS;
+  var CART_KEY = "terac-cart-v1", ORDER_KEY = "terac-last-order-v1";
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var fmt = function (n) { return new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 0 }).format(n); };
@@ -13,7 +13,7 @@
   var cart = (function () {
     try {
       var raw = JSON.parse(localStorage.getItem(CART_KEY) || "[]");
-      return raw.filter(function (l) { return byId(l.id) && SIZES.indexOf(l.size) > -1 && l.qty > 0; });
+      return raw.filter(function (l) { var p = byId(l.id); return p && p.sizes.indexOf(l.size) > -1 && l.qty > 0; });
     } catch (e) { return []; }
   })();
   function saveCart() { try { localStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch (e) {} renderCartCount(); }
@@ -34,37 +34,39 @@
     clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.classList.remove("is-on"); }, 2200);
   }
 
-  /* ---------- contour lines (echo of the garment print) ---------- */
+  /* ---------- concentric arcs (echo of the garment print) ---------- */
   function drawContours(svg) {
-    /* one flowing S-curve, repeated and shifted: nested lines like the garment print */
-    var W = 1600, H = 300, n = 9, out = "";
+    var W = 1600, H = 900, out = "";
     svg.setAttribute("viewBox", "0 0 " + W + " " + H);
-    for (var i = 0; i < n; i++) {
-      var dy = i * 15, dx = i * 6;
-      var d = "M-60 " + (170 + dy) +
-        " C" + (260 + dx) + " " + (190 + dy) + ", " + (420 + dx) + " " + (40 + dy) + ", " + (760 + dx) + " " + (60 + dy) +
-        " S" + (1180 + dx) + " " + (200 + dy) + ", " + (W + 80) + " " + (70 + dy);
-      out += '<path d="' + d + '" pathLength="1" style="--i:' + i + '" stroke-width="' + (i % 3 === 0 ? 1.8 : 1.1) + '" opacity="' + (i % 3 === 0 ? .9 : .4) + '"/>';
+    for (var i = 0; i < 30; i++) {
+      var r = 120 + i * 26, heavy = i % 5 === 0;
+      out += '<circle cx="' + (W - 120) + '" cy="' + (H + 260) + '" r="' + r + '" pathLength="1" style="--i:' + i + '" stroke-width="' + (heavy ? 2 : 1) + '" opacity="' + (heavy ? .95 : .34) + '"/>';
     }
     svg.innerHTML = out;
   }
   $$("[data-contours]").forEach(drawContours);
 
   /* ---------- cards ---------- */
+  function imgTag(im, alt, extra) {
+    return '<img src="' + im.src + '" alt="' + esc(alt) + '"' + (im.pos ? ' style="object-position:' + im.pos + '"' : "") + (extra || "") + '>';
+  }
   function cardHTML(p) {
-    var second = p.images[1] ? '<img src="' + p.images[1].src + '" alt="" loading="lazy">' : "";
+    var second = p.images[1] ? imgTag(p.images[1], "", ' loading="lazy"') : "";
     return '<a class="card reveal" href="#/p/' + p.id + '" data-route="/p/' + p.id + '">' +
       '<div class="card__media"><span class="card__tag">' + esc(p.tag) + '</span>' +
-      '<img src="' + p.images[0].src + '" alt="' + esc(p.name + ", " + p.images[0].label.toLowerCase() + " view") + '" loading="lazy" width="1100" height="1005">' + second + '</div>' +
+      imgTag(p.images[0], p.name + ", " + p.images[0].label.toLowerCase() + " view", ' loading="lazy" width="1100" height="1100"') + second + '</div>' +
       '<div class="card__info"><span class="card__name">' + esc(p.name) + '</span><span class="card__price">' + fmt(p.price) + '</span></div></a>';
   }
-  var nextCard = '<div class="card card--next reveal"><div class="card__media"><img src="img/drop2-accessories.webp" alt="Cap, notebook, mug, water bottle and lanyard in navy and white" loading="lazy" width="1090" height="520"></div>' +
-    '<div class="next__copy"><p class="label label--light">Drop 02 / Coming next</p><h3>Cap, notebook, bottle, mug.</h3><p>The accessories from the lookbook. Not for sale yet.</p></div></div>';
 
   var filter = "all";
   function renderGrid() {
     var list = PRODUCTS.filter(function (p) { return filter === "all" || p.type === filter; });
-    $("#grid").innerHTML = list.map(cardHTML).join("") + (filter === "all" ? nextCard : "");
+    var html = "", last = "";
+    list.forEach(function (p) {
+      if (filter === "all" && p.group !== last) { html += '<p class="group-label">' + esc(p.group) + '</p>'; last = p.group; }
+      html += cardHTML(p);
+    });
+    $("#grid").innerHTML = html;
     observeReveals($("#grid"));
   }
   $$(".filter").forEach(function (b) {
@@ -74,7 +76,7 @@
       renderGrid();
     });
   });
-  $("#heroPrice").textContent = fmt(byId("contour-wave-hoodie").price);
+  $("#heroPrice").textContent = fmt(byId("arc-hoodie").price);
 
   /* ---------- reveal on scroll ---------- */
   var io = "IntersectionObserver" in window ? new IntersectionObserver(function (es) {
@@ -88,32 +90,36 @@
   var home = $("#view-home"), dyn = $("#view-dyn");
   function show(name) { home.hidden = name !== "home"; dyn.hidden = name === "home"; }
 
+  var TYPE_LABEL = { tee: "T-shirt", hoodie: "Hoodie", accessory: "Accessory" };
   function productView(p) {
     var imgs = p.images.map(function (im, i) {
-      return '<img class="' + (i === 0 ? "is-on" : "") + '" src="' + im.src + '" alt="' + esc(p.name + ", " + im.label.toLowerCase() + " view") + '" width="1100" height="1005" ' + (i === 0 ? 'fetchpriority="high"' : "") + '>';
+      return imgTag(im, p.name + ", " + im.label.toLowerCase() + " view", ' class="' + (i === 0 ? "is-on" : "") + '" width="1100" height="1100" ' + (i === 0 ? 'fetchpriority="high"' : ""));
     }).join("");
     var tabs = p.images.length > 1 ? '<div class="gallery__tabs" role="tablist" aria-label="Views">' + p.images.map(function (im, i) {
-      return '<button class="tab" role="tab" aria-selected="' + (i === 0) + '" data-view-i="' + i + '">' + im.label + '</button>';
-    }).join("") + '</div>' : '<div class="gallery__tabs"><span class="label">Shown: ' + p.images[0].label.toLowerCase() + ' view</span></div>';
-    var sizes = SIZES.map(function (s) { return '<button class="size" role="radio" aria-checked="false" data-size="' + s + '">' + s + '</button>'; }).join("");
-    var others = PRODUCTS.filter(function (x) { return x.id !== p.id; }).slice(0, 3).map(cardHTML).join("");
+      return '<button class="tab" role="tab" aria-selected="' + (i === 0) + '" data-view-i="' + i + '">' + esc(im.label) + '</button>';
+    }).join("") + '</div>' : '<div class="gallery__tabs"><span class="label">Shown: ' + esc(p.images[0].label.toLowerCase()) + '</span></div>';
+    var one = p.sizes.length === 1;
+    var sizes = p.sizes.map(function (s) { return '<button class="size" role="radio" aria-checked="' + one + '" data-size="' + esc(s) + '">' + esc(s) + '</button>'; }).join("");
+    var same = PRODUCTS.filter(function (x) { return x.id !== p.id && x.group === p.group; });
+    var rest = PRODUCTS.filter(function (x) { return x.id !== p.id && x.group !== p.group; });
+    var others = same.concat(rest).slice(0, 3).map(cardHTML).join("");
     return '<div class="page"><a class="back" href="#/" data-route="/" data-scroll="shop">← All products</a>' +
       '<div class="pdp" id="pdp"><div class="gallery"><div class="gallery__main">' + imgs + '</div>' + tabs + '</div>' +
-      '<div class="pdp__info"><p class="label">' + (p.type === "tee" ? "T-shirt" : "Hoodie") + ' <span class="sep">/</span> Drop 01</p>' +
+      '<div class="pdp__info"><p class="label">' + TYPE_LABEL[p.type] + ' <span class="sep">/</span> Drop 001</p>' +
       '<h1 class="pdp__title">' + esc(p.name) + '</h1><p class="pdp__price">' + fmt(p.price) + '</p>' +
       '<p class="pdp__blurb">' + esc(p.blurb) + '</p>' +
-      '<p class="pdp__colour"><span class="swatch" aria-hidden="true"></span>Colour: Ivory</p>' +
+      '<p class="pdp__colour"><span class="swatch" style="--sw:' + p.swatch + '" aria-hidden="true"></span>Colour: ' + esc(p.colour) + '</p>' +
       '<div class="field-label"><span id="sizeLbl">Size</span><span class="err" role="alert">Pick a size first</span></div>' +
       '<div class="sizes" role="radiogroup" aria-labelledby="sizeLbl">' + sizes + '</div>' +
       '<div class="buy"><div class="qty" aria-label="Quantity"><button aria-label="Decrease quantity" data-q="-1">−</button><output id="qtyOut">1</output><button aria-label="Increase quantity" data-q="1">+</button></div>' +
       '<button class="btn btn--blue" id="addBtn">Add to cart <span class="arrow" aria-hidden="true">→</span></button></div>' +
       '<ul class="facts">' + p.facts.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + '</ul>' +
       '<p class="pdp__note">Concept store: you place an order request, nothing is charged.</p></div></div>' +
-      '<section class="more"><p class="label">More from Drop 01</p><h2>Keep looking.</h2><div class="grid">' + others + '</div></section></div>';
+      '<section class="more"><p class="label">More from Drop 001</p><h2>Keep looking.</h2><div class="grid">' + others + '</div></section></div>';
   }
 
   function bindProduct(p) {
-    var root = $("#pdp"), size = null, qty = 1;
+    var root = $("#pdp"), size = p.sizes.length === 1 ? p.sizes[0] : null, qty = 1;
     $$(".size", root).forEach(function (b) {
       b.addEventListener("click", function () {
         size = b.dataset.size; root.classList.remove("has-error");
@@ -142,7 +148,7 @@
     }
     var items = cart.map(function (l) {
       var p = byId(l.id);
-      return '<div class="line-item"><img src="' + p.images[0].src + '" alt=""><div><div class="line-item__name">' + esc(p.name) + '</div><div class="line-item__meta">Ivory / ' + l.size + ' / Qty ' + l.qty + '</div></div><div class="line-item__price">' + fmt(p.price * l.qty) + '</div></div>';
+      return '<div class="line-item"><img src="' + p.images[0].src + '" alt=""><div><div class="line-item__name">' + esc(p.name) + '</div><div class="line-item__meta">' + esc(p.colour) + ' / ' + esc(l.size) + ' / Qty ' + l.qty + '</div></div><div class="line-item__price">' + fmt(p.price * l.qty) + '</div></div>';
     }).join("");
     function f(id, label, type, extra) {
       return '<div class="f ' + (extra && extra.full ? "full" : "") + '"><label for="' + id + '">' + label + '</label><input id="' + id + '" name="' + id + '" type="' + type + '" ' + (extra && extra.attrs || "") + '><div class="err" id="' + id + 'E"></div></div>';
@@ -194,7 +200,7 @@
     if (!o) return '<div class="page"><div class="empty"><h1>No recent order.</h1><a class="btn btn--ink" href="#/" data-route="/" data-scroll="shop">Shop Drop 01 <span class="arrow">→</span></a></div></div>';
     var lines = o.items.filter(function (l) { return byId(l.id); }).map(function (l) {
       var p = byId(l.id);
-      return '<div class="line-item"><img src="' + p.images[0].src + '" alt=""><div><div class="line-item__name">' + esc(p.name) + '</div><div class="line-item__meta">Ivory / ' + esc(l.size) + ' / Qty ' + Number(l.qty) + '</div></div><div class="line-item__price">' + fmt(p.price * l.qty) + '</div></div>';
+      return '<div class="line-item"><img src="' + p.images[0].src + '" alt=""><div><div class="line-item__name">' + esc(p.name) + '</div><div class="line-item__meta">' + esc(p.colour) + ' / ' + esc(l.size) + ' / Qty ' + Number(l.qty) + '</div></div><div class="line-item__price">' + fmt(p.price * l.qty) + '</div></div>';
     }).join("");
     return '<div class="page"><div class="done"><img class="done__mark" src="img/mark.png" alt=""><p class="label">Order request received</p>' +
       '<h1>Thanks, ' + esc(o.name.split(" ")[0]) + '.</h1><span class="ref">' + esc(o.ref) + '</span>' +
@@ -210,19 +216,19 @@
     closeDrawer(true);
     if ((m = h.match(/^\/p\/([\w-]+)$/)) && byId(m[1])) {
       var p = byId(m[1]); dyn.innerHTML = productView(p); show("dyn"); bindProduct(p); observeReveals(dyn);
-      document.title = p.name + " | Terrac Studio";
+      document.title = p.name + " | Terac Studio";
     } else if (h === "/checkout") {
-      dyn.innerHTML = checkoutView(); show("dyn"); bindCheckout(); document.title = "Order request | Terrac Studio";
+      dyn.innerHTML = checkoutView(); show("dyn"); bindCheckout(); document.title = "Order request | Terac Studio";
     } else if (h === "/confirmed") {
-      dyn.innerHTML = confirmedView(); show("dyn"); document.title = "Order received | Terrac Studio";
+      dyn.innerHTML = confirmedView(); show("dyn"); document.title = "Order received | Terac Studio";
     } else {
-      show("home"); document.title = "Terrac Studio Merchandise";
+      show("home"); document.title = "Terac Studio Merchandise";
     }
     if (pendingScroll && !home.hidden) {
       var t = document.getElementById(pendingScroll); pendingScroll = null;
       if (t) { setTimeout(function () { t.scrollIntoView({ behavior: "smooth" }); }, 30); return; }
     }
-    window.scrollTo(0, 0);
+    window.scrollTo({ top: 0, behavior: "instant" });
   }
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   window.addEventListener("hashchange", route);
@@ -245,7 +251,7 @@
     $("#drawerBody").innerHTML = cart.map(function (l, i) {
       var p = byId(l.id);
       return '<div class="cart-line"><img src="' + p.images[0].src + '" alt=""><div><div class="cart-line__top"><span>' + esc(p.name) + '</span><span>' + fmt(p.price * l.qty) + '</span></div>' +
-        '<div class="cart-line__meta">Ivory / ' + l.size + '</div><div class="cart-line__row"><div class="qty qty--sm"><button aria-label="Decrease quantity of ' + esc(p.name) + '" data-ci="' + i + '" data-d="-1">−</button><output>' + l.qty + '</output><button aria-label="Increase quantity of ' + esc(p.name) + '" data-ci="' + i + '" data-d="1">+</button></div>' +
+        '<div class="cart-line__meta">' + esc(p.colour) + ' / ' + esc(l.size) + '</div><div class="cart-line__row"><div class="qty qty--sm"><button aria-label="Decrease quantity of ' + esc(p.name) + '" data-ci="' + i + '" data-d="-1">−</button><output>' + l.qty + '</output><button aria-label="Increase quantity of ' + esc(p.name) + '" data-ci="' + i + '" data-d="1">+</button></div>' +
         '<button class="link-btn" data-rm="' + i + '">Remove</button></div></div></div>';
     }).join("");
     $("#drawerFoot").innerHTML = '<div class="sub"><span>Subtotal</span><span>' + fmt(cartTotal()) + '</span></div><p>Nothing is charged. You send an order request next.</p>' +
