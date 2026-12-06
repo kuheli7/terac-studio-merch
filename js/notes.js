@@ -1,4 +1,4 @@
-/* Terac Studio: Design notes page. The design system, spec sheets for four hero pieces, and the process.
+/* Terac Studio: Design notes page. The design system, spec sheets for five hero pieces, and the process.
    Flats are simple line drawings; dashed blue boxes are print or embroidery placements. */
 (function () {
   "use strict";
@@ -47,7 +47,23 @@
       front: svg('<path d="' + CAP + '" fill="#1b1f33"/><path d="M28 132 Q100 112 172 132 Q100 176 28 132 Z" fill="#1b1f33"/><path d="M100 44 V132" stroke="#3a3f58"/>' + mark(100, 92, 16, "#5b63ff", 2) + box(80, 76, 40, 32, "6.5 cm", true), "Series Cap, front flat"),
       back: svg('<path d="' + CAP + '" fill="#1b1f33"/><path d="M78 132 Q100 104 122 132" fill="' + CREAM + '"/><rect x="92" y="114" width="16" height="6" fill="' + BLUE + '" stroke="none"/>' + box(86, 106, 28, 18, "strap tag"), "Series Cap, back flat"),
       rows: [["Fabric", "Cotton twill, structured six-panel"], ["Front", "Shell mark, raised embroidery in Terac Blue, 6.5 cm"], ["Back", "Blue woven tag above the metal slider"], ["Sizes", "One size, adjustable strap"]]
+    },
+    {
+      id: "tote-wave", name: "Wave Tote", sub: "Natural canvas, loud line",
+      front: svg('<path d="M74 72 C74 12 126 12 126 72" fill="none" stroke-width="7"/><path d="M74 72 C74 12 126 12 126 72" fill="none" stroke="' + CREAM + '" stroke-width="4"/><rect x="40" y="70" width="120" height="140"/>' +
+        '<path d="M41 209 V184 Q86 184 106 150 Q124 118 159 110 V209 Z" fill="' + BLUE + '" stroke="none"/>' +
+        '<path d="M120 209 Q128 160 159 140 M132 209 Q138 170 159 156 M144 209 Q148 182 159 172" fill="none" stroke="#fff" stroke-width="1"/>' +
+        '<text x="50" y="96" fill="' + INK + '" stroke="none" font-size="15" font-weight="800" font-family="Sofia Sans Extra Condensed, sans-serif">TERAC</text><text x="50" y="111" fill="' + INK + '" stroke="none" font-size="15" font-weight="800" font-family="Sofia Sans Extra Condensed, sans-serif">STUDIO</text>' +
+        box(46, 82, 40, 33, "type 11 cm") + box(44, 106, 112, 100, "print area 34 × 30 cm", true), "Wave Tote, front flat"),
+      back: svg('<path d="M74 72 C74 12 126 12 126 72" fill="none" stroke-width="7"/><path d="M74 72 C74 12 126 12 126 72" fill="none" stroke="' + CREAM + '" stroke-width="4"/><rect x="40" y="70" width="120" height="140"/><text x="100" y="144" fill="#8a8a8a" stroke="none" font-size="8" text-anchor="middle" font-family="Geist Mono, monospace">PLAIN BACK</text>', "Wave Tote, back flat"),
+      rows: [["Fabric", "Natural cotton canvas, 12 oz"], ["Size", "38 × 42 cm body, 66 cm handles"], ["Front", "Two-colour screen print: Terac Blue 072 C and ink. Print area 34 × 30 cm; the wave runs into the bottom seam"], ["Type", "TERAC STUDIO in Sofia Sans Extra Condensed, 11 cm wide; Design / Build / Create knocked out of the blue in Geist Mono"], ["Back", "Plain, so the bag reads from one side only"]]
     }
+  ];
+
+  var BOARDS = [
+    ["a01", "Terac Drop 01", "Opinions are legal tender."],
+    ["a03", "Sticker pack", "Banknotes, seals, stamps."],
+    ["a04", "Tote and cap", "Ask me anything. It depends."]
   ];
 
   var RULES = [
@@ -83,10 +99,14 @@
     return '<div class="page notes">' +
       '<a class="back" href="#/" data-route="/">← Home</a>' +
       '<header class="cat-head"><p class="label"><i class="dot"></i>Drop 001 <span class="sep">/</span> Design notes</p><h1>Design notes</h1>' +
-      '<p class="cat-head__line">The rules every piece follows, spec sheets for four hero pieces, and how the drop came together.</p>' +
+      '<p class="cat-head__line">Where the idea came from, the rules every piece follows, spec sheets for five hero pieces, and how the drop came together.</p>' +
       '<button class="btn btn--ink notes__print" type="button" onclick="window.print()">Print spec sheets <span class="arrow" aria-hidden="true">→</span></button>' +
-      '<nav class="chips" aria-label="On this page"><a class="chip-link" href="#/notes" data-jump="notes-system">The system</a><a class="chip-link" href="#/notes" data-jump="notes-specs">Spec sheets</a><a class="chip-link" href="#/notes" data-jump="notes-process">Process</a></nav></header>' +
+      '<nav class="chips" aria-label="On this page"><a class="chip-link" href="#/notes" data-jump="notes-concept">The concept</a><a class="chip-link" href="#/notes" data-jump="notes-system">The system</a><a class="chip-link" href="#/notes" data-jump="notes-specs">Spec sheets</a><a class="chip-link" href="#/notes" data-jump="notes-process">Process</a></nav></header>' +
 
+      '<section class="notes__block" id="notes-concept"><h2>The concept</h2>' +
+      '<p class="notes__lead notes__lead--wide">Terac pays people for what they know, so the event boards treat opinions as currency: <b>Opinions are legal tender.</b> The tote, cap and stickers are printed like banknotes, with guilloche lace, a serial number and a $150/HR note. From across a room it is plain merch; up close it is money. This shop takes that idea to a full drop, <b>Wear your expertise</b>: what you know is worth wearing.</p>' +
+      '<div class="boards">' + BOARDS.map(function (b) { return '<figure class="board reveal"><img src="img/board-' + b[0] + '.webp" alt="' + b[0].toUpperCase() + ' board: ' + b[2] + '" width="1440" height="810" loading="lazy"><figcaption><b>' + b[0].toUpperCase() + ' ' + b[1] + '</b> ' + b[2] + '</figcaption></figure>'; }).join("") + '</div>' +
+      '<p class="notes__small">These three boards were made at Terac Studios 01 for the cards A01, A03 and A04. The shop below grew out of them after the event.</p></section>' +
       '<section class="notes__block" id="notes-system"><h2>The system</h2><ol class="rules">' + rules + '</ol>' +
       '<h3 class="notes__sub">Colour</h3><ul class="swatch-list">' + colours + '</ul>' +
       '<h3 class="notes__sub">Type</h3><p class="notes__type"><span class="t-display">Sofia Sans Extra Condensed</span> for headlines, <span class="t-text">Geist</span> for text, <span class="t-mono">Geist Mono</span> for labels and tags.</p></section>' +
