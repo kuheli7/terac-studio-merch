@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terrac Studio Merchandise</title>
+  <meta name="description" content="Drop 01 from Terrac Studio: oversized ivory tees and hoodies with a quiet mark and one line of blue. Concept store, orders are requests only.">
+  <meta name="theme-color" content="#f5f1ec">
+  <meta property="og:title" content="Terrac Studio Merchandise: Drop 01">
+  <meta property="og:description" content="Everyday essentials for creatives, builders and problem-solvers.">
+  <meta property="og:image" content="img/contour-hoodie-front.webp">
+  <link rel="icon" type="image/png" href="img/mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#/" data-route="/" aria-label="Terrac Studio, home">
+      <img src="img/logo.png" alt="Terrac Studio" width="891" height="309">
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-route="/" data-scroll="shop">Shop</a>
+      <a href="#/" data-route="/" data-scroll="details">Details</a>
+      <a href="#/" data-route="/" data-scroll="lookbook">Lookbook</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn" aria-haspopup="dialog" aria-controls="drawer">
+      <span>Cart</span><span class="cart-count" id="cartCount" aria-live="polite">0</span>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- HOME -->
+    <div id="view-home" data-view="home">
+      <section class="hero">
+        <svg class="contours contours--hero" data-contours="hero" aria-hidden="true" preserveAspectRatio="xMidYMax slice"></svg>
+        <div class="hero__copy">
+          <p class="label rise" style="--d:0">Terrac Studio Merchandise <span class="sep">/</span> Drop 01</p>
+          <h1 class="hero__title"><span class="line"><span class="rise" style="--d:1">Wear the</span></span> <span class="line"><span class="rise" style="--d:2">contour.</span></span></h1>
+          <p class="hero__sub rise" style="--d:3">Everyday essentials for creatives, builders and problem-solvers. Oversized ivory pieces, a quiet mark and one line of blue.</p>
+          <div class="hero__cta rise" style="--d:4">
+            <a class="btn btn--blue" href="#/" data-route="/" data-scroll="shop">Shop Drop 01 <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#/" data-route="/" data-scroll="details">See the details</a>
+          </div>
+          <ul class="hero__facts rise" style="--d:5">
+            <li>Premium cotton</li><li>Oversized fit</li><li>Lightweight &amp; comfortable</li>
+          </ul>
+        </div>
+        <a class="hero__card rise" style="--d:2" href="#/p/contour-wave-hoodie" data-route="/p/contour-wave-hoodie" aria-label="Contour Wave Hoodie">
+          <img src="img/contour-hoodie-front.webp" alt="Ivory oversized hoodie with a blue Terrac Studio mark and contour lines across the pocket" width="1100" height="1005" fetchpriority="high">
+          <span class="chip"><span>Contour Wave Hoodie</span><span class="chip__price" id="heroPrice"></span></span>
+        </a>
+      </section>
+
+      <section class="section" id="shop">
+        <div class="section__head reveal">
+          <div>
+            <p class="label">Drop 01</p>
+            <h2>Five pieces, one ivory.</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter products">
+            <button class="filter is-on" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter" data-filter="tee" aria-pressed="false">Tees</button>
+            <button class="filter" data-filter="hoodie" aria-pressed="false">Hoodies</button>
+          </div>
+        </div>
+        <div class="grid" id="grid"></div>
+      </section>
+
+      <section class="section section--ink" id="details">
+        <div class="details">
+          <div class="details__copy reveal">
+            <p class="label label--light">Details</p>
+            <h2>Made to be looked at closely.</h2>
+            <p>A woven neck label, a blue tag at the sleeve, and a single line of contour print that follows the body. Nothing loud, everything placed.</p>
+            <ul class="specs">
+              <li><strong>Premium cotton</strong><span>Soft, heavy enough to hold the print.</span></li>
+              <li><strong>Oversized fit</strong><span>Dropped shoulder, room to move.</span></li>
+              <li><strong>Lightweight &amp; comfortable</strong><span>Made for everyday wear.</span></li>
+            </ul>
+          </div>
+          <div class="details__shots">
+            <figure class="reveal"><img src="img/detail-neck.webp" alt="Black woven neck label reading Terrac Studio, size L" loading="lazy" width="346" height="290"><figcaption>Woven neck label</figcaption></figure>
+            <figure class="reveal"><img src="img/detail-sleeve.webp" alt="Blue woven tag stitched at a sleeve hem" loading="lazy" width="346" height="234"><figcaption>Blue sleeve tag</figcaption></figure>
+            <figure class="reveal"><img src="img/detail-print.webp" alt="Back print: Terrac Studio, Design / Product / Experience" loading="lazy" width="346" height="298"><figcaption>Back print</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="lookbook">
+        <div class="section__head reveal">
+          <div>
+            <p class="label">Lookbook</p>
+            <h2>The collection, on the rail.</h2>
+          </div>
+          <p class="section__note">Concept renders for the full Terrac Studio range.</p>
+        </div>
+        <div class="look">
+          <figure class="reveal"><img src="img/look-moodboard.webp" alt="Navy hoodie and white tee on a rail with cap, notebook, mug, bottle and lanyard" loading="lazy" width="1150" height="1024"><figcaption>Navy and white <span class="sep">/</span> with accessories</figcaption></figure>
+          <figure class="reveal"><img src="img/look-showcase.webp" alt="Black and white oversized tees on a rail with a black cap on a concrete block" loading="lazy" width="1185" height="835"><figcaption>Black and white <span class="sep">/</span> oversized tees</figcaption></figure>
+        </div>
+      </section>
+    </div>
+
+    <!-- DYNAMIC VIEWS: product, checkout, confirmed -->
+    <div id="view-dyn" data-view="dyn" hidden></div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div>
+        <img class="footer__logo" src="img/logo.png" alt="Terrac Studio" width="891" height="309" loading="lazy">
+        <p class="footer__line">Design <span class="sep">/</span> Product <span class="sep">/</span> Experience</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#/" data-route="/" data-scroll="shop">Shop</a>
+        <a href="#/" data-route="/" data-scroll="details">Details</a>
+        <a href="#/" data-route="/" data-scroll="lookbook">Lookbook</a>
+        <a href="#/checkout" data-route="/checkout">Checkout</a>
+      </nav>
+    </div>
+    <p class="footer__note">Hackathon concept, Apparel Track. This is a demo store: orders are requests only and nothing is charged. Prices are concept prices.</p>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer__head">
+      <h2 id="drawerTitle">Your cart</h2>
+      <button class="icon-btn" id="drawerClose" aria-label="Close cart">✕</button>
+    </div>
+    <div class="drawer__body" id="drawerBody"></div>
+    <div class="drawer__foot" id="drawerFoot"></div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
