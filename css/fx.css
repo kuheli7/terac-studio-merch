@@ -222,5 +222,5 @@
 @media (max-width: 560px) {
   .filters { gap: 6px; }
   .filter { padding: 7px 13px; font-size: 14px; }
-  .hot span { display: none; }
+  .hot span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; padding: 0; }
 }

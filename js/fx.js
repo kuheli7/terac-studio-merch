@@ -17,7 +17,7 @@
   /* ---------- film hero ---------- */
   var film = $("#film"), head = $(".film__head"), video = $("#filmVideo"), filmSeen = false;
   function measureFilm() {
-    if (!film || !head) return;
+    if (!film || !head || film.offsetParent === null) return;
     film.style.setProperty("--ft", Math.round(head.offsetTop + head.offsetHeight + 22) + "px");
   }
   function playVideo() {
@@ -34,7 +34,7 @@
   var series = $("#series"), track = $(".series__track"), bar = $(".series__bar i");
   var reelOn = false;
   function sizeReel() {
-    if (!series || !track) return;
+    if (!series || !track || series.offsetParent === null) return;
     reelOn = wide.matches && !still;
     series.classList.toggle("is-reel", reelOn);
     if (reelOn) {
@@ -66,7 +66,8 @@
   function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
   window.addEventListener("scroll", onScroll, { passive: true });
   window.addEventListener("resize", function () { measureFilm(); sizeReel(); onScroll(); });
-  window.addEventListener("hashchange", function () { setTimeout(function () { measureFilm(); sizeReel(); onScroll(); }, 60); });
+  /* app.js's router runs first and shows the home view, so sizes are right before it scrolls to a section */
+  window.addEventListener("hashchange", function () { measureFilm(); sizeReel(); update(); });
   window.addEventListener("load", function () { measureFilm(); sizeReel(); onScroll(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { measureFilm(); onScroll(); });
 
