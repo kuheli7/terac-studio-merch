@@ -127,7 +127,6 @@
       '<div class="buy"><div class="qty" aria-label="Quantity"><button aria-label="Decrease quantity" data-q="-1">−</button><output id="qtyOut">1</output><button aria-label="Increase quantity" data-q="1">+</button></div>' +
       '<button class="btn btn--blue" id="addBtn">Add to cart <span class="arrow" aria-hidden="true">→</span></button></div>' +
       '<ul class="facts">' + p.facts.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + '</ul>' +
-      (window.TeracSizeGuide && window.TeracSizeGuide(p.type) ? '<details class="size-guide"><summary>Size guide <span>flat, in cm</span></summary>' + window.TeracSizeGuide(p.type) + '<p>Between sizes? Take the larger one for the oversized fit.</p></details>' : '') +
       (window.TeracSpecIds && window.TeracSpecIds.indexOf(p.id) > -1 ? '<a class="pdp__spec" href="#/notes" data-spec="spec-' + p.id + '">See the spec sheet: flats, placements, fabric →</a>' : '') +
       '<p class="pdp__note">Concept store: you place an order request, nothing is charged.</p></div></div>' +
       '<section class="more"><p class="label">More from Drop 001</p><h2>Keep looking.</h2><div class="grid">' + others + '</div></section></div>';
