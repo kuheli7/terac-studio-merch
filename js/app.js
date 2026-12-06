@@ -60,7 +60,7 @@
 
   var filter = "all";
   function renderGrid() {
-    var list = PRODUCTS.filter(function (p) { return filter === "all" || p.type === filter; });
+    var list = PRODUCTS.filter(function (p) { return filter === "all" || p.group === filter; });
     var html = "", last = "";
     list.forEach(function (p) {
       if (filter === "all" && p.group !== last) { html += '<p class="group-label">' + esc(p.group) + '</p>'; last = p.group; }
@@ -76,7 +76,6 @@
       renderGrid();
     });
   });
-  $("#heroPrice").textContent = fmt(byId("arc-hoodie").price);
 
   /* ---------- reveal on scroll ---------- */
   var io = "IntersectionObserver" in window ? new IntersectionObserver(function (es) {
@@ -90,7 +89,7 @@
   var home = $("#view-home"), dyn = $("#view-dyn");
   function show(name) { home.hidden = name !== "home"; dyn.hidden = name === "home"; }
 
-  var TYPE_LABEL = { tee: "T-shirt", hoodie: "Hoodie", accessory: "Accessory" };
+  var TYPE_LABEL = { tee: "T-shirt", hoodie: "Hoodie", crew: "Sweatshirt", pants: "Trousers", accessory: "Accessory" };
   function productView(p) {
     var imgs = p.images.map(function (im, i) {
       return imgTag(im, p.name + ", " + im.label.toLowerCase() + " view", ' class="' + (i === 0 ? "is-on" : "") + '" width="1100" height="1100" ' + (i === 0 ? 'fetchpriority="high"' : ""));
@@ -105,7 +104,7 @@
     var others = same.concat(rest).slice(0, 3).map(cardHTML).join("");
     return '<div class="page"><a class="back" href="#/" data-route="/" data-scroll="shop">← All products</a>' +
       '<div class="pdp" id="pdp"><div class="gallery"><div class="gallery__main">' + imgs + '</div>' + tabs + '</div>' +
-      '<div class="pdp__info"><p class="label">' + TYPE_LABEL[p.type] + ' <span class="sep">/</span> Drop 001</p>' +
+      '<div class="pdp__info"><p class="label">' + TYPE_LABEL[p.type] + ' <span class="sep">/</span> ' + esc(p.group) + '</p>' +
       '<h1 class="pdp__title">' + esc(p.name) + '</h1><p class="pdp__price">' + fmt(p.price) + '</p>' +
       '<p class="pdp__blurb">' + esc(p.blurb) + '</p>' +
       '<p class="pdp__colour"><span class="swatch" style="--sw:' + p.swatch + '" aria-hidden="true"></span>Colour: ' + esc(p.colour) + '</p>' +
@@ -235,6 +234,7 @@
   document.addEventListener("click", function (e) {
     var a = e.target.closest("a[data-route]"); if (!a) return;
     var target = a.dataset.scroll;
+    if (a.dataset.pick) { var fb = $('.filter[data-filter="' + a.dataset.pick + '"]'); if (fb) fb.click(); }
     if (target) {
       e.preventDefault();
       if (!home.hidden) { document.getElementById(target).scrollIntoView({ behavior: "smooth" }); closeDrawer(true); }
@@ -291,6 +291,7 @@
     }
   });
 
+  window.TeracReveal = observeReveals;
   /* ---------- init ---------- */
   renderCartCount(); renderGrid(); observeReveals(); route();
 })();

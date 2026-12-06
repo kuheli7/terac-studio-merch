@@ -3,9 +3,21 @@ window.SIZES = ["S", "M", "L", "XL", "XXL"];
 window.ONE = ["One size"];
 
 window.PRODUCTS = [
-  /* ---------- Apparel ---------- */
+  /* ---------- Core ---------- */
   {
-    id: "arc-hoodie", name: "Arc Hoodie", type: "hoodie", group: "Apparel", price: 3299,
+    id: "studio-hoodie", name: "Studio Hoodie", type: "hoodie", group: "Core", price: 3499,
+    colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Campaign piece",
+    images: [
+      { label: "On body", src: "img/studio-model.webp", pos: "50% 28%" },
+      { label: "Embroidery", src: "img/studio-emb.webp" },
+      { label: "Neck label", src: "img/studio-label.webp" },
+      { label: "Cuff", src: "img/studio-cuff.webp" }
+    ],
+    blurb: "The campaign hoodie. Shell mark and Terac Studios lockup embroidered on the chest, fine blue arcs sweeping down to the pocket, a woven neck label and a blue tag at the cuff.",
+    facts: ["Oversized fit", "Embroidered chest mark", "Woven neck label", "Blue cuff tag"]
+  },
+  {
+    id: "arc-hoodie", name: "Arc Hoodie", type: "hoodie", group: "Core", price: 3299,
     colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Sleeve print",
     images: [
       { label: "Front", src: "img/arc-hoodie.webp" },
@@ -15,14 +27,14 @@ window.PRODUCTS = [
     facts: ["Oversized fit", "Kangaroo pocket", "Blue woven hem tag", "Embroidered chest mark"]
   },
   {
-    id: "wave-hoodie", name: "Wave Hoodie", type: "hoodie", group: "Apparel", price: 2999,
+    id: "wave-hoodie", name: "Wave Hoodie", type: "hoodie", group: "Core", price: 2999,
     colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Front print",
     images: [{ label: "Front", src: "img/wave-hoodie.webp" }],
     blurb: "The lighter-touch hoodie. A small chest mark and a single blue arc that bends through the pocket, with a blue hem tag.",
     facts: ["Oversized fit", "Kangaroo pocket", "Blue woven hem tag", "Black-tipped drawcords"]
   },
   {
-    id: "arc-tee", name: "Arc Tee", type: "tee", group: "Apparel", price: 1599,
+    id: "arc-tee", name: "Arc Tee", type: "tee", group: "Core", price: 1599,
     colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Front print",
     images: [
       { label: "Front", src: "img/arc-tee.webp" },
@@ -32,11 +44,83 @@ window.PRODUCTS = [
     facts: ["Oversized fit", "Premium cotton", "Woven neck label", "Blue sleeve tag"]
   },
   {
-    id: "orbit-tee", name: "Orbit Tee", type: "tee", group: "Apparel", price: 1499,
+    id: "orbit-tee", name: "Orbit Tee", type: "tee", group: "Core", price: 1499,
     colour: "Black", swatch: "#111111", sizes: SIZES, tag: "Front print",
     images: [{ label: "Front", src: "img/orbit-tee.webp" }],
     blurb: "Black tee with a dense field of blue contour lines rising from the hem. White chest mark, blue lining at the neck, blue sleeve tag.",
     facts: ["Oversized fit", "Premium cotton", "Blue neck lining", "Blue sleeve tag"]
+  },
+  {
+    id: "blue-hoodie", name: "Blue Wordmark Hoodie", type: "hoodie", group: "Core", price: 3299,
+    colour: "Terac Blue", swatch: "#0a06f7", sizes: SIZES, tag: "Embroidered",
+    images: [
+      { label: "On body", src: "img/blue-scene.webp", pos: "57% 45%" },
+      { label: "Wordmark", src: "img/blue-print.webp" },
+      { label: "Drawcord", src: "img/blue-aglet.webp" },
+      { label: "Hem tag", src: "img/blue-label.webp" }
+    ],
+    blurb: "A full Terac Blue hoodie. The wordmark is embroidered in white across the chest, with matching blue drawcords, metal aglets and a woven shell tag at the hem.",
+    facts: ["Embroidered wordmark", "Blue drawcords, metal aglets", "Woven hem tag", "Oversized fit"]
+  },
+  {
+    id: "wordmark-tee", name: "Wordmark Tee", type: "tee", group: "Core", price: 1399,
+    colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Front print",
+    images: [{ label: "On body", src: "img/ess-scene.webp", pos: "50% 35%" }],
+    blurb: "Oversized cream tee with TERAC printed small on the chest, a blue dash beside it and a blue shell tag on the sleeve.",
+    facts: ["Oversized fit", "Chest print", "Blue sleeve tag"]
+  },
+
+  /* ---------- Black Series ---------- */
+  {
+    id: "series-hoodie", name: "Series Hoodie", type: "hoodie", group: "Black Series", price: 3499,
+    colour: "Black", swatch: "#111111", sizes: SIZES, tag: "Black Series",
+    images: [
+      { label: "On body", src: "img/bs-hoodie.webp" },
+      { label: "Full look", src: "img/bs-hoodie-full.webp", pos: "50% 30%" },
+      { label: "Sleeve", src: "img/bs-portrait-2.webp", pos: "30% 60%" }
+    ],
+    blurb: "Black oversized hoodie. The parallelogram mark and Terac Studio in white at the chest, a line-drawn frame and one block of Terac Blue across the front, Research / Build / Experiment down the sleeve.",
+    facts: ["Oversized fit", "Kangaroo pocket", "Sleeve print", "Metal-tipped drawcords"]
+  },
+  {
+    id: "series-tee", name: "Series Tee", type: "tee", group: "Black Series", price: 1699,
+    colour: "White", swatch: "#ffffff", sizes: SIZES, tag: "Black Series",
+    images: [
+      { label: "On body", src: "img/bs-tee.webp" },
+      { label: "Full look", src: "img/bs-tee-full.webp", pos: "50% 30%" }
+    ],
+    blurb: "The same frame print on a white heavyweight tee: black lines, one blue block at the hem and the three words on the sleeve.",
+    facts: ["Boxy fit", "Heavyweight cotton", "Sleeve print"]
+  },
+  {
+    id: "series-crew", name: "Series Crew", type: "crew", group: "Black Series", price: 2799,
+    colour: "Washed black", swatch: "#2a2a2c", sizes: SIZES, tag: "Black Series",
+    images: [
+      { label: "On body", src: "img/bs-crew.webp" },
+      { label: "Full look", src: "img/bs-crew-full.webp", pos: "50% 30%" }
+    ],
+    blurb: "A washed black crewneck sweatshirt with the frame print, a blue mark at the chest and ribbed cuffs and hem.",
+    facts: ["Relaxed fit", "Ribbed cuffs and hem", "Sleeve print"]
+  },
+  {
+    id: "cargo-pants", name: "Cargo Pants", type: "pants", group: "Black Series", price: 2999,
+    colour: "Black", swatch: "#111111", sizes: SIZES, tag: "Black Series",
+    images: [
+      { label: "On body", src: "img/bs-cargo.webp" },
+      { label: "Full look", src: "img/bs-hoodie-full.webp", pos: "50% 75%" }
+    ],
+    blurb: "Relaxed black cargo trousers with deep flap pockets and a small blue parallelogram mark on the side pocket.",
+    facts: ["Relaxed straight leg", "Flap cargo pockets", "Blue pocket mark"]
+  },
+  {
+    id: "series-cap", name: "Series Cap", type: "accessory", group: "Black Series", price: 999,
+    colour: "Black", swatch: "#111111", sizes: ONE, tag: "Embroidered",
+    images: [
+      { label: "On head", src: "img/bs-cap.webp", pos: "50% 20%" },
+      { label: "With hoodie", src: "img/bs-portrait-1.webp", pos: "50% 20%" }
+    ],
+    blurb: "Black six-panel cap with the parallelogram mark embroidered in Terac Blue on the front.",
+    facts: ["One size, adjustable", "Embroidered mark"]
   },
 
   /* ---------- Accessories ---------- */
