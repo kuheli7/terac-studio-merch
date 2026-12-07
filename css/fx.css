@@ -341,3 +341,23 @@
 .notes__small { margin-top: 18px; font-size: 13.5px; color: var(--muted); max-width: 50em; }
 @media (max-width: 960px) { .boards { grid-template-columns: 1fr; } }
 @media print { #notes-system { break-before: page; } .boards { grid-template-columns: 1fr 1fr 1fr; } }
+
+/* ---------- cart drawer: floating panel that sizes to its content, so the checkout button
+   never sits on the bottom edge of the window (where a taskbar can cover it) ---------- */
+@media (min-width: 561px) {
+  .drawer {
+    top: 12px; right: 12px; bottom: auto;
+    width: min(420px, calc(100% - 24px));
+    max-height: calc(100vh - 96px); max-height: calc(100dvh - 96px);
+    border-radius: 26px; border: 1px solid rgba(17, 17, 17, .08);
+    box-shadow: 0 24px 60px -20px rgba(17, 17, 17, .35);
+    transform: translateX(calc(100% + 24px));
+    overflow: hidden;
+  }
+  .drawer.is-open { transform: none; }
+  .drawer__body { flex: 0 1 auto; min-height: 0; }
+}
+@media (max-width: 560px) {
+  .drawer { height: 100dvh; bottom: auto; }
+  .drawer__foot { padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+}
