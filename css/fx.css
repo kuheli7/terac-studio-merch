@@ -385,3 +385,9 @@
 .note-link { margin-top: 12px; padding: 9px 16px; border: 1.5px solid var(--blue); border-radius: 999px; text-decoration: none; transition: background .2s, color .2s; }
 .note-link:hover { background: var(--blue); color: #fff; text-decoration: none; }
 .note-link { white-space: nowrap; }
+
+/* Process as full-width cards */
+.rules.steps { padding-left: 0; max-width: none; font-size: inherit; gap: 18px; }
+.notes__ai { max-width: none; }
+/* Design notes: use the full width for intro and lead text */
+.notes .cat-head__line, .notes .notes__lead--wide, .notes .notes__small, .notes .notes__lead { max-width: none; }
