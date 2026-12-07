@@ -263,22 +263,6 @@ window.PRODUCTS = [
     facts: ["Woven lanyard", "Metal swivel clip", "Printed badge card"]
   },
   {
-    id: "sticker-sheet", cat: "stickers", name: "Sticker Sheet", type: "accessory", group: "Accessories", price: 249,
-    colour: "Multi", swatch: "linear-gradient(135deg,#0a06f7 50%,#f7f6f2 50%)", sizes: ONE, tag: "Die-cut",
-    images: [{ label: "Sheet", src: "img/stickers.webp" }],
-    who: "a first laptop sticker set, one of each mark.",
-    blurb: "A sheet of die-cut stickers: the mark, the lockup, the tagline and a dot grid.",
-    facts: ["Die-cut stickers", "One sheet"]
-  },
-  {
-    id: "big-sticker-sheet", cat: "stickers", name: "Big Sticker Sheet", type: "accessory", group: "Accessories", price: 399,
-    colour: "Multi", swatch: "linear-gradient(135deg,#0a06f7 50%,#f7f6f2 50%)", sizes: ONE, tag: "19 stickers",
-    images: [{ label: "Sheet", src: "img/stk-sheet-full.webp" }],
-    who: "laptop lids and water bottles at every event: the cheapest way to spread the brand.",
-    blurb: "Every sticker in one sheet: the lockup, the shell mark, Get paid for your expertise, Design Hackathon chips, status pills and a few arrows.",
-    facts: ["19 die-cut stickers", "Matte vinyl", "One sheet"]
-  },
-  {
     id: "official-sticker-sheet", cat: "stickers", name: "Official Sticker Sheet", type: "accessory", group: "Accessories", price: 349,
     colour: "Multi", swatch: "linear-gradient(135deg,#0a06f7 50%,#f7f6f2 50%)", sizes: ONE, tag: "Sheet 01",
     images: [{ label: "Sheet", src: "img/stk-official.webp" }, { label: "Close-up", src: "img/stk-official-close.webp" }],
@@ -325,14 +309,6 @@ window.PRODUCTS = [
     who: "the full lockup on a laptop lid.",
     blurb: "The Terac Studios lockup, blue mark and black type, cut out with a white border.",
     facts: ["Contour cut", "Matte vinyl", "9 cm wide"]
-  },
-  {
-    id: "hackathon-sticker", cat: "stickers", name: "Design Hackathon Sticker", type: "accessory", group: "Accessories", price: 99,
-    colour: "Blue", swatch: "#0a06f7", sizes: ONE, tag: "Die-cut",
-    images: [{ label: "Sticker", src: "img/stk-hackathon.webp" }],
-    who: "remembering Studios 01.",
-    blurb: "A Terac Blue pill that says Design Hackathon. For the people who were there.",
-    facts: ["Pill shape", "Matte vinyl", "8 cm wide"]
   },
   {
     id: "creative-sticker-pack", cat: "stickers", name: "Creative Sticker Pack", type: "accessory", group: "Accessories", price: 399,
@@ -538,8 +514,8 @@ window.CATS = [
     order: ["studio-hoodie", "series-hoodie", "arc-hoodie", "contour-hoodie", "blue-hoodie", "arc-crew", "wave-hoodie", "series-crew"] },
   { id: "dresses", name: "Dresses", line: "Wear quiet. Black dresses and cream concept pieces, each with one line of Terac Blue.", img: "img/dress-long-front.webp", pos: "50% 22%",
     order: ["wave-mini-dress", "shirt-dress", "arc-maxi-dress", "tee-dress", "panel-shirt-dress", "cream-long-dress"] },
-  { id: "stickers", name: "Stickers", line: "Playful. Die-cut stickers one at a time, or a whole sheet.", img: "img/stickers.webp", pos: "50% 50%",
-    order: ["official-sticker-sheet", "logo-sticker", "geometric-sticker-sheet", "mark-sticker", "big-sticker-sheet", "paid-sticker", "sticker-sheet", "hackathon-sticker", "illustration-sticker-sheet", "tabs-sticker", "creative-sticker-pack", "goblin-sticker", "chaos-sticker", "astronaut-sticker", "cafe-sticker", "chai-sticker", "keepbuilding-sticker", "swag-sticker"] },
+  { id: "stickers", name: "Stickers", line: "Playful. Die-cut stickers one at a time, or a whole sheet.", img: "img/stk-illustration.webp", pos: "50% 50%",
+    order: ["official-sticker-sheet", "logo-sticker", "geometric-sticker-sheet", "mark-sticker", "illustration-sticker-sheet", "paid-sticker", "tabs-sticker", "creative-sticker-pack", "goblin-sticker", "chaos-sticker", "astronaut-sticker", "cafe-sticker", "chai-sticker", "keepbuilding-sticker", "swag-sticker"] },
   { id: "accessories", name: "Accessories", line: "Carry loud. Six graphic totes, caps, bags, a scarf, a cup and things for your keys.", img: "img/cap-five.webp", pos: "60% 50%",
     order: ["series-cap", "tote-iterate", "silk-scarf", "travel-cup", "tote-cobalt", "tech-organizer", "five-panel-cap", "tote-wave", "laptop-bag", "water-bottle", "tote-orbit", "sling-bag", "black-sleeve", "tote-block", "blue-brim-cap", "laptop-sleeve", "canvas-tote", "keychain", "tote-arc-stack", "hardcover-notebook", "lanyard-badge"] }
 ];
