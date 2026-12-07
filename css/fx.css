@@ -376,3 +376,12 @@
   .spec__photo img { aspect-ratio: 4 / 3; }
 }
 @media print { .range { display: none; } .spec__photo img { max-height: 70mm; object-fit: contain; } }
+
+/* Design notes: visible on desktop too */
+@media (min-width: 961px) {
+  .pill-nav .nav__extra { display: inline-flex; align-items: center; gap: 6px; color: var(--blue); padding-left: 14px; border-left: 1px solid rgba(17,17,17,.14); }
+  .pill-nav .nav__extra::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--blue); }
+}
+.note-link { margin-top: 12px; padding: 9px 16px; border: 1.5px solid var(--blue); border-radius: 999px; text-decoration: none; transition: background .2s, color .2s; }
+.note-link:hover { background: var(--blue); color: #fff; text-decoration: none; }
+.note-link { white-space: nowrap; }
