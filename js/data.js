@@ -335,6 +335,30 @@ window.PRODUCTS = [
     facts: ["Pill shape", "Matte vinyl", "8 cm wide"]
   },
   {
+    id: "creative-sticker-pack", cat: "stickers", name: "Creative Sticker Pack", type: "accessory", group: "Accessories", price: 399,
+    colour: "Multi", swatch: "linear-gradient(135deg,#0a06f7 50%,#ffffff 50%)", sizes: ONE, tag: "20 stickers",
+    images: [{ label: "Pack", src: "img/stk-creative.webp" }, { label: "Close-up", src: "img/stk-creative-close.webp" }],
+    who: "builders who want the brand everywhere: laptop, bottle, notebook, phone.",
+    blurb: "Twenty loose die-cut stickers: the lockup, Build Create Ship, an astronaut on a laptop, Dream Build Repeat, Ideas into Impact, a rocket, a smiling planet, Keep Building! and Innovate Together.",
+    facts: ["20 die-cut stickers", "Matte vinyl, white border", "Loose pack, no sheet"]
+  },
+  {
+    id: "astronaut-sticker", cat: "stickers", name: "Astronaut Sticker", type: "accessory", group: "Accessories", price: 129,
+    colour: "Blue and white", swatch: "linear-gradient(135deg,#0a06f7 50%,#ffffff 50%)", sizes: ONE, tag: "From the Creative Pack",
+    images: [{ label: "Sticker", src: "img/stk-astronaut.webp" }],
+    who: "anyone working somewhere far from the office.",
+    blurb: "An astronaut sitting cross-legged with a laptop that carries the shell mark, with two blue sparkles.",
+    facts: ["Die-cut, 7 cm tall", "Matte vinyl, white border", "Also in the Creative Sticker Pack"]
+  },
+  {
+    id: "keepbuilding-sticker", cat: "stickers", name: "Keep Building Sticker", type: "accessory", group: "Accessories", price: 129,
+    colour: "Blue and white", swatch: "linear-gradient(135deg,#0a06f7 50%,#ffffff 50%)", sizes: ONE, tag: "From the Creative Pack",
+    images: [{ label: "Sticker", src: "img/stk-keepbuilding.webp" }],
+    who: "the last hour of a hackathon.",
+    blurb: "Keep Building! in a speech bubble with a blue underline and three burst lines.",
+    facts: ["Die-cut, 8 cm wide", "Matte vinyl, white border", "Also in the Creative Sticker Pack"]
+  },
+  {
     id: "tabs-sticker", cat: "stickers", name: "Too Many Tabs Sticker", type: "accessory", group: "Accessories", price: 129,
     colour: "Blue and white", swatch: "linear-gradient(135deg,#0a06f7 50%,#ffffff 50%)", sizes: ONE, tag: "From Sheet 01",
     images: [{ label: "Sticker", src: "img/stk-tabs.webp" }],
@@ -515,7 +539,7 @@ window.CATS = [
   { id: "dresses", name: "Dresses", line: "Wear quiet. Black dresses and cream concept pieces, each with one line of Terac Blue.", img: "img/dress-long-front.webp", pos: "50% 22%",
     order: ["wave-mini-dress", "shirt-dress", "arc-maxi-dress", "tee-dress", "panel-shirt-dress", "cream-long-dress"] },
   { id: "stickers", name: "Stickers", line: "Playful. Die-cut stickers one at a time, or a whole sheet.", img: "img/stickers.webp", pos: "50% 50%",
-    order: ["official-sticker-sheet", "logo-sticker", "geometric-sticker-sheet", "mark-sticker", "big-sticker-sheet", "paid-sticker", "sticker-sheet", "hackathon-sticker", "illustration-sticker-sheet", "tabs-sticker", "goblin-sticker", "chaos-sticker", "cafe-sticker", "chai-sticker", "swag-sticker"] },
+    order: ["official-sticker-sheet", "logo-sticker", "geometric-sticker-sheet", "mark-sticker", "big-sticker-sheet", "paid-sticker", "sticker-sheet", "hackathon-sticker", "illustration-sticker-sheet", "tabs-sticker", "creative-sticker-pack", "goblin-sticker", "chaos-sticker", "astronaut-sticker", "cafe-sticker", "chai-sticker", "keepbuilding-sticker", "swag-sticker"] },
   { id: "accessories", name: "Accessories", line: "Carry loud. Six graphic totes, caps, bags, a scarf, a cup and things for your keys.", img: "img/cap-five.webp", pos: "60% 50%",
     order: ["series-cap", "tote-iterate", "silk-scarf", "travel-cup", "tote-cobalt", "tech-organizer", "five-panel-cap", "tote-wave", "laptop-bag", "water-bottle", "tote-orbit", "sling-bag", "black-sleeve", "tote-block", "blue-brim-cap", "laptop-sleeve", "canvas-tote", "keychain", "tote-arc-stack", "hardcover-notebook", "lanyard-badge"] }
 ];
