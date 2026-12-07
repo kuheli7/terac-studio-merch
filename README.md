@@ -2,6 +2,15 @@
 
 Hackathon build for the Apparel Track. A campaign-style shop with 63 pieces in five sections, including a Black Series line.
 
+**Live:** [terac-studio-merch.vercel.app](https://terac-studio-merch.vercel.app)
+
+![Home: "Wear your expertise." with the campaign film below](docs/screenshots/hero.webp)
+
+| | |
+|---|---|
+| ![Hoodies & Jackets section: a large heading, section filters and the first product cards](docs/screenshots/section.webp)<br>**A section page** | ![Studio Hoodie product page: photo with close-up tabs, price, sizes and Add to cart](docs/screenshots/product.webp)<br>**A product page** |
+| ![Design notes: spec sheets for the Studio Hoodie and Curious Chore Jacket with render, front and back flats](docs/screenshots/notes.webp)<br>**Design notes: spec sheets** | |
+
 **Flow:** product grid, product page (views, size, quantity), cart drawer, order request, confirmation.
 
 - Plain HTML, CSS and JavaScript. No build step, no backend.
@@ -27,7 +36,7 @@ Open http://localhost:8731. Opening `index.html` directly also works.
 
 ## Deploy
 
-GitHub Pages, branch `main`, root folder. Paths are relative and routes use `#/`.
+Vercel (the live link above) and GitHub Pages, both from branch `main`, root folder. Paths are relative and routes use `#/`.
 
 ## History
 
