@@ -71,12 +71,6 @@
     }
   ];
 
-  var BOARDS = [
-    ["a01", "Terac Drop 01", "Opinions are legal tender."],
-    ["a03", "Sticker pack", "Banknotes, seals, stamps."],
-    ["a04", "Tote and cap", "Ask me anything. It depends."]
-  ];
-
   var RULES = [
     ["Wear quiet, carry loud", "Clothes stay quiet: the lockup at the left chest, the mark at the back neck, one line of Terac Blue at the hem. Totes and stickers carry the volume: big type and big blocks of blue."],
     ["One mark, everywhere", "The shell mark is on every piece and is never redrawn. At least 1.8 cm, with clear space of half its width. On the illustrated stickers it gets a face but keeps its shape."],
@@ -85,7 +79,7 @@
   ];
 
   var COLOURS = [
-    ["Terac Blue", "#0A06F7", "Pantone 072 C, same as the A01, A03 and A04 boards; confirm on a strike-off", BLUE],
+    ["Terac Blue", "#0A06F7", "Pantone 072 C; confirm on a strike-off", BLUE],
     ["Ink", "#111111", "Pantone Black 6 C", INK],
     ["Cream", "#F7F6F2", "Natural / ecru base fabric", CREAM]
   ];
@@ -122,10 +116,8 @@
       '<nav class="chips" aria-label="On this page"><a class="chip-link" href="#/notes" data-jump="notes-concept">The concept</a><a class="chip-link" href="#/notes" data-jump="notes-system">The system</a><a class="chip-link" href="#/notes" data-jump="notes-specs">Spec sheets</a><a class="chip-link" href="#/notes" data-jump="notes-process">Process</a></nav></header>' +
 
       '<section class="notes__block" id="notes-concept"><h2>The concept</h2>' +
-      '<p class="notes__lead notes__lead--wide">Terac pays people for what they know, so the event boards treat opinions as currency: <b>Opinions are legal tender.</b> The tote, cap and stickers are printed like banknotes, with guilloche lace, a serial number and a $150/HR note. From across a room it is plain merch; up close it is money. This shop takes that idea to a full drop, <b>Wear your expertise</b>: what you know is worth wearing.</p>' +
-      '<div class="boards">' + BOARDS.map(function (b) { return '<figure class="board reveal"><img src="img/board-' + b[0] + '.webp" alt="' + b[0].toUpperCase() + ' board: ' + b[2] + '" width="1440" height="810" loading="lazy"><figcaption><b>' + b[0].toUpperCase() + ' ' + b[1] + '</b> ' + b[2] + '</figcaption></figure>'; }).join("") + '</div>' +
-      '<p class="notes__small">These three boards were made at Terac Studios 01 for the cards A01, A03 and A04. The shop grew out of them after the event.</p>' +
-      '<h3 class="notes__sub">The range now</h3><p class="notes__small">One piece from each section of the current drop: 63 pieces in all.</p><div class="range">' + range + '</div></section>' +
+      '<p class="notes__lead notes__lead--wide">Terac pays people for what they know, so the drop is built around one line: <b>Wear your expertise.</b> The clothes stay quiet: cream, black and navy, one Terac mark and one line of blue. The totes and stickers carry the noise: big type, bold blue and studio jokes like <i>Paid studies only</i> and <i>Powered by chai</i>. Quiet enough to wear every day, loud enough to start a conversation.</p>' +
+      '<p class="notes__small">One piece from each section of the drop: 63 pieces in all.</p><div class="range">' + range + '</div></section>' +
       '<section class="notes__block" id="notes-system"><h2>The system</h2><ol class="rules">' + rules + '</ol>' +
       '<h3 class="notes__sub">Colour</h3><ul class="swatch-list">' + colours + '</ul>' +
       '<h3 class="notes__sub">Type</h3><p class="notes__type"><span class="t-display">Sofia Sans Extra Condensed</span> for headlines, <span class="t-text">Geist</span> for text, <span class="t-mono">Geist Mono</span> for labels and tags.</p></section>' +

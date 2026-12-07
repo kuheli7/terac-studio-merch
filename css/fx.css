@@ -331,16 +331,11 @@
   .pill-nav.nav-open .menu-btn { background: var(--ink); color: #fff; border-color: var(--ink); }
 }
 
-/* ---------- concept boards ---------- */
+/* ---------- concept ---------- */
 .notes__lead--wide { max-width: 50em; font-size: 17px; margin-top: -8px; }
-.boards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 26px; }
-.board { margin: 0; }
-.board img { width: 100%; height: auto; display: block; border-radius: 18px; border: 1px solid var(--line); background: #f7f6f2; }
-.board figcaption { margin-top: 10px; font-family: var(--sans); font-size: 14.5px; letter-spacing: 0; text-transform: none; color: #2c2c33; }
-.board figcaption b { display: block; font-family: var(--mono); font-weight: 500; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); margin-bottom: 2px; }
 .notes__small { margin-top: 18px; font-size: 13.5px; color: var(--muted); max-width: 50em; }
-@media (max-width: 960px) { .boards { grid-template-columns: 1fr; } }
-@media print { #notes-system { break-before: page; } .boards { grid-template-columns: 1fr 1fr 1fr; } }
+
+@media print { #notes-system { break-before: page; } }
 
 /* ---------- cart drawer: floating panel that sizes to its content, so the checkout button
    never sits on the bottom edge of the window (where a taskbar can cover it) ---------- */
