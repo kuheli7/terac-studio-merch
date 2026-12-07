@@ -20,6 +20,7 @@
   var TEE = 'M58 22 L80 14 Q100 30 120 14 L142 22 L180 46 L166 74 L148 64 L148 202 L52 202 L52 64 L34 74 L20 46 Z';
   var HOODIE = 'M64 34 L82 24 Q100 34 118 24 L136 34 L168 62 L184 172 L166 176 L148 98 L148 198 L52 198 L52 98 L34 176 L16 172 L32 62 Z';
   var HOOD = 'M82 24 Q78 4 100 2 Q122 4 118 24 Q100 40 82 24 Z';
+  var JACKET = 'M62 30 L84 22 L100 30 L116 22 L138 30 L170 56 L182 186 L164 190 L150 100 L150 200 L50 200 L50 100 L36 190 L18 186 L30 56 Z';
   var DRESS = 'M76 18 L90 12 L100 24 L110 12 L124 18 L152 36 L144 64 L132 58 L130 98 L162 210 L38 210 L70 98 L68 58 L56 64 L48 36 Z';
   var CAP = 'M28 132 Q28 50 100 44 Q172 50 172 132 Z';
 
@@ -31,10 +32,20 @@
       rows: [["Fabric", "Brushed cotton fleece, 400 gsm"], ["Chest", "Shell mark + lockup, satin-stitch embroidery, 9 × 4 cm, 8 cm below the neck seam"], ["Front", "Fine arc lines, screen print in Terac Blue, 30 cm wide, ending at the pocket"], ["Trims", "Woven cream neck label; Terac Blue woven tag on the left cuff"], ["Sizes", "S to XXL, oversized block"]]
     },
     {
-      id: "arc-tee", name: "Arc Tee", sub: "Cream, oversized",
-      front: svg('<path d="' + TEE + '"/><path d="M80 14 Q100 32 120 14" fill="none"/>' + mark(116, 54, 5) + box(108, 46, 26, 14, "10 × 5 cm") + '<path d="M120 202 A52 52 0 0 1 148 158 V202 Z" fill="' + BLUE + '" stroke="none"/>' + box(112, 150, 36, 52, "quarter circle 14 cm", true) + '<rect x="166" y="54" width="6" height="7" fill="' + BLUE + '" stroke="none"/>', "Arc Tee, front flat"),
-      back: svg('<path d="' + TEE + '"/><path d="M80 14 Q100 24 120 14" fill="none"/>' + box(92, 20, 16, 8, "label"), "Arc Tee, back flat"),
-      rows: [["Fabric", "Combed cotton jersey, 240 gsm"], ["Chest", "Mark + Design / Product / Experience, screen print, 10 × 5 cm"], ["Hem", "Fine arcs and a solid Terac Blue quarter circle, 14 cm radius, right hem"], ["Trims", "Woven neck label; blue woven sleeve tag"], ["Sizes", "S to XXL, dropped shoulder"]]
+      id: "chore-jacket", name: "Curious Chore Jacket", sub: "Cream twill, boxy",
+      front: svg('<path d="' + JACKET + '"/><path d="M84 22 L78 40 L97 45 L100 30 L103 45 L122 40 L116 22" />' +
+        '<path d="M100 45 V200" />' + [60, 84, 108, 132, 156, 180].map(function (y) { return '<circle cx="104" cy="' + y + '" r="1.8" fill="' + INK + '" stroke="none"/>'; }).join("") +
+        '<rect x="58" y="72" width="28" height="24"/><path d="M58 80 H86"/><rect x="62" y="74.5" width="20" height="3.5" rx="1.7" fill="' + BLUE + '" stroke="none"/>' +
+        '<rect x="56" y="132" width="34" height="40"/><rect x="112" y="132" width="34" height="40"/><path d="M22 176 L40 180 M178 176 L160 180"/>' +
+        mark(121, 76, 4) + '<text x="127" y="79" fill="' + INK + '" stroke="none" font-size="7" font-family="Geist, sans-serif">Terac</text>' +
+        box(114, 68, 34, 15, "9 × 3 cm") + box(58, 72, 28, 9, "tab 5 × 1 cm"), "Curious Chore Jacket, front flat"),
+      back: svg('<path d="' + JACKET + '"/><path d="M84 22 Q100 34 116 22" fill="none"/><path d="M50 56 Q100 62 150 56" fill="none"/>' +
+        '<text x="64" y="86" fill="' + INK + '" stroke="none" font-size="8.5" font-family="Geist, sans-serif">Professionally</text><text x="64" y="95" fill="' + INK + '" stroke="none" font-size="8.5" font-family="Geist, sans-serif">curious.</text>' +
+        [0, 1, 2].map(function (r) { return [0, 1, 2, 3].map(function (c) { return '<circle cx="' + (122 + c * 5) + '" cy="' + (80 + r * 5) + '" r=".7" fill="' + INK + '" stroke="none"/>'; }).join(""); }).join("") +
+        '<rect x="64" y="100" width="30" height="5" rx="2.5" fill="' + BLUE + '" stroke="none"/>' +
+        '<path d="M66 198 Q72 128 146 116 M80 196 Q110 150 150 150" fill="none" stroke="' + BLUE + '" stroke-width="1.2"/>' +
+        box(60, 76, 84, 32, "text block 24 cm wide") + box(58, 112, 92, 86, "arcs 40 cm wide", true), "Curious Chore Jacket, back flat"),
+      rows: [["Fabric", "Cotton twill, 10 oz, cream"], ["Chest", "Terac lockup, flat embroidery in Terac Blue and ink, 9 × 3 cm, left chest"], ["Pocket", "Studios 01 concept woven tab in Terac Blue, 5 × 1 cm, on the chest pocket"], ["Back", "Professionally curious. screen printed in ink, 24 cm wide, with a dot grid and a blue pill; two fine blue arcs, 40 cm wide, across the lower back"], ["Trims", "Six tonal buttons, three patch pockets, woven Terac neck label"], ["Sizes", "S to XXL, boxy fit"]]
     },
     {
       id: "panel-shirt-dress", name: "Panel Shirt Dress", sub: "Black, full length",
