@@ -335,6 +335,54 @@ window.PRODUCTS = [
     facts: ["Pill shape", "Matte vinyl", "8 cm wide"]
   },
   {
+    id: "tabs-sticker", cat: "stickers", name: "Too Many Tabs Sticker", type: "accessory", group: "Accessories", price: 129,
+    colour: "Blue and white", swatch: "linear-gradient(135deg,#0a06f7 50%,#ffffff 50%)", sizes: ONE, tag: "From Sheet 01",
+    images: [{ label: "Sticker", src: "img/stk-tabs.webp" }],
+    who: "anyone with forty tabs open right now.",
+    blurb: "A stack of browser windows, the front one in Terac Blue, with a cursor clicking on Too many tabs.",
+    facts: ["Die-cut, 8 cm wide", "Matte vinyl, white border", "Also on Sticker Sheet 01"]
+  },
+  {
+    id: "chaos-sticker", cat: "stickers", name: "Orbital Chaos Sticker", type: "accessory", group: "Accessories", price: 129,
+    colour: "Blue and white", swatch: "linear-gradient(135deg,#0a06f7 50%,#ffffff 50%)", sizes: ONE, tag: "From Sheet 01",
+    images: [{ label: "Sticker", src: "img/stk-chaos.webp" }],
+    who: "the middle of a project, when everything is in motion.",
+    blurb: "Orbital chaos in heavy italics, circled by two blue orbits, a planet dot and two sparkles.",
+    facts: ["Die-cut, 9 cm wide", "Matte vinyl, white border", "Also on Sticker Sheet 01"]
+  },
+  {
+    id: "chai-sticker", cat: "stickers", name: "Powered by Chai Sticker", type: "accessory", group: "Accessories", price: 129,
+    colour: "Blue and white", swatch: "linear-gradient(135deg,#0a06f7 50%,#ffffff 50%)", sizes: ONE, tag: "From Sheet 01",
+    images: [{ label: "Sticker", src: "img/stk-chai.webp" }],
+    who: "the chai break that fixes the design.",
+    blurb: "A steaming mug with the shell mark on it and Powered by chai underneath.",
+    facts: ["Die-cut, 7 cm tall", "Matte vinyl, white border", "Also on Sticker Sheet 01"]
+  },
+  {
+    id: "goblin-sticker", cat: "stickers", name: "Research Goblin Sticker", type: "accessory", group: "Accessories", price: 129,
+    colour: "Blue and white", swatch: "linear-gradient(135deg,#0a06f7 50%,#ffffff 50%)", sizes: ONE, tag: "From Sheet 02",
+    images: [{ label: "Sticker", src: "img/stk-goblin.webp" }],
+    who: "researchers who go three papers deep before lunch.",
+    blurb: "The shell mark as a little character, frowning at a laptop behind a stack of books.",
+    facts: ["Die-cut, 8 cm wide", "Matte vinyl, white border", "Also on Sticker Sheet 02"]
+  },
+  {
+    id: "cafe-sticker", cat: "stickers", name: "Cafe Mode Sticker", type: "accessory", group: "Accessories", price: 129,
+    colour: "Blue and white", swatch: "linear-gradient(135deg,#0a06f7 50%,#ffffff 50%)", sizes: ONE, tag: "From Sheet 02",
+    images: [{ label: "Sticker", src: "img/stk-cafe.webp" }],
+    who: "working from a cafe, sunglasses on.",
+    blurb: "The mark character in sunglasses, lounging on a blue beanbag with a Terac mug.",
+    facts: ["Die-cut, 8 cm wide", "Matte vinyl, white border", "Also on Sticker Sheet 02"]
+  },
+  {
+    id: "swag-sticker", cat: "stickers", name: "No More Generic Swag Sticker", type: "accessory", group: "Accessories", price: 129,
+    colour: "Blue and white", swatch: "linear-gradient(135deg,#0a06f7 50%,#ffffff 50%)", sizes: ONE, tag: "From Sheet 02",
+    images: [{ label: "Sticker", src: "img/stk-swag.webp" }],
+    who: "merch that people actually keep.",
+    blurb: "No more generic swag, in a hand-drawn cloud with sparkles and a blue underline.",
+    facts: ["Die-cut, 9 cm wide", "Matte vinyl, white border", "Also on Sticker Sheet 02"]
+  },
+  {
     id: "travel-cup", cat: "accessories", name: "Travel Cup", type: "accessory", group: "Accessories", price: 699,
     colour: "White", swatch: "#ffffff", sizes: ONE, tag: "Lidded",
     images: [{ label: "Front", src: "img/acc-cup.webp" }],
@@ -467,7 +515,7 @@ window.CATS = [
   { id: "dresses", name: "Dresses", line: "Wear quiet. Black dresses and cream concept pieces, each with one line of Terac Blue.", img: "img/dress-long-front.webp", pos: "50% 22%",
     order: ["wave-mini-dress", "shirt-dress", "arc-maxi-dress", "tee-dress", "panel-shirt-dress", "cream-long-dress"] },
   { id: "stickers", name: "Stickers", line: "Playful. Die-cut stickers one at a time, or a whole sheet.", img: "img/stickers.webp", pos: "50% 50%",
-    order: ["official-sticker-sheet", "logo-sticker", "geometric-sticker-sheet", "mark-sticker", "big-sticker-sheet", "paid-sticker", "sticker-sheet", "hackathon-sticker", "illustration-sticker-sheet"] },
+    order: ["official-sticker-sheet", "logo-sticker", "geometric-sticker-sheet", "mark-sticker", "big-sticker-sheet", "paid-sticker", "sticker-sheet", "hackathon-sticker", "illustration-sticker-sheet", "tabs-sticker", "goblin-sticker", "chaos-sticker", "cafe-sticker", "chai-sticker", "swag-sticker"] },
   { id: "accessories", name: "Accessories", line: "Carry loud. Six graphic totes, caps, bags, a scarf, a cup and things for your keys.", img: "img/cap-five.webp", pos: "60% 50%",
     order: ["series-cap", "tote-iterate", "silk-scarf", "travel-cup", "tote-cobalt", "tech-organizer", "five-panel-cap", "tote-wave", "laptop-bag", "water-bottle", "tote-orbit", "sling-bag", "black-sleeve", "tote-block", "blue-brim-cap", "laptop-sleeve", "canvas-tote", "keychain", "tote-arc-stack", "hardcover-notebook", "lanyard-badge"] }
 ];
