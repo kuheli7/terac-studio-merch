@@ -535,6 +535,56 @@ window.PRODUCTS = [
     facts: ["Mid-weight twill", "Tie waist", "Embroidered chest lockup", "Woven neck label"]
   },
   {
+    id: "curious-tee", cat: "tees", name: "Curious Tee", type: "tee", group: "Black Series", price: 1699,
+    colour: "Black", swatch: "#111111", sizes: SIZES, tag: "Back print",
+    images: [
+      { label: "Front and back", src: "img/tee-curious.webp" }
+    ],
+    who: "people who ask one more question in every review.",
+    blurb: "A black oversized tee. The Terac lockup small at the chest; on the back, Professionally curious. at the shoulders and two thin blue arcs across the lower back.",
+    facts: ["Heavyweight cotton", "Oversized fit", "Printed back", "Matches the Curious Chore Jacket"]
+  },
+  {
+    id: "pocket-tee", cat: "tees", name: "Orbit Pocket Tee", type: "tee", group: "Core", price: 1499,
+    colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Embroidered",
+    images: [
+      { label: "Front", src: "img/tee-pocket.webp" }
+    ],
+    who: "everyday wear: the quietest tee in the drop.",
+    blurb: "A cream heavyweight pocket tee with a dropped shoulder. The shell mark embroidered on the pocket, a thin blue line at each sleeve hem and a blue woven tag on the side seam.",
+    facts: ["Heavyweight cotton", "Chest pocket", "Embroidered mark", "Blue side-seam tag"]
+  },
+  {
+    id: "knit-polo-dress", cat: "dresses", name: "Knit Polo Dress", type: "dress", group: "Black Series", price: 2799,
+    colour: "Black", swatch: "#111111", sizes: ["XS", "S", "M", "L", "XL"], tag: "Black Series",
+    images: [
+      { label: "Front", src: "img/dress-knit-polo.webp" }
+    ],
+    who: "long event days: a dress that feels like a polo shirt.",
+    blurb: "A black ribbed-knit polo dress, knee length with short sleeves and a three-button placket. The shell mark in Terac Blue at the chest and one blue line around the hem.",
+    facts: ["Ribbed knit", "Polo collar", "Embroidered mark", "Blue hem line"]
+  },
+  {
+    id: "arc-midi-dress", cat: "dresses", name: "Arc Midi Dress", type: "dress", group: "Core", price: 3199,
+    colour: "Cream", swatch: "#efe6da", sizes: ["XS", "S", "M", "L", "XL"], tag: "Concept piece",
+    images: [
+      { label: "Front", src: "img/dress-arc-midi.webp" }
+    ],
+    who: "talks and evening events, in cream instead of black.",
+    blurb: "A cream sleeveless midi dress with a fitted waist. The Terac lockup at the chest, and two fine blue arcs sweeping across the skirt from the hip to the hem.",
+    facts: ["Mid-weight cotton", "Fitted waist", "Printed arcs", "Concealed back zip"]
+  },
+  {
+    id: "bomber-jacket", cat: "hoodies", name: "Shell Bomber Jacket", type: "jacket", group: "Core", price: 4299,
+    colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Back print",
+    images: [
+      { label: "Front and back", src: "img/jacket-bomber.webp" }
+    ],
+    who: "the walk to the venue on a cold morning.",
+    blurb: "A cream cotton bomber with black ribbed collar, cuffs and hem. The Terac lockup on the chest; on the back, the shell mark drawn large in blue line art over Terac Studios.",
+    facts: ["Cotton shell", "Ribbed trims", "Metal zip", "Printed back"]
+  },
+  {
     id: "cream-long-dress", cat: "dresses", name: "Cream Long Shirt Dress", type: "dress", group: "Core", price: 3099,
     colour: "Cream", swatch: "#efe6da", sizes: ["XS", "S", "M", "L", "XL"], tag: "Concept piece",
     images: [
@@ -549,11 +599,11 @@ window.PRODUCTS = [
 
 /* Shop sections, in the order they appear on the home page */
 window.CATS = [
-  { id: "tees", name: "T-shirts", line: "Wear quiet. Oversized cotton tees in cream, black and white.", img: "img/arc-tee.webp", pos: "50% 45%" },
-  { id: "hoodies", name: "Hoodies & Jackets", line: "Wear quiet. Heavy fleece hoodies, a zip hoodie, a quarter-zip, two crews and a chore jacket.", img: "img/studio-model.webp", pos: "50% 30%",
-    order: ["studio-hoodie", "zip-hoodie", "chore-jacket", "series-hoodie", "blue-hoodie", "arc-hoodie", "contour-hoodie", "arc-crew", "series-crew", "wave-hoodie", "quarter-zip"] },
+  { id: "tees", name: "T-shirts", order: ["arc-tee", "orbit-tee", "wordmark-tee", "series-tee", "curious-tee", "pocket-tee"], line: "Wear quiet. Oversized cotton tees in cream, black and white.", img: "img/arc-tee.webp", pos: "50% 45%" },
+  { id: "hoodies", name: "Hoodies & Jackets", line: "Wear quiet. Heavy fleece hoodies, a zip hoodie, a quarter-zip, two crews, a chore jacket and a bomber.", img: "img/studio-model.webp", pos: "50% 30%",
+    order: ["studio-hoodie", "zip-hoodie", "chore-jacket", "series-hoodie", "blue-hoodie", "arc-hoodie", "contour-hoodie", "arc-crew", "series-crew", "wave-hoodie", "quarter-zip", "bomber-jacket"] },
   { id: "dresses", name: "Dresses", line: "Wear quiet. Black dresses and cream concept pieces, each with one line of Terac Blue.", img: "img/dress-long-front.webp", pos: "50% 22%",
-    order: ["wave-mini-dress", "shirt-dress", "arc-maxi-dress", "tee-dress", "panel-shirt-dress", "cream-long-dress", "navy-shirt-dress"] },
+    order: ["wave-mini-dress", "shirt-dress", "arc-maxi-dress", "tee-dress", "panel-shirt-dress", "cream-long-dress", "navy-shirt-dress", "arc-midi-dress", "knit-polo-dress"] },
   { id: "stickers", name: "Stickers", line: "Playful. Die-cut stickers one at a time, or a whole sheet.", img: "img/stk-illustration.webp", pos: "50% 50%",
     order: ["official-sticker-sheet", "logo-sticker", "geometric-sticker-sheet", "mark-sticker", "illustration-sticker-sheet", "paid-sticker", "tabs-sticker", "creative-sticker-pack", "goblin-sticker", "chaos-sticker", "astronaut-sticker", "cafe-sticker", "chai-sticker", "keepbuilding-sticker", "swag-sticker"] },
   { id: "accessories", name: "Accessories", line: "Carry loud. Six graphic totes, caps, bags, a scarf, a cup and things for your keys.", img: "img/cap-five.webp", pos: "60% 50%",
