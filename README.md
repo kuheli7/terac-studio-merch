@@ -1,6 +1,6 @@
 # Terac Studio Merchandise: Drop 001
 
-Hackathon build for the Apparel Track. A campaign-style shop with 54 pieces in five sections, including a Black Series line.
+Hackathon build for the Apparel Track. A campaign-style shop with 56 pieces in five sections, including a Black Series line.
 
 **Flow:** product grid, product page (views, size, quantity), cart drawer, order request, confirmation.
 

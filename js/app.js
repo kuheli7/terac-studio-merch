@@ -89,7 +89,7 @@
   var home = $("#view-home"), dyn = $("#view-dyn");
   function show(name) { home.hidden = name !== "home"; dyn.hidden = name === "home"; }
 
-  var TYPE_LABEL = { tee: "T-shirt", hoodie: "Hoodie", crew: "Sweatshirt", dress: "Dress", accessory: "Accessory" };
+  var TYPE_LABEL = { tee: "T-shirt", hoodie: "Hoodie", crew: "Sweatshirt", jacket: "Jacket", dress: "Dress", accessory: "Accessory" };
 
   function categoryView(c) {
     var list = inCat(c.id);

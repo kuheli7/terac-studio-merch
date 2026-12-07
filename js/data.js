@@ -91,6 +91,30 @@ window.PRODUCTS = [
     facts: ["Oversized fit", "Kangaroo pocket", "Sleeve print", "Metal-tipped drawcords"]
   },
   {
+    id: "chore-jacket", cat: "hoodies", name: "Curious Chore Jacket", type: "jacket", group: "Core", price: 3999,
+    colour: "Cream", swatch: "#efe6da", sizes: SIZES, tag: "Back print",
+    images: [
+      { label: "Front", src: "img/jacket-front.webp" },
+      { label: "Back", src: "img/jacket-back.webp" },
+      { label: "Front and back", src: "img/jacket-pair.webp" }
+    ],
+    who: "studio days when a hoodie feels too casual and a blazer too much.",
+    blurb: "A cream cotton-twill chore jacket. The Terac lockup embroidered at the chest, a Studios 01 concept tab on the pocket, and Professionally curious. with fine blue arcs across the back.",
+    facts: ["Cotton twill", "Embroidered chest lockup", "Printed back", "Three patch pockets"]
+  },
+  {
+    id: "zip-hoodie", cat: "hoodies", name: "Arc Zip Hoodie", type: "hoodie", group: "Black Series", price: 3599,
+    colour: "Black", swatch: "#111111", sizes: SIZES, tag: "Black Series",
+    images: [
+      { label: "Front", src: "img/ziphoodie-front.webp" },
+      { label: "Back", src: "img/ziphoodie-back.webp" },
+      { label: "Front and back", src: "img/ziphoodie-pair.webp" }
+    ],
+    who: "layering over anything; zip it open and the arcs still show on the back.",
+    blurb: "Heavy black fleece zip hoodie. The shell mark in Terac Blue at the chest and a blue tick on the cuff; Terac Studios in white with sweeping blue arcs across the back.",
+    facts: ["Heavy fleece", "Metal zip", "Embroidered chest mark", "Printed back"]
+  },
+  {
     id: "series-tee", cat: "tees", name: "Series Tee", type: "tee", group: "Black Series", price: 1699,
     colour: "White", swatch: "#ffffff", sizes: SIZES, tag: "Black Series",
     images: [
@@ -510,8 +534,8 @@ window.PRODUCTS = [
 /* Shop sections, in the order they appear on the home page */
 window.CATS = [
   { id: "tees", name: "T-shirts", line: "Wear quiet. Oversized cotton tees in cream, black and white.", img: "img/arc-tee.webp", pos: "50% 45%" },
-  { id: "hoodies", name: "Hoodies", line: "Wear quiet. Heavy fleece hoodies and two crews, embroidered and printed.", img: "img/studio-model.webp", pos: "50% 30%",
-    order: ["studio-hoodie", "series-hoodie", "arc-hoodie", "contour-hoodie", "blue-hoodie", "arc-crew", "wave-hoodie", "series-crew"] },
+  { id: "hoodies", name: "Hoodies & Jackets", line: "Wear quiet. Heavy fleece hoodies, a zip hoodie, two crews and a chore jacket.", img: "img/studio-model.webp", pos: "50% 30%",
+    order: ["studio-hoodie", "zip-hoodie", "chore-jacket", "series-hoodie", "blue-hoodie", "arc-hoodie", "contour-hoodie", "arc-crew", "series-crew", "wave-hoodie"] },
   { id: "dresses", name: "Dresses", line: "Wear quiet. Black dresses and cream concept pieces, each with one line of Terac Blue.", img: "img/dress-long-front.webp", pos: "50% 22%",
     order: ["wave-mini-dress", "shirt-dress", "arc-maxi-dress", "tee-dress", "panel-shirt-dress", "cream-long-dress"] },
   { id: "stickers", name: "Stickers", line: "Playful. Die-cut stickers one at a time, or a whole sheet.", img: "img/stk-illustration.webp", pos: "50% 50%",
