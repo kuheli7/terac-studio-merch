@@ -115,6 +115,14 @@ window.PRODUCTS = [
     facts: ["Heavy fleece", "Metal zip", "Embroidered chest mark", "Printed back"]
   },
   {
+    id: "quarter-zip", cat: "hoodies", name: "Orbital Quarter-Zip", type: "crew", group: "Black Series", price: 3299,
+    colour: "Black", swatch: "#111111", sizes: SIZES, tag: "Black Series",
+    images: [{ label: "Front", src: "img/quarterzip.webp" }],
+    who: "cold offices and early flights: a collar you can zip up.",
+    blurb: "A black fleece quarter-zip with a stand collar. The Terac Studios lockup at the chest, a blue line inside the collar, and two blue orbits crossing the front.",
+    facts: ["Heavy fleece", "Metal quarter zip", "Embroidered chest lockup", "Ribbed cuffs and hem"]
+  },
+  {
     id: "series-tee", cat: "tees", name: "Series Tee", type: "tee", group: "Black Series", price: 1699,
     colour: "White", swatch: "#ffffff", sizes: SIZES, tag: "Black Series",
     images: [
@@ -519,6 +527,14 @@ window.PRODUCTS = [
     facts: ["Puff sleeves", "Back neck mark", "Blue hem print"]
   },
   {
+    id: "navy-shirt-dress", cat: "dresses", name: "Navy Wave Shirt Dress", type: "dress", group: "Core", price: 2899,
+    colour: "Navy", swatch: "#1c2236", sizes: ["XS", "S", "M", "L", "XL"], tag: "Navy",
+    images: [{ label: "Front", src: "img/dress-navy.webp" }],
+    who: "client days: a shirt dress that looks sharp and still moves.",
+    blurb: "A navy shirt dress with an open collar, short sleeves and a tie waist. The Terac lockup at the chest, and fine blue lines sweeping across the sleeve and the skirt.",
+    facts: ["Mid-weight twill", "Tie waist", "Embroidered chest lockup", "Woven neck label"]
+  },
+  {
     id: "cream-long-dress", cat: "dresses", name: "Cream Long Shirt Dress", type: "dress", group: "Core", price: 3099,
     colour: "Cream", swatch: "#efe6da", sizes: ["XS", "S", "M", "L", "XL"], tag: "Concept piece",
     images: [
@@ -534,10 +550,10 @@ window.PRODUCTS = [
 /* Shop sections, in the order they appear on the home page */
 window.CATS = [
   { id: "tees", name: "T-shirts", line: "Wear quiet. Oversized cotton tees in cream, black and white.", img: "img/arc-tee.webp", pos: "50% 45%" },
-  { id: "hoodies", name: "Hoodies & Jackets", line: "Wear quiet. Heavy fleece hoodies, a zip hoodie, two crews and a chore jacket.", img: "img/studio-model.webp", pos: "50% 30%",
-    order: ["studio-hoodie", "zip-hoodie", "chore-jacket", "series-hoodie", "blue-hoodie", "arc-hoodie", "contour-hoodie", "arc-crew", "series-crew", "wave-hoodie"] },
+  { id: "hoodies", name: "Hoodies & Jackets", line: "Wear quiet. Heavy fleece hoodies, a zip hoodie, a quarter-zip, two crews and a chore jacket.", img: "img/studio-model.webp", pos: "50% 30%",
+    order: ["studio-hoodie", "zip-hoodie", "chore-jacket", "series-hoodie", "blue-hoodie", "arc-hoodie", "contour-hoodie", "arc-crew", "series-crew", "wave-hoodie", "quarter-zip"] },
   { id: "dresses", name: "Dresses", line: "Wear quiet. Black dresses and cream concept pieces, each with one line of Terac Blue.", img: "img/dress-long-front.webp", pos: "50% 22%",
-    order: ["wave-mini-dress", "shirt-dress", "arc-maxi-dress", "tee-dress", "panel-shirt-dress", "cream-long-dress"] },
+    order: ["wave-mini-dress", "shirt-dress", "arc-maxi-dress", "tee-dress", "panel-shirt-dress", "cream-long-dress", "navy-shirt-dress"] },
   { id: "stickers", name: "Stickers", line: "Playful. Die-cut stickers one at a time, or a whole sheet.", img: "img/stk-illustration.webp", pos: "50% 50%",
     order: ["official-sticker-sheet", "logo-sticker", "geometric-sticker-sheet", "mark-sticker", "illustration-sticker-sheet", "paid-sticker", "tabs-sticker", "creative-sticker-pack", "goblin-sticker", "chaos-sticker", "astronaut-sticker", "cafe-sticker", "chai-sticker", "keepbuilding-sticker", "swag-sticker"] },
   { id: "accessories", name: "Accessories", line: "Carry loud. Six graphic totes, caps, bags, a scarf, a cup and things for your keys.", img: "img/cap-five.webp", pos: "60% 50%",
